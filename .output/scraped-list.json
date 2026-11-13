@@ -152,7 +152,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Saigo ni Hitotsu dake Onegai shitemo Yoroshii deshou ka",
@@ -171,7 +172,8 @@
             "11": { "watched": true },
             "12": { "watched": true },
             "13": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Mugen Gacha",
@@ -189,7 +191,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Towa no Yuugure",
@@ -208,7 +211,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Yasei no Last Boss ga Arawareta!",
@@ -243,7 +247,8 @@
             "9": { "watched": true },
             "10": { "watched": true },
             "11": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Tougen Anki",
@@ -273,7 +278,8 @@
             "22": { "watched": true },
             "23": { "watched": true },
             "24": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Tate no Yuusha no Nariagari Season 4",
@@ -291,7 +297,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Grand Blue Season 2",
@@ -339,7 +346,8 @@
             "22": { "watched": true },
             "23": { "watched": true },
             "24": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Isekai Mokushiroku Mynoghra: Hametsu no Bunmei de Hajimeru Sekai Seifuku",
@@ -358,7 +366,8 @@
             "11": { "watched": true },
             "12": { "watched": true },
             "13": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Seishun Buta Yarou wa Santa Claus no Yume wo Minai",
@@ -395,7 +404,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Dandadan 2nd Season",
@@ -413,7 +423,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Mizu Zokusei no Mahoutsukai",
@@ -431,7 +442,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Overlord Movie 3: Sei Oukoku-hen",
@@ -527,7 +539,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Yami Healer",
@@ -545,7 +558,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Saikyou no Ousama, Nidome no Jinsei wa Nani wo Suru?",
@@ -563,7 +577,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Dr. Stone: Science Future",
@@ -624,7 +639,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Honey Lemon Soda",
@@ -642,7 +658,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai",
@@ -660,7 +677,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Ore dake Level Up na Ken Season 2: Arise from the Shadow",
@@ -738,7 +756,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Seirei Gensouki 2",
@@ -774,7 +793,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Dungeon ni Deai wo Motomeru no wa Machigatteiru Darou ka V",
@@ -813,7 +833,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Dandadan",
@@ -831,7 +852,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Ao no Hako",
@@ -862,7 +884,8 @@
             "23": { "watched": true },
             "24": { "watched": true },
             "25": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Saikyou no Shienshoku \"Wajutsushi\" de Aru Ore wa Sekai Saikyou Clan wo Shitagaeru",
@@ -910,7 +933,8 @@
             "22": { "watched": false },
             "23": { "watched": false },
             "24": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Naze Boku no Sekai wo Daremo Oboeteinai no ka?",
@@ -972,7 +996,8 @@
             "18": { "watched": false },
             "19": { "watched": false },
             "20": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Isekai Shikkaku",
@@ -990,7 +1015,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Tsue to Tsurugi no Wistoria",
@@ -1036,7 +1062,8 @@
             "20": { "watched": false },
             "21": { "watched": false },
             "22": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Hazurewaku no \"Joutai Ijou Skill\" de Saikyou ni Natta Ore ga Subete wo Juurin suru made",
@@ -1054,7 +1081,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Gimai Seikatsu",
@@ -1072,7 +1100,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Tokidoki Bosotto Russia-go de Dereru Tonari no Alya-san",
@@ -1090,7 +1119,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Kimetsu no Yaiba: Hashira Geiko-hen",
@@ -1123,7 +1153,8 @@
             "11": { "watched": true },
             "12": { "watched": true },
             "13": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Unnamed Memory",
@@ -1153,7 +1184,8 @@
             "22": { "watched": false },
             "23": { "watched": false },
             "24": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Shinigami Bocchan to Kuro Maid 3rd Season",
@@ -1171,7 +1203,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Tensei Kizoku, Kantei Skill de Nariagaru",
@@ -1201,7 +1234,8 @@
             "22": { "watched": true },
             "23": { "watched": true },
             "24": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Jiisan Baasan Wakagaeru",
@@ -1218,7 +1252,8 @@
             "9": { "watched": false },
             "10": { "watched": false },
             "11": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Mahouka Koukou no Rettousei 3rd Season",
@@ -1298,7 +1333,8 @@
             "23": { "watched": true },
             "24": { "watched": true },
             "25": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Hananoi-kun to Koi no Yamai",
@@ -1316,7 +1352,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Maou no Ore ga Dorei Elf wo Yome ni Shitanda ga, Dou Medereba Ii?",
@@ -1334,7 +1371,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Re:Monster",
@@ -1370,7 +1408,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Dosanko Gal wa Namara Menkoi",
@@ -1388,7 +1427,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Tsuki ga Michibiku Isekai Douchuu 2nd Season",
@@ -1419,7 +1459,8 @@
             "23": { "watched": true },
             "24": { "watched": true },
             "25": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Oroka na Tenshi wa Akuma to Odoru",
@@ -1437,7 +1478,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Shin no Nakama S2",
@@ -1527,7 +1569,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Chiyu Mahou no Machigatta Tsukaikata",
@@ -1576,7 +1619,8 @@
             "22": { "watched": false },
             "23": { "watched": false },
             "24": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Ishura",
@@ -1606,7 +1650,8 @@
             "22": { "watched": false },
             "23": { "watched": false },
             "24": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Youkoso Jitsuryoku Shijou Shugi no Kyoushitsu e 3rd Season",
@@ -1657,7 +1702,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Keikenzumi na Kimi to, Keiken Zero na Ore ga, Otsukiai suru Hanashi.",
@@ -1705,7 +1751,8 @@
             "22": { "watched": true },
             "23": { "watched": true },
             "24": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Kanojo mo Kanojo Season 2",
@@ -1723,7 +1770,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Hametsu no Oukoku",
@@ -1741,7 +1789,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Goblin Slayer II",
@@ -1777,7 +1826,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Under Ninja",
@@ -1795,7 +1845,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Kage no Jitsuryokusha ni Naritakute! 2nd Season",
@@ -1813,7 +1864,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Konyaku Haki sareta Reijou wo Hirotta Ore ga, Ikenai Koto wo Oshiekomu",
@@ -1831,7 +1883,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Seiken Gakuin no Makentsukai",
@@ -1849,7 +1902,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Shangri-La Frontier: Kusoge Hunter, Kamige ni Idoman to su",
@@ -1905,7 +1959,8 @@
             "48": { "watched": true },
             "49": { "watched": true },
             "50": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Boushoku no Berserk",
@@ -1923,7 +1978,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Ragna Crimson",
@@ -2024,7 +2080,8 @@
             "22": { "watched": true },
             "23": { "watched": true },
             "24": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Synduality: Noir",
@@ -2054,7 +2111,8 @@
             "22": { "watched": false },
             "23": { "watched": false },
             "24": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Shinigami Bocchan to Kuro Maid 2nd Season",
@@ -2072,7 +2130,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Zom 100: Zombie ni Naru made ni Shitai 100 no Koto",
@@ -2090,7 +2149,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Liar Liar",
@@ -2108,7 +2168,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Temple",
@@ -2127,7 +2188,8 @@
             "11": { "watched": false },
             "12": { "watched": false },
             "13": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Nanatsu no Maken ga Shihai suru",
@@ -2148,7 +2210,8 @@
             "13": { "watched": true },
             "14": { "watched": true },
             "15": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Jujutsu Kaisen 2nd Season",
@@ -2195,7 +2258,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Watashi no Shiawase na Kekkon",
@@ -2226,7 +2290,8 @@
             "24": { "watched": false },
             "25": { "watched": false },
             "26": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Undead Girl Murder Farce",
@@ -2264,7 +2329,8 @@
             "11": { "watched": false },
             "12": { "watched": false },
             "13": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Yumemiru Danshi wa Genjitsushugisha",
@@ -2282,7 +2348,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Lv1 Maou to One Room Yuusha",
@@ -2300,7 +2367,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Black Clover: Mahou Tei no Ken",
@@ -2310,17 +2378,20 @@
     {
         "label": "5-toubun no Hanayome Movie",
         "url": "https://www4.animeflv.net/anime/5toubun-no-hanayome-movie",
-        "episodes": { "1": { "watched": false } }
+        "episodes": { "1": { "watched": false } },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Kimi wo Aishita Hitori no Boku e",
         "url": "https://www4.animeflv.net/anime/kimi-wo-aishita-hitori-no-boku-e",
-        "episodes": { "1": { "watched": false } }
+        "episodes": { "1": { "watched": false } },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Boku ga Aishita Subete no Kimi e",
         "url": "https://www4.animeflv.net/anime/boku-ga-aishita-subete-no-kimi-e",
-        "episodes": { "1": { "watched": false } }
+        "episodes": { "1": { "watched": false } },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Tensei shitara Slime Datta Ken Movie: Guren no Kizuna-hen",
@@ -2374,7 +2445,8 @@
             "22": { "watched": true },
             "23": { "watched": true },
             "24": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Otonari ni Ginga",
@@ -2392,7 +2464,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Tonikaku Kawaii 2nd Season",
@@ -2429,7 +2502,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Mashle",
@@ -2459,7 +2533,8 @@
             "22": { "watched": true },
             "23": { "watched": true },
             "24": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Megami no Café Terrace",
@@ -2489,7 +2564,8 @@
             "22": { "watched": false },
             "23": { "watched": false },
             "24": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Rokudou no Onna-tachi",
@@ -2507,7 +2583,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Kawaisugi Crisis",
@@ -2525,7 +2602,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Edomae Elf",
@@ -2543,7 +2621,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Mahoutsukai no Yome Season 2",
@@ -2619,7 +2698,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Kaminaki Sekai no Kamisama Katsudou",
@@ -2637,7 +2717,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Skip to Loafer",
@@ -2655,7 +2736,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Iseleve",
@@ -2675,7 +2757,8 @@
             "12": { "watched": true },
             "13": { "watched": true },
             "14": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Kaguya-sama wa Kokurasetai: First Kiss wa Owaranai",
@@ -2704,7 +2787,8 @@
             "11": { "watched": false },
             "12": { "watched": false },
             "13": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "My Home Hero",
@@ -2722,7 +2806,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Yamada-kun to Lv999 no Koi wo Suru",
@@ -2741,7 +2826,8 @@
             "11": { "watched": true },
             "12": { "watched": true },
             "13": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Boku no Kokoro no Yabai Yatsu",
@@ -2772,7 +2858,8 @@
             "23": { "watched": false },
             "24": { "watched": false },
             "25": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Jigokuraku",
@@ -2850,7 +2937,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "High Card",
@@ -2881,7 +2969,8 @@
             "23": { "watched": true },
             "24": { "watched": true },
             "25": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Vinland Saga Season 2",
@@ -2911,7 +3000,8 @@
             "22": { "watched": false },
             "23": { "watched": false },
             "24": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Benriya Saitou-san, Isekai ni Iku",
@@ -2929,7 +3019,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Kyokou Suiri Season 2",
@@ -2947,7 +3038,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Ijiranaide, Nagatoro-san 2nd Attack",
@@ -3061,7 +3153,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Tsundere Akuyaku Reijou Liselotte to Jikkyou no Endou-kun to Kaisetsu no Kobayashi-san",
@@ -3079,7 +3172,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Spy Kyoushitsu",
@@ -3109,7 +3203,8 @@
             "22": { "watched": false },
             "23": { "watched": false },
             "24": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Tomo-chan wa Onnanoko!",
@@ -3146,7 +3241,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Tensei Oujo to Tensai Reijou no Mahou Kakumei",
@@ -3164,7 +3260,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Ningen Fushin no Boukensha-tachi ga Sekai wo Sukuu you desu",
@@ -3196,7 +3293,8 @@
             "6": { "watched": false },
             "7": { "watched": false },
             "8": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Renai Flops",
@@ -3214,7 +3312,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Chainsaw Man",
@@ -3232,7 +3331,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Fuufu Ijou, Koibito Miman.",
@@ -3250,7 +3350,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Peter Grill to Kenja no Jikan: Super Extra",
@@ -3286,7 +3387,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Kage no Jitsuryokusha ni Naritakute!",
@@ -3312,7 +3414,8 @@
             "18": { "watched": true },
             "19": { "watched": true },
             "20": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Shinobi no Ittoki",
@@ -3330,7 +3433,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Uzaki-chan wa Asobitai! Double",
@@ -3368,7 +3472,8 @@
             "11": { "watched": false },
             "12": { "watched": false },
             "13": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Koukyuu no Karasu",
@@ -3387,7 +3492,8 @@
             "11": { "watched": false },
             "12": { "watched": false },
             "13": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Akuyaku Reijou nanode Last Boss wo Kattemimashita",
@@ -3405,7 +3511,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Cyberpunk: Edgerunners",
@@ -3421,7 +3528,8 @@
             "8": { "watched": true },
             "9": { "watched": true },
             "10": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Jujutsu Kaisen 0 Movie",
@@ -3444,7 +3552,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Dungeon ni Deai wo Motomeru no wa Machigatteiru Darou ka IV",
@@ -3502,7 +3611,8 @@
             "22": { "watched": false },
             "23": { "watched": false },
             "24": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "skipped"
     },
     {
         "label": "Dr. Stone: Ryuusui",
@@ -3525,7 +3635,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Kuro no Shoukanshi",
@@ -3543,7 +3654,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Soredemo Ayumu wa Yosetekuru",
@@ -3561,7 +3673,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Hoshi no Samidare",
@@ -3591,7 +3704,8 @@
             "22": { "watched": false },
             "23": { "watched": false },
             "24": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Yofukashi no Uta",
@@ -3628,7 +3742,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Mamahaha no Tsurego ga Motokano datta",
@@ -3646,7 +3761,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Isekai Meikyuu de Harem wo",
@@ -3664,7 +3780,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Overlord IV",
@@ -3738,7 +3855,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "RWBY: Hyousetsu Teikoku",
@@ -3756,7 +3874,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Engage Kiss",
@@ -3775,7 +3894,8 @@
             "11": { "watched": true },
             "12": { "watched": true },
             "13": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Lycoris Recoil",
@@ -3794,7 +3914,8 @@
             "11": { "watched": true },
             "12": { "watched": true },
             "13": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Kanojo, Okarishimasu 2nd Season",
@@ -3812,7 +3933,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Kakkou no Iinazuke",
@@ -3842,7 +3964,8 @@
             "22": { "watched": false },
             "23": { "watched": false },
             "24": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Kawaii dake ja Nai Shikimori-san",
@@ -3860,7 +3983,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Spy x Family",
@@ -3891,7 +4015,8 @@
             "23": { "watched": true },
             "24": { "watched": true },
             "25": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Kaguya-sama wa Kokurasetai: Ultra Romantic",
@@ -3946,7 +4071,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Gaikotsu Kishi-sama, Tadaima Isekai e Odekakechuu",
@@ -3964,7 +4090,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Mahoutsukai Reimeiki",
@@ -3982,7 +4109,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Heroine Tarumono! Kiraware Heroine to Naisho no Oshigoto",
@@ -4000,7 +4128,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Machikado Mazoku: 2-choume",
@@ -4036,7 +4165,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Tate no Yuusha no Nariagari Season 2",
@@ -4055,7 +4185,8 @@
             "11": { "watched": true },
             "12": { "watched": true },
             "13": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Yuusha, Yamemasu",
@@ -4093,7 +4224,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Rikei ga Koi ni Ochita no de Shoumei shitemita. Heart",
@@ -4129,7 +4261,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Shokei Shoujo no Virgin Road",
@@ -4147,7 +4280,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Arifureta Shokugyou de Sekai Saikyou 2nd Season",
@@ -4186,7 +4320,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Kenja no Deshi wo Nanoru Kenja",
@@ -4204,7 +4339,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Tensai Ouji no Akaji Kokka Saisei Jutsu",
@@ -4222,7 +4358,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Fantasy Bishoujo Juniku Ojisan to",
@@ -4240,7 +4377,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Shingeki no Kyojin: The Final Season Part 2",
@@ -4288,7 +4426,8 @@
             "22": { "watched": false },
             "23": { "watched": false },
             "24": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Sono Bisque Doll wa Koi wo Suru",
@@ -4336,7 +4475,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Shuumatsu no Harem",
@@ -4353,7 +4493,8 @@
             "9": { "watched": true },
             "10": { "watched": true },
             "11": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Dolls' Frontline",
@@ -4371,7 +4512,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Orient",
@@ -4401,7 +4543,8 @@
             "22": { "watched": false },
             "23": { "watched": false },
             "24": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Mahouka Koukou no Rettousei: Tsuioku-hen",
@@ -4496,7 +4639,8 @@
             "21": { "watched": false },
             "22": { "watched": false },
             "23": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Kimetsu no Yaiba: Mugen Ressha-hen Arc TV",
@@ -4527,7 +4671,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Taishou Otome Otogibanashi",
@@ -4545,7 +4690,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Platinum End",
@@ -4575,7 +4721,8 @@
             "22": { "watched": true },
             "23": { "watched": true },
             "24": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Sekai Saikou no Ansatsusha, Isekai Kizoku ni Tensei suru",
@@ -4593,7 +4740,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Shin no Nakama ja Nai to Yuusha no Party wo Oidasareta node, Henkyou de Slow Life suru Koto ni Shima",
@@ -4630,7 +4778,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Shinka no Mi: Shiranai Uchi ni Kachigumi Jinsei",
@@ -4666,7 +4815,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Mushoku Tensei: Isekai Ittara Honki Dasu Part 2",
@@ -4738,7 +4888,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Jahy-sama wa Kujikenai!",
@@ -4764,7 +4915,8 @@
             "18": { "watched": false },
             "19": { "watched": false },
             "20": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Megami-ryou no Ryoubo-kun.",
@@ -4780,7 +4932,8 @@
             "8": { "watched": true },
             "9": { "watched": true },
             "10": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Meikyuu Black Company",
@@ -4798,7 +4951,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "100-man no Inochi no Ue ni Ore wa Tatteiru 2nd Season",
@@ -4816,7 +4970,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Shiroi Suna no Aquatope",
@@ -4846,7 +5001,8 @@
             "22": { "watched": false },
             "23": { "watched": false },
             "24": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Tsuki ga Michibiku Isekai Douchuu",
@@ -4864,7 +5020,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Tensei shitara Slime Datta Ken 2nd Season Part 2",
@@ -4919,7 +5076,8 @@
             "11": { "watched": true },
             "12": { "watched": true },
             "13": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Tantei wa Mou, Shindeiru.",
@@ -4937,7 +5095,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Shinigami Bocchan to Kuro Maid",
@@ -4955,7 +5114,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Mahouka Koukou no Yuutousei",
@@ -4974,7 +5134,8 @@
             "11": { "watched": true },
             "12": { "watched": true },
             "13": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Bokutachi no Remake",
@@ -4992,7 +5153,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Genjitsu Shugi Yuusha no Oukoku Saikenki",
@@ -5023,7 +5185,8 @@
             "24": { "watched": true },
             "25": { "watched": true },
             "26": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Re-Main",
@@ -5041,7 +5204,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Kanojo mo Kanojo",
@@ -5059,7 +5223,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Vanitas no Carte",
@@ -5089,7 +5254,8 @@
             "22": { "watched": true },
             "23": { "watched": true },
             "24": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Peach Boy Riverside",
@@ -5107,7 +5273,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Scarlet Nexus",
@@ -5139,7 +5306,8 @@
             "24": { "watched": true },
             "25": { "watched": true },
             "26": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Kimetsu no Yaiba Movie: Mugen Ressha-hen",
@@ -5162,7 +5330,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Ijiranaide, Nagatoro-san",
@@ -5232,7 +5401,8 @@
             "8": { "watched": true },
             "9": { "watched": true },
             "10": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Zombieland Saga: Revenge",
@@ -5271,7 +5441,8 @@
             "13": { "watched": false },
             "14": { "watched": false },
             "15": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Kyuukyoku Shinka shita Full Dive RPG ga Genjitsu yori mo Kusoge Dattara",
@@ -5289,7 +5460,8 @@
             "10": { "watched": true },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Seijo no Maryoku wa Bannou Desu",
@@ -5307,7 +5479,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Tensura Nikki: Tensei shitara Slime Datta Ken",
@@ -5325,7 +5498,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Hige wo Soru. Soshite Joshikousei wo Hirou",
@@ -5344,7 +5518,8 @@
             "11": { "watched": true },
             "12": { "watched": true },
             "13": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Fruits Basket: The Final",
@@ -5382,7 +5557,8 @@
             "11": { "watched": false },
             "12": { "watched": false },
             "13": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Sentouin, Hakenshimasu!",
@@ -5400,7 +5576,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Vivy: Fluorite Eye's Song",
@@ -5419,7 +5596,8 @@
             "11": { "watched": false },
             "12": { "watched": false },
             "13": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Koi to Yobu ni wa Kimochi Warui",
@@ -5437,7 +5615,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Majutsushi Orphen Hagure Tabi: Kimluck-hen",
@@ -5489,7 +5668,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Mushoku Tensei: Isekai Ittara Honki Dasu",
@@ -5524,7 +5704,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Horimiya",
@@ -5593,7 +5774,8 @@
             "22": { "watched": false },
             "23": { "watched": false },
             "24": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Ore dake Haireru Kakushi Dungeon",
@@ -5611,7 +5793,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Gotoubun no Hanayome 2nd Season",
@@ -5629,7 +5812,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "2.43: Seiin Koukou Danshi Volley-bu",
@@ -5647,7 +5831,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Hortensia Saga (TV)",
@@ -5665,7 +5850,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Shingeki no Kyojin: The Final Season",
@@ -5705,7 +5891,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Kamisama ni Natta Hi",
@@ -5723,7 +5910,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Adachi to Shimamura",
@@ -5741,7 +5929,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Akudama Drive",
@@ -5759,7 +5948,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Kimi to Boku no Saigo no Senjou, Aruiwa Sekai ga Hajimaru Seisen",
@@ -5796,7 +5986,8 @@
             "11": { "watched": false },
             "12": { "watched": false },
             "13": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Mahouka Koukou no Rettousei: Raihousha-hen",
@@ -5863,7 +6054,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Dungeon ni Deai wo Motomeru no wa Machigatteiru Darou ka III",
@@ -5912,7 +6104,8 @@
             "24": { "watched": false },
             "25": { "watched": false },
             "26": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Higurashi no Naku Koro ni (2020)",
@@ -5942,7 +6135,8 @@
             "22": { "watched": false },
             "23": { "watched": false },
             "24": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Kanojo, Okarishimasu",
@@ -5960,7 +6154,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Yahari Ore no Seishun Love Comedy wa Machigatteiru. Kan",
@@ -6063,7 +6258,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Maou Gakuin no Futekigousha",
@@ -6148,7 +6344,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Kaguya-sama wa Kokurasetai: Tensai-tachi no Renai Zunousen 2nd Season",
@@ -6184,7 +6381,8 @@
             "9": { "watched": false },
             "10": { "watched": false },
             "11": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Fruits Basket 2nd Season",
@@ -6234,7 +6432,8 @@
             "11": { "watched": true },
             "12": { "watched": true },
             "13": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Otome Game no Hametsu Flag shika Nai Akuyaku Reijou ni Tensei shiteshimatta...",
@@ -6252,7 +6451,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Arte",
@@ -6270,7 +6470,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Psycho-Pass 3: First Inspector",
@@ -6307,7 +6508,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Ishuzoku Reviewers",
@@ -6325,7 +6527,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Rikei ga Koi ni Ochita no de Shoumei shitemita.",
@@ -6391,7 +6594,8 @@
             "22": { "watched": true },
             "23": { "watched": true },
             "24": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Majutsushi Orphen Hagure Tabi",
@@ -6428,7 +6632,8 @@
             "9": { "watched": false },
             "10": { "watched": false },
             "11": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Psycho-Pass 3",
@@ -6473,7 +6678,8 @@
             "23": { "watched": true },
             "24": { "watched": true },
             "25": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Hoshiai no Sora",
@@ -6491,7 +6697,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "No Guns Life",
@@ -6509,7 +6716,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Babylon",
@@ -6527,7 +6735,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Bokutachi wa Benkyou ga Dekinai 2",
@@ -6564,7 +6773,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Kono Oto Tomare! 2nd Season",
@@ -6583,12 +6793,14 @@
             "11": { "watched": true },
             "12": { "watched": true },
             "13": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Black Fox",
         "url": "https://www4.animeflv.net/anime/black-fox",
-        "episodes": { "1": { "watched": false } }
+        "episodes": { "1": { "watched": false } },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Choujin Koukousei-tachi wa Isekai demo Yoyuu de Ikinuku you desu!",
@@ -6606,7 +6818,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Ore wo Suki nano wa Omae dake ka yo",
@@ -6642,7 +6855,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Radiant 2nd Season",
@@ -6669,12 +6883,14 @@
             "19": { "watched": false },
             "20": { "watched": false },
             "21": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Tenki no Ko",
         "url": "https://www4.animeflv.net/anime/tenki-no-ko",
-        "episodes": { "1": { "watched": true } }
+        "episodes": { "1": { "watched": true } },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Seishun Buta Yarou wa Yumemiru Shoujo no Yume wo Minai",
@@ -6698,7 +6914,8 @@
             "11": { "watched": true },
             "12": { "watched": true },
             "13": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Dungeon ni Deai wo Motomeru no wa Machigatteiru Darou ka II",
@@ -6733,7 +6950,8 @@
             "9": { "watched": false },
             "10": { "watched": false },
             "11": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Machikado Mazoku",
@@ -6769,7 +6987,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Arifureta Shokugyou de Sekai Saikyou",
@@ -6818,7 +7037,8 @@
             "22": { "watched": true },
             "23": { "watched": true },
             "24": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Dr. Stone",
@@ -6866,7 +7086,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Enen no Shouboutai",
@@ -6932,7 +7153,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Sounan Desu ka?",
@@ -6950,12 +7172,14 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Kimi to, Nami ni Noretara",
         "url": "https://www4.animeflv.net/anime/kimi-to-nami-ni-noretara",
-        "episodes": { "1": { "watched": true } }
+        "episodes": { "1": { "watched": true } },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Re:Zero kara Hajimeru Isekai Seikatsu - Memory Snow",
@@ -6994,7 +7218,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "One Punch Man 2nd Season",
@@ -7030,7 +7255,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Nande Koko ni Sensei ga!?",
@@ -7049,7 +7275,8 @@
             "11": { "watched": true },
             "12": { "watched": true },
             "13": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Shoumetsu Toshi",
@@ -7067,7 +7294,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Fairy Gone",
@@ -7085,7 +7313,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Bokutachi wa Benkyou ga Dekinai",
@@ -7123,7 +7352,8 @@
             "11": { "watched": true },
             "12": { "watched": true },
             "13": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Kimetsu no Yaiba",
@@ -7158,7 +7388,7 @@
         }
     },
     {
-        "label": "Hitoribocchi no ○○ Seikatsu",
+        "label": "Hitoribocchi no Marumaru Seikatsu",
         "url": "https://www4.animeflv.net/anime/hitoribocchi-no-seikatsu",
         "episodes": {
             "1": { "watched": false },
@@ -7173,7 +7403,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Midara na Ao-chan wa Benkyou ga Dekinai",
@@ -7191,7 +7422,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Fruits Basket (2019)",
@@ -7254,7 +7486,8 @@
             "24": { "watched": true },
             "25": { "watched": true },
             "26": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Dungeon ni Deai wo Motomeru no wa Machigatteiru Darou ka Movie: Orion no Ya",
@@ -7275,7 +7508,8 @@
             "8": { "watched": true },
             "9": { "watched": true },
             "10": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Kaguya-sama wa Kokurasetai: Tensai-tachi no Renai Zunousen",
@@ -7311,7 +7545,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Date A Live Ⅲ",
@@ -7347,7 +7582,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Gotoubun no Hanayome",
@@ -7365,7 +7601,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Tate no Yuusha no Nariagari",
@@ -7396,7 +7633,8 @@
             "23": { "watched": true },
             "24": { "watched": true },
             "25": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "3D Kanojo: Real Girl 2nd Season",
@@ -7414,7 +7652,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Kakegurui××",
@@ -7432,7 +7671,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Watashi ni Tenshi ga Maiorita!",
@@ -7451,7 +7691,8 @@
             "11": { "watched": false },
             "12": { "watched": false },
             "13": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Dororo",
@@ -7481,7 +7722,8 @@
             "22": { "watched": true },
             "23": { "watched": true },
             "24": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Ore ga Suki nano wa Imouto dakedo Imouto ja Nai",
@@ -7499,7 +7741,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Tokyo Ghoul:re 2nd Season",
@@ -7535,7 +7778,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Goblin Slayer",
@@ -7580,7 +7824,8 @@
             "19": { "watched": false },
             "20": { "watched": false },
             "21": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "JoJo no Kimyou na Bouken: Ougon no Kaze",
@@ -7644,7 +7889,8 @@
             "11": { "watched": true },
             "12": { "watched": true },
             "13": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Kishuku Gakkou no Juliet",
@@ -7662,7 +7908,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Yagate Kimi ni Naru",
@@ -7681,7 +7928,8 @@
             "11": { "watched": false },
             "12": { "watched": false },
             "13": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Zombieland Saga",
@@ -7754,7 +8002,8 @@
     {
         "label": "Kimi no Suizou wo Tabetai",
         "url": "https://www4.animeflv.net/anime/kimi-no-suizou-wo-tabetai",
-        "episodes": { "1": { "watched": true } }
+        "episodes": { "1": { "watched": true } },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Muhyo to Rouji no Mahouritsu Soudan Jimusho",
@@ -7772,7 +8021,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Shingeki no Kyojin Season 3",
@@ -7808,7 +8058,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Grand Blue",
@@ -7844,7 +8095,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Overlord III",
@@ -7881,7 +8133,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Satsuriku no Tenshi",
@@ -7903,7 +8156,8 @@
             "14": { "watched": false },
             "15": { "watched": false },
             "16": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Isekai Maou to Shoukan Shoujo no Dorei Majutsu",
@@ -7921,7 +8175,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Wotaku ni Koi wa Muzukashii",
@@ -7939,7 +8194,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Sword Art Online Alternative: Gun Gale Online",
@@ -7975,7 +8231,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Boku no Hero Academia 3rd Season",
@@ -8006,7 +8263,8 @@
             "23": { "watched": true },
             "24": { "watched": true },
             "25": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Persona 5 the Animation",
@@ -8040,7 +8298,8 @@
             "26": { "watched": false },
             "27": { "watched": false },
             "28": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Akkun to Kanojo",
@@ -8071,7 +8330,8 @@
             "23": { "watched": true },
             "24": { "watched": true },
             "25": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Tada-kun wa Koi wo Shinai",
@@ -8090,7 +8350,8 @@
             "11": { "watched": true },
             "12": { "watched": true },
             "13": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Saredo Tsumibito wa Ryuu to Odoru",
@@ -8108,7 +8369,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "3D Kanojo: Real Girl",
@@ -8126,7 +8388,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Tokyo Ghoul:re",
@@ -8154,7 +8417,8 @@
             "2": { "watched": false },
             "3": { "watched": false },
             "4": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Darling in the FranXX",
@@ -8184,7 +8448,8 @@
             "22": { "watched": true },
             "23": { "watched": true },
             "24": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Killing Bites",
@@ -8202,7 +8467,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Koi wa Ameagari no You ni",
@@ -8220,7 +8486,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Dagashi Kashi 2",
@@ -8276,7 +8543,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Overlord II",
@@ -8313,7 +8581,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Ryuuou no Oshigoto!",
@@ -8331,7 +8600,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Citrus",
@@ -8349,7 +8619,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Chuunibyou demo Koi ga Shitai! Movie: Take On Me",
@@ -8384,7 +8655,8 @@
             "22": { "watched": true },
             "23": { "watched": true },
             "24": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Itsudatte Bokura no Koi wa 10 cm Datta.",
@@ -8396,7 +8668,8 @@
             "4": { "watched": false },
             "5": { "watched": false },
             "6": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Dies Irae",
@@ -8420,7 +8693,8 @@
             "15": { "watched": false },
             "16": { "watched": false },
             "17": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Inuyashiki",
@@ -8437,7 +8711,8 @@
             "9": { "watched": true },
             "10": { "watched": true },
             "11": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Boku no Kanojo ga Majimesugiru Sho-bitch na Ken",
@@ -8454,7 +8729,8 @@
             "9": { "watched": true },
             "10": { "watched": true },
             "11": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Net-juu no Susume",
@@ -8472,7 +8748,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Animegataris",
@@ -8490,7 +8767,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Mahoutsukai no Yome",
@@ -8538,7 +8816,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Blend S",
@@ -8556,7 +8835,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Houseki no Kuni (TV)",
@@ -8574,7 +8854,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Just Because!",
@@ -8592,7 +8873,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Osake wa Fuufu ni Natte kara",
@@ -8612,7 +8894,8 @@
             "12": { "watched": true },
             "13": { "watched": true },
             "14": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Black Clover (TV)",
@@ -8664,7 +8947,8 @@
             "13": { "watched": false },
             "14": { "watched": false },
             "15": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Gamers!",
@@ -8682,7 +8966,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Youkoso Jitsuryoku Shijou Shugi no Kyoushitsu e (TV)",
@@ -8717,7 +9002,8 @@
             "9": { "watched": true },
             "10": { "watched": true },
             "11": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Ballroom e Youkoso",
@@ -8747,7 +9033,8 @@
             "22": { "watched": false },
             "23": { "watched": false },
             "24": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Koi to Uso",
@@ -8766,7 +9053,8 @@
             "11": { "watched": false },
             "12": { "watched": false },
             "13": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Tsurezure Children",
@@ -8784,7 +9072,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Isekai Shokudou",
@@ -8802,7 +9091,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Aho Girl",
@@ -8820,7 +9110,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Keppeki Danshi! Aoyama-kun",
@@ -8838,7 +9129,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Kakegurui",
@@ -8856,7 +9148,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Mahouka Koukou no Rettousei Movie: Hoshi wo Yobu Shoujo",
@@ -8915,7 +9208,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Eromanga-sensei",
@@ -8935,7 +9229,8 @@
             "12": { "watched": false },
             "13": { "watched": false },
             "14": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Shingeki no Bahamut: Virgin Soul",
@@ -8965,7 +9260,8 @@
             "22": { "watched": false },
             "23": { "watched": false },
             "24": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Tsuki ga Kirei",
@@ -8983,7 +9279,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Renai Boukun",
@@ -9001,7 +9298,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Seikaisuru Kado",
@@ -9020,7 +9318,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Rokudenashi Majutsu Koushi to Akashic Records",
@@ -9038,7 +9337,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Shingeki no Kyojin Season 2",
@@ -9087,7 +9387,8 @@
             "23": { "watched": true },
             "24": { "watched": true },
             "25": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Kuzu no Honkai",
@@ -9105,7 +9406,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Kono Subarashii Sekai ni Shukufuku wo! 2",
@@ -9140,7 +9442,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Chain Chronicle: Haecceitas no Hikari",
@@ -9158,7 +9461,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Fuuka",
@@ -9176,7 +9480,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Youjo Senki",
@@ -9194,7 +9499,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Seiren",
@@ -9212,7 +9518,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Masamune-kun no Revenge",
@@ -9241,7 +9548,8 @@
     {
         "label": "Suki ni Naru Sono Shunkan wo",
         "url": "https://www4.animeflv.net/anime/suki-ni-naru-sono-shunkan-wo",
-        "episodes": { "1": { "watched": false } }
+        "episodes": { "1": { "watched": false } },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Dungeon ni Deai wo Motomeru no wa Machigatteiru Darou ka OVA",
@@ -9274,7 +9582,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Nanbaka",
@@ -9306,7 +9615,8 @@
             "24": { "watched": false },
             "25": { "watched": false },
             "26": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Touken Ranbu: Hanamaru",
@@ -9324,12 +9634,14 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Koe no Katachi",
         "url": "https://www4.animeflv.net/anime/koe-no-katachi",
-        "episodes": { "1": { "watched": true } }
+        "episodes": { "1": { "watched": true } },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Mahoutsukai no Yome: Hoshi Matsu Hito",
@@ -9343,7 +9655,8 @@
     {
         "label": "Kimi no Na wa",
         "url": "https://www4.animeflv.net/anime/kimi-no-na-wa",
-        "episodes": { "1": { "watched": false } }
+        "episodes": { "1": { "watched": false } },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Qualidea Code",
@@ -9361,7 +9674,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Handa-kun",
@@ -9379,7 +9693,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Kono Bijutsubu ni wa Mondai ga Aru!",
@@ -9397,7 +9712,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Masou Gakuen HxH",
@@ -9415,7 +9731,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Servamp",
@@ -9433,7 +9750,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Amaama to Inazuma",
@@ -9451,7 +9769,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Orange",
@@ -9470,7 +9789,8 @@
             "11": { "watched": true },
             "12": { "watched": true },
             "13": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Rewrite",
@@ -9489,7 +9809,8 @@
             "11": { "watched": false },
             "12": { "watched": false },
             "13": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Fukigen na Mononokean",
@@ -9508,7 +9829,8 @@
             "11": { "watched": false },
             "12": { "watched": false },
             "13": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Owari no Seraph: Kyuuketsuki Shahar",
@@ -9518,7 +9840,8 @@
     {
         "label": "Zutto Mae kara Suki deshita.: Kokuhaku Jikkou Iinkai",
         "url": "https://www4.animeflv.net/anime/zutto-mae-kara-suki-deshita-kokuhaku-jikkou-Iinkai",
-        "episodes": { "1": { "watched": false } }
+        "episodes": { "1": { "watched": false } },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Flying Witch",
@@ -9536,7 +9859,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Kiznaiver",
@@ -9554,7 +9878,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Sakamoto desu ga?",
@@ -9573,7 +9898,8 @@
             "11": { "watched": true },
             "12": { "watched": true },
             "13": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Koutetsujou no Kabaneri",
@@ -9591,7 +9917,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Netoge no Yome wa Onnanoko ja Nai to Omotta?",
@@ -9609,7 +9936,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Sousei no Onmyouji",
@@ -9665,7 +9993,8 @@
             "48": { "watched": true },
             "49": { "watched": true },
             "50": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Seisen Cerberus: Ryuukoku no Fatalite",
@@ -9684,7 +10013,8 @@
             "11": { "watched": false },
             "12": { "watched": false },
             "13": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Re:Zero kara Hajimeru Isekai Seikatsu",
@@ -9736,7 +10066,8 @@
             "13": { "watched": true },
             "14": { "watched": true },
             "15": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Jojo no Kimyou na Bouken: Diamond wa Kudakenai",
@@ -9772,7 +10103,8 @@
     {
         "label": "Noblesse: Awakening",
         "url": "https://www4.animeflv.net/anime/noblesse-awakening",
-        "episodes": { "0": { "watched": true } }
+        "episodes": { "0": { "watched": true } },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Kono Subarashii Sekai ni Shukufuku wo!",
@@ -9825,7 +10157,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Hai to Gensou no Grimgar",
@@ -9843,7 +10176,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Nijiiro Days",
@@ -9873,7 +10207,8 @@
             "22": { "watched": true },
             "23": { "watched": true },
             "24": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Gate: Jieitai Kanochi nite, Kaku Tatakaeri - Enryuu-hen",
@@ -9927,7 +10262,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Divine Gate",
@@ -9945,7 +10281,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Musaigen no Phantom World",
@@ -9965,7 +10302,8 @@
             "12": { "watched": false },
             "13": { "watched": false },
             "14": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Haruchika: Haruta to Chika wa Seishun Suru",
@@ -9983,7 +10321,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Shoujo-tachi wa Kouya wo Mezasu",
@@ -10002,7 +10341,8 @@
             "11": { "watched": false },
             "12": { "watched": false },
             "13": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Akagami no Shirayuki-hime: Nandemonai Takaramono, Kono Page",
@@ -10034,7 +10374,8 @@
     {
         "label": "Noblesse: Pamyeol-ui Sijak",
         "url": "https://www4.animeflv.net/anime/noblesse-pamyeol-ui-sijak",
-        "episodes": { "1": { "watched": true } }
+        "episodes": { "1": { "watched": true } },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Noragami Aragoto OVA",
@@ -10075,7 +10416,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Taimadou Gakuen 35 Shiken Shoutai",
@@ -10093,7 +10435,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Dance with Devils",
@@ -10111,7 +10454,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "One Punch Man",
@@ -10166,7 +10510,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Rakudai Kishi no Cavalry",
@@ -10184,7 +10529,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "K: Return of Kings",
@@ -10203,7 +10549,8 @@
             "11": { "watched": true },
             "12": { "watched": true },
             "13": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "skipped"
     },
     {
         "label": "Heavy Object",
@@ -10233,7 +10580,8 @@
             "22": { "watched": false },
             "23": { "watched": false },
             "24": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Tokyo Ghoul: Jack",
@@ -10315,7 +10663,8 @@
             "11": { "watched": false },
             "12": { "watched": false },
             "13": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Himouto! Umaru-chan",
@@ -10335,7 +10684,8 @@
             "12": { "watched": false },
             "13": { "watched": false },
             "14": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Monster Musume no Iru Nichijou",
@@ -10371,7 +10721,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Akagami no Shirayuki-hime",
@@ -10427,7 +10778,8 @@
             "11": { "watched": true },
             "12": { "watched": true },
             "13": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Charlotte",
@@ -10447,7 +10799,8 @@
             "12": { "watched": true },
             "13": { "watched": true },
             "14": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Rokka no Yuusha",
@@ -10465,7 +10818,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Shimoneta to Iu Gainen ga Sonzai Shinai Taikutsu na Sekai",
@@ -10483,7 +10837,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Gate: Jieitai Kanochi nite, Kaku Tatakaeri",
@@ -10520,7 +10875,8 @@
             "11": { "watched": false },
             "12": { "watched": false },
             "13": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Owari no Seraph: Owaranai Seraph",
@@ -10591,7 +10947,8 @@
             "11": { "watched": false },
             "12": { "watched": false },
             "13": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Plastic Memories",
@@ -10610,7 +10967,8 @@
             "11": { "watched": true },
             "12": { "watched": true },
             "13": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Kekkai Sensen",
@@ -10629,7 +10987,8 @@
             "11": { "watched": false },
             "12": { "watched": false },
             "13": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Owari no Seraph",
@@ -10678,7 +11037,8 @@
             "23": { "watched": false },
             "24": { "watched": false },
             "25": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Dungeon ni Deai wo Motomeru no wa Machigatteiru Darou ka",
@@ -10721,7 +11081,8 @@
     {
         "label": "Aki no Kanade",
         "url": "https://www4.animeflv.net/anime/aki-no-kanade",
-        "episodes": { "1": { "watched": false } }
+        "episodes": { "1": { "watched": false } },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Kyoukai no Kanata Movie: I'll Be Here - Kako-hen",
@@ -10809,7 +11170,8 @@
             "20": { "watched": false },
             "21": { "watched": false },
             "22": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Tokyo Ghoul √A",
@@ -10850,7 +11212,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Kamisama Hajimemashita◎",
@@ -10925,7 +11288,8 @@
             "21": { "watched": true },
             "22": { "watched": true },
             "23": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Ore, Twintails ni Narimasu",
@@ -10943,7 +11307,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Psycho-Pass 2",
@@ -10990,7 +11355,8 @@
             "22": { "watched": true },
             "23": { "watched": true },
             "24": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Hitsugi no Chaika: Avenging Battle",
@@ -11026,7 +11392,8 @@
             "11": { "watched": true },
             "12": { "watched": true },
             "13": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Akatsuki no Yona",
@@ -11093,7 +11460,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Shingeki no Bahamut: Genesis",
@@ -11111,7 +11479,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Ookami Shoujo to Kuro Ouji",
@@ -11130,7 +11499,8 @@
             "11": { "watched": true },
             "12": { "watched": true },
             "13": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Grisaia no Kajitsu",
@@ -11149,7 +11519,8 @@
             "11": { "watched": false },
             "12": { "watched": false },
             "13": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Log Horizon 2",
@@ -11199,12 +11570,14 @@
             "11": { "watched": true },
             "12": { "watched": true },
             "13": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "K: Missing Kings",
         "url": "https://www4.animeflv.net/anime/k-missing-kings",
-        "episodes": { "1": { "watched": true } }
+        "episodes": { "1": { "watched": true } },
+        "__animelist_migrator_status": "skipped"
     },
     {
         "label": "Psycho-Pass New Edit Version",
@@ -11241,7 +11614,8 @@
             "11": { "watched": true },
             "12": { "watched": true },
             "13": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Akame ga Kill!",
@@ -11271,7 +11645,8 @@
             "22": { "watched": true },
             "23": { "watched": true },
             "24": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Gekkan Shoujo Nozaki-kun",
@@ -11289,7 +11664,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Barakamon",
@@ -11307,7 +11683,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Sword Art Online II",
@@ -11408,7 +11785,8 @@
             "11": { "watched": false },
             "12": { "watched": false },
             "13": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Isshuukan Friends.",
@@ -11426,7 +11804,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Mahouka Koukou no Rettousei",
@@ -11488,7 +11867,8 @@
             "23": { "watched": false },
             "24": { "watched": false },
             "25": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "JoJo's Bizarre Adventure: Stardust Crusaders",
@@ -11556,7 +11936,8 @@
             "11": { "watched": false },
             "12": { "watched": false },
             "13": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Mahouka Koukou no Rettousei: Yoku Wakaru Mahouka",
@@ -11588,7 +11969,8 @@
             "9": { "watched": false },
             "10": { "watched": false },
             "11": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Nisekoi",
@@ -11636,7 +12018,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Chuunibyou demo Koi ga Shitai! Ren",
@@ -11679,7 +12062,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Buddy Complex",
@@ -11698,7 +12082,8 @@
             "11": { "watched": false },
             "12": { "watched": false },
             "13": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Noragami",
@@ -11735,7 +12120,8 @@
             "11": { "watched": true },
             "12": { "watched": true },
             "13": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Seitokai Yakuindomo 2nd Season",
@@ -11779,7 +12165,8 @@
             "11": { "watched": false },
             "12": { "watched": false },
             "13": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Sword Art Online: Extra Edition",
@@ -11826,7 +12213,8 @@
             "22": { "watched": false },
             "23": { "watched": false },
             "24": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Magi: The Kingdom of Magic",
@@ -11857,7 +12245,8 @@
             "23": { "watched": false },
             "24": { "watched": false },
             "25": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Log Horizon",
@@ -11918,7 +12307,8 @@
             "22": { "watched": true },
             "23": { "watched": true },
             "24": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Strike the Blood",
@@ -11948,7 +12338,8 @@
             "22": { "watched": false },
             "23": { "watched": false },
             "24": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "IS: Infinite Stratos 2",
@@ -11995,7 +12386,8 @@
     {
         "label": "Takanashi Rikka Kai: Gekijouban Chuunibyou demo Koi ga Shitai!",
         "url": "https://www4.animeflv.net/anime/takanashi-rikka-kai-gekijouban-chuunibyou-demo-koi-ga-shitai",
-        "episodes": { "1": { "watched": true } }
+        "episodes": { "1": { "watched": true } },
+        "__animelist_migrator_status": "skipped"
     },
     {
         "label": "Servant x Service",
@@ -12014,7 +12406,8 @@
             "11": { "watched": true },
             "12": { "watched": true },
             "13": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Danganronpa The Animation",
@@ -12033,7 +12426,8 @@
             "11": { "watched": false },
             "12": { "watched": false },
             "13": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Love Lab",
@@ -12052,7 +12446,8 @@
             "11": { "watched": true },
             "12": { "watched": true },
             "13": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Free!",
@@ -12070,7 +12465,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Chuunibyou Demo Koi ga Shitai!: Kirameki no... Slapstick Noe",
@@ -12098,7 +12494,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Valvrave the Liberator",
@@ -12116,7 +12513,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Shingeki no Kyojin",
@@ -12204,7 +12602,8 @@
             "11": { "watched": true },
             "12": { "watched": true },
             "13": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Hataraku Maou-sama!",
@@ -12223,7 +12622,8 @@
             "11": { "watched": true },
             "12": { "watched": true },
             "13": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "skipped"
     },
     {
         "label": "Tamako Market",
@@ -12241,7 +12641,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Ore no Kanojo to Osananajimi ga Shuraba Sugiru",
@@ -12260,7 +12661,8 @@
             "11": { "watched": true },
             "12": { "watched": true },
             "13": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Maoyu Mao Yuusha",
@@ -12278,7 +12680,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Chuunibyou demo Koi ga Shitai!: Depth of Field - Ai to Nikus",
@@ -12359,7 +12762,8 @@
             "22": { "watched": true },
             "23": { "watched": true },
             "24": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Sukitte Iinayo",
@@ -12379,7 +12783,8 @@
             "12": { "watched": true },
             "13": { "watched": true },
             "14": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "JoJo's Bizarre Adventure The Animation",
@@ -12429,7 +12834,8 @@
             "11": { "watched": true },
             "12": { "watched": true },
             "13": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "skipped"
     },
     {
         "label": "Zetsuen no Tempest",
@@ -12459,7 +12865,8 @@
             "22": { "watched": false },
             "23": { "watched": false },
             "24": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Chuunibyou demo Koi ga Shitai!",
@@ -12495,7 +12902,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Tonari no Kaibutsu-kun",
@@ -12515,7 +12923,8 @@
             "12": { "watched": true },
             "13": { "watched": true },
             "14": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Kamisama Hajimemashita",
@@ -12544,7 +12953,8 @@
             "1": { "watched": false },
             "2": { "watched": false },
             "3": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Guilty Crown: Lost Christmas",
@@ -12617,7 +13027,8 @@
             "10": { "watched": true },
             "11": { "watched": true },
             "12": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Koi to Senkyo to Chocolate",
@@ -12636,7 +13047,8 @@
             "11": { "watched": true },
             "12": { "watched": true },
             "13": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Campione!",
@@ -12655,7 +13067,8 @@
             "11": { "watched": false },
             "12": { "watched": false },
             "13": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Kingdom",
@@ -12699,7 +13112,8 @@
             "36": { "watched": false },
             "37": { "watched": false },
             "38": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Hyouka",
@@ -12727,7 +13141,8 @@
             "20": { "watched": true },
             "21": { "watched": true },
             "22": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Jormungand",
@@ -12745,7 +13160,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Tasogare Otome x Amnesia",
@@ -12764,7 +13180,8 @@
             "11": { "watched": true },
             "12": { "watched": true },
             "13": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Nazo no Kanojo X",
@@ -12784,7 +13201,8 @@
             "12": { "watched": true },
             "13": { "watched": true },
             "14": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Sankarea",
@@ -12806,7 +13224,8 @@
             "13": { "watched": true },
             "14": { "watched": false },
             "15": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Amagami SS Plus Especial",
@@ -12837,7 +13256,8 @@
             "11": { "watched": false },
             "12": { "watched": false },
             "13": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Inu x Boku SS",
@@ -12856,7 +13276,8 @@
             "11": { "watched": false },
             "12": { "watched": false },
             "13": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Another",
@@ -12875,7 +13296,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "High School DxD",
@@ -12899,7 +13321,8 @@
             "16": { "watched": false },
             "17": { "watched": false },
             "18": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Amagami SS Plus",
@@ -13002,7 +13425,8 @@
             "11": { "watched": false },
             "12": { "watched": false },
             "13": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Maken-Ki!",
@@ -13020,7 +13444,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Chihayafuru",
@@ -13051,7 +13476,8 @@
             "23": { "watched": false },
             "24": { "watched": false },
             "25": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Maji de Watashi ni Koi Shinasai!!",
@@ -13069,12 +13495,14 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Hotarubi no Mori e",
         "url": "https://www4.animeflv.net/anime/hotarubi-no-mori-e",
-        "episodes": { "1": { "watched": true } }
+        "episodes": { "1": { "watched": true } },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Blood-C",
@@ -13092,7 +13520,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Kaichou wa Maid-sama!: Omake dayo!",
@@ -13128,7 +13557,8 @@
             "23": { "watched": false },
             "24": { "watched": false },
             "25": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Deadman Wonderland",
@@ -13147,7 +13577,8 @@
             "11": { "watched": false },
             "12": { "watched": false },
             "13": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Ano Hi Mita Hana no Namae o Boku-tachi wa Mada Shiranai",
@@ -13164,7 +13595,8 @@
             "9": { "watched": false },
             "10": { "watched": false },
             "11": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Seitokai Yakuindomo OVA",
@@ -13208,7 +13640,8 @@
             "22": { "watched": false },
             "23": { "watched": false },
             "24": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Nichijou",
@@ -13272,7 +13705,8 @@
             "22": { "watched": false },
             "23": { "watched": false },
             "24": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Infinite Stratos",
@@ -13310,7 +13744,8 @@
             "12": { "watched": false },
             "13": { "watched": false },
             "14": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Arakawa Under The Bridge X Bridge",
@@ -13348,7 +13783,8 @@
             "11": { "watched": true },
             "12": { "watched": true },
             "13": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Ore No Imouto Ga Konnani Kawaii Wake Ga Nai",
@@ -13370,7 +13806,8 @@
             "14": { "watched": false },
             "15": { "watched": false },
             "16": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "MM!",
@@ -13397,7 +13834,8 @@
             "19": { "watched": false },
             "20": { "watched": false },
             "21": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Seitokai Yakuindomo",
@@ -13490,7 +13928,8 @@
             "13": { "watched": true },
             "14": { "watched": true },
             "15": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Kaichou wa maid sama!",
@@ -13540,7 +13979,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Kimi ni Todoke",
@@ -13571,7 +14011,8 @@
             "23": { "watched": true },
             "24": { "watched": true },
             "25": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Sora no Otoshimono",
@@ -13591,7 +14032,8 @@
             "12": { "watched": false },
             "13": { "watched": false },
             "14": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "God Eater Prologue",
@@ -13601,7 +14043,8 @@
     {
         "label": "Cencoroll",
         "url": "https://www4.animeflv.net/anime/cencoroll",
-        "episodes": { "1": { "watched": false } }
+        "episodes": { "1": { "watched": false } },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "K-ON!",
@@ -13621,7 +14064,8 @@
             "12": { "watched": false },
             "13": { "watched": false },
             "14": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Koukaku no Regios",
@@ -13651,7 +14095,8 @@
             "22": { "watched": true },
             "23": { "watched": true },
             "24": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "White Album",
@@ -13670,7 +14115,8 @@
             "11": { "watched": false },
             "12": { "watched": false },
             "13": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Toaru Majutsu no Index",
@@ -13700,7 +14146,8 @@
             "22": { "watched": false },
             "23": { "watched": false },
             "24": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Natsume Yuujin-Chou",
@@ -13719,7 +14166,8 @@
             "11": { "watched": false },
             "12": { "watched": false },
             "13": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Code Geass: R2",
@@ -13781,7 +14229,8 @@
             "23": { "watched": true },
             "24": { "watched": true },
             "25": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "To Love Ru",
@@ -13812,7 +14261,8 @@
             "24": { "watched": false },
             "25": { "watched": false },
             "26": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Spice and Wolf",
@@ -13831,7 +14281,8 @@
             "11": { "watched": false },
             "12": { "watched": false },
             "13": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Rosario + Vampire",
@@ -13850,7 +14301,8 @@
             "11": { "watched": false },
             "12": { "watched": false },
             "13": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Gyakkyou Burai Kaiji: Ultimate Survivor ",
@@ -13881,7 +14333,8 @@
             "24": { "watched": false },
             "25": { "watched": false },
             "26": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Kaze no Stigma",
@@ -13911,7 +14364,8 @@
             "22": { "watched": true },
             "23": { "watched": true },
             "24": { "watched": true }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Lovely Complex",
@@ -13941,7 +14395,8 @@
             "22": { "watched": false },
             "23": { "watched": false },
             "24": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Tengen Toppa Gurren Lagann",
@@ -13972,12 +14427,14 @@
             "25": { "watched": false },
             "26": { "watched": false },
             "27": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Byousoku 5 Centimeter",
         "url": "https://www4.animeflv.net/anime/byousoku-5-centimeter",
-        "episodes": { "1": { "watched": false } }
+        "episodes": { "1": { "watched": false } },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Nodame Cantabile",
@@ -14007,7 +14464,8 @@
             "22": { "watched": false },
             "23": { "watched": false },
             "24": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Shijou Saikyou no Deshi Kenichi",
@@ -14038,7 +14496,8 @@
             "48": { "watched": false },
             "49": { "watched": false },
             "50": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Code Geass",
@@ -14100,7 +14559,8 @@
             "24": { "watched": false },
             "25": { "watched": false },
             "26": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Zero no Tsukaima",
@@ -14119,7 +14579,8 @@
             "11": { "watched": false },
             "12": { "watched": false },
             "13": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Black Lagoon",
@@ -14137,7 +14598,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "NANA",
@@ -14168,7 +14630,8 @@
             "45": { "watched": false },
             "46": { "watched": false },
             "47": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Gintama",
@@ -14199,7 +14662,8 @@
             "199": { "watched": false },
             "200": { "watched": false },
             "201": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Hellsing Ultimate",
@@ -14234,7 +14698,8 @@
             "11": { "watched": false },
             "12": { "watched": false },
             "13": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Monster",
@@ -14284,7 +14749,8 @@
             "11": { "watched": false },
             "12": { "watched": false },
             "13": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Hellsing",
@@ -14364,7 +14830,8 @@
             "22": { "watched": false },
             "23": { "watched": false },
             "24": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Neon Genesis Evangelion",
@@ -14468,7 +14935,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Hikaru ga Shinda Natsu",
@@ -14486,7 +14954,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Yofukashi no Uta Season 2",
@@ -14522,7 +14991,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Katainaka no Ossan, Kensei ni Naru",
@@ -14540,7 +15010,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Enen no Shouboutai: San no Shou",
@@ -14601,7 +15072,8 @@
             "22": { "watched": false },
             "23": { "watched": false },
             "24": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Kanchigai no Atelier Meister",
@@ -14619,7 +15091,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Sakamoto Days",
@@ -14647,7 +15120,8 @@
             "20": { "watched": false },
             "21": { "watched": false },
             "22": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "NegaPosi Angler",
@@ -14665,7 +15139,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Koi wa Futago de Warikirenai",
@@ -14683,7 +15158,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Kimi to Boku no Saigo no Senjou, Aruiwa Sekai ga Hajimaru Seisen Season II",
@@ -14719,7 +15195,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "The New Gate",
@@ -14737,7 +15214,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Kono Subarashii Sekai ni Shukufuku wo! 3",
@@ -14788,7 +15266,8 @@
             "6": { "watched": false },
             "7": { "watched": false },
             "8": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Gekkan Mousou Kagaku",
@@ -14806,7 +15285,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Gekai Elise",
@@ -14824,7 +15304,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Akuyaku Reijou Level 99: Watashi wa Ura-Boss desu ga Maou dewa Arimasen",
@@ -14842,7 +15323,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Kekkon Yubiwa Monogatari",
@@ -14860,7 +15342,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Sasaki to Pii-chan",
@@ -14878,7 +15361,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Jaku-Chara Tomozaki-kun 2nd Stage",
@@ -14928,7 +15412,8 @@
             "46": { "watched": false },
             "47": { "watched": false },
             "48": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Kimi no Koto ga Daidaidaidaidaisuki na 100-nin no Kanojo",
@@ -14958,7 +15443,8 @@
             "22": { "watched": false },
             "23": { "watched": false },
             "24": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Spy x Family Season 2",
@@ -14976,7 +15462,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Yuzuki-san Chi no Yonkyoudai.",
@@ -14994,7 +15481,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Dekoboko Majo no Oyako Jijou",
@@ -15012,7 +15500,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Ojou to Banken-kun",
@@ -15031,7 +15520,8 @@
             "11": { "watched": false },
             "12": { "watched": false },
             "13": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Eiyuu Kyoushitsu",
@@ -15049,7 +15539,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Dark Gathering",
@@ -15080,7 +15571,8 @@
             "23": { "watched": false },
             "24": { "watched": false },
             "25": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Seija Musou: Salaryman, Isekai de Ikinokoru Tame ni Ayumu Michi",
@@ -15098,7 +15590,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Rurouni Kenshin: Meiji Kenkaku Romantan (2023)",
@@ -15129,7 +15622,8 @@
             "45": { "watched": false },
             "46": { "watched": false },
             "47": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Masamune-kun no Revenge R",
@@ -15215,7 +15709,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Ryza no Atelier: Tokoyami no Joou to Himitsu no Kakurega",
@@ -15233,7 +15728,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Ayaka",
@@ -15251,7 +15747,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Genjitsu no Yohane: Sunshine in the Mirror",
@@ -15270,7 +15767,8 @@
             "11": { "watched": false },
             "12": { "watched": false },
             "13": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Niehime to Kemono no Ou",
@@ -15300,7 +15798,8 @@
             "22": { "watched": false },
             "23": { "watched": false },
             "24": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Majutsushi Orphen Hagure Tabi: Seiiki-hen",
@@ -15367,7 +15866,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Isekai Shoukan wa Nidome desu",
@@ -15385,7 +15885,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Kono Subarashii Sekai ni Bakuen wo!",
@@ -15403,7 +15904,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Tengoku Daimakyou",
@@ -15422,7 +15924,8 @@
             "11": { "watched": false },
             "12": { "watched": false },
             "13": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Ayakashi Triangle",
@@ -15440,7 +15943,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Eiyuuou, Bu wo Kiwameru Tame Tenseisu: Soshite, Sekai Saikyou no Minarai Kishi♀",
@@ -15458,7 +15962,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Isekai Nonbiri Nouka",
@@ -15476,7 +15981,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Hyouken no Majutsushi ga Sekai wo Suberu",
@@ -15494,7 +16000,8 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Inu ni Nattara Suki na Hito ni Hirowareta.",
@@ -15514,7 +16021,8 @@
             "12": { "watched": false },
             "13": { "watched": false },
             "14": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     },
     {
         "label": "Tokyo 24-ku",
@@ -15532,6 +16040,7 @@
             "10": { "watched": false },
             "11": { "watched": false },
             "12": { "watched": false }
-        }
+        },
+        "__animelist_migrator_status": "resolved"
     }
 ]

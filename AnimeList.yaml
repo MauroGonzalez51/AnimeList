@@ -568,3 +568,2260 @@ entries:
       name: Kanata no Astra
       status:
           watched: true
+
+    - kind: anime
+      name: Uruwashi no Yoi no Tsuki
+      status:
+          favorite: true
+          watched: true
+
+    - kind: anime
+      name: Tamon-kun Ima Docchi!?
+      status:
+          watched: true
+      notes: Me buscare el manga, esta bastante interesante :D
+
+    - kind: anime
+      name: Kaoru Hana wa Rin to Saku
+      status:
+          favorite: true
+          watched: true
+          review: "PORQUEEEE SE TUVO QUE ACABAAAAAAAAAAAR D:"
+
+    - kind: anime
+      name: Ningen Fushin no Boukensha-tachi ga Sekai wo Sukuu you desu
+      status:
+          episode: 6
+          progress:
+              - on-hold
+
+    - kind: anime
+      name: Sawaranaide Kotesashi-kun
+      status:
+          watched: true
+
+    - kind: anime
+      name: Saigo ni Hitotsu dake Onegai shitemo Yoroshii deshou ka
+      status:
+          watched: true
+
+    - kind: anime
+      name: Mugen Gacha
+
+    - kind: anime
+      name: Towa no Yuugure
+
+    - kind: universe
+      name: Kaijuu 8-gou
+      children:
+          - kind: anime
+            name: Kaijuu 8-gou
+            chronology: 1st Season
+            status:
+                watched: true
+
+          - kind: anime
+            name: Kaijuu 8-gou 2nd Season
+            chronology: 2nd Season
+            status:
+                watched: true
+
+    - kind: anime
+      name: Tougen Anki
+      status:
+          watched: true
+
+    - kind: universe
+      name: Tate no Yuusha no Nariagari
+      children:
+          - kind: anime
+            name: Tate no Yuusha no Nariagari
+            chronology: 1st Season
+            status:
+                watched: true
+
+          - kind: anime
+            name: Tate no Yuusha no Nariagari Season 2
+            chronology: 2nd Season
+            status:
+                watched: true
+
+          - kind: anime
+            name: Tate no Yuusha no Nariagari Season 3
+            chronology: 3rd Season
+            status:
+                watched: true
+
+          - kind: anime
+            name: Tate no Yuusha no Nariagari Season 4
+            chronology: 4th Season
+            status:
+                watched: true
+
+    - kind: anime
+      name: Gachiakuta
+      status:
+          watched: true
+
+    - kind: anime
+      name: "Isekai Mokushiroku Mynoghra: Hametsu no Bunmei de Hajimeru Sekai Seifuku"
+      status:
+          watched: true
+
+    - kind: anime
+      name: Ame to Kimi to
+
+    - kind: universe
+      name: Dandadan
+      children:
+          - kind: anime
+            name: Dandadan
+            chronology: 1st Season
+            status:
+                watched: true
+
+          - kind: anime
+            name: Dandadan 2nd Season
+            chronology: 2nd Season
+            status:
+                watched: true
+
+    - kind: anime
+      name: Mizu Zokusei no Mahoutsukai
+      status:
+          watched: true
+
+    - kind: anime
+      name: Danjo no Yuujou wa Seiritsu suru? (Iya, Shinai!!)
+      status:
+          watched: true
+
+    - kind: anime
+      name: Yami Healer
+
+    - kind: anime
+      name: Saikyou no Ousama, Nidome no Jinsei wa Nani wo Suru?
+
+    - kind: anime
+      name: Fuguushoku "Kanteishi" ga Jitsu wa Saikyou Datta
+      status:
+          watched: true
+
+    - kind: anime
+      name: Honey Lemon Soda
+
+    - kind: anime
+      name: Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai
+      status:
+          episode: 7
+          progress:
+              - on-hold
+              - dropped
+
+    - kind: anime
+      name: Maou 2099
+      status:
+          watched: true
+
+    - kind: anime
+      name: Tsuma, Shougakusei ni Naru.
+
+    - kind: anime
+      name: Kekkon suru tte, Hontou desu ka
+      status:
+          episode: 3
+          progress:
+              - on-hold
+              - plan-to-watch
+
+    - kind: anime
+      name: Ao no Hako
+      status:
+          watched: true
+
+    - kind: anime
+      name: Nageki no Bourei wa Intai shitai
+
+    - kind: anime
+      name: Bye Bye, Earth
+
+    - kind: anime
+      name: Isekai Shikkaku
+      status:
+          watched: true
+
+    - kind: anime
+      name: Shoushimin Series
+
+    - kind: anime
+      name:
+          Hazurewaku no "Joutai Ijou Skill" de Saikyou ni Natta Ore ga Subete wo
+          Juurin suru made
+      status:
+          watched: true
+
+    - kind: anime
+      name: Gimai Seikatsu
+      status:
+          watched: true
+
+    - kind: anime
+      name: Tokidoki Bosotto Russia-go de Dereru Tonari no Alya-san
+
+    - kind: anime
+      name: Unnamed Memory
+      status:
+          episode: 12
+          progress:
+              - on-hold
+
+    - kind: universe
+      name: Shinigami Bocchan to Kuro Maid
+      children:
+          - kind: anime
+            name: Shinigami Bocchan to Kuro Maid
+            chronology: 1st Season
+            status:
+                watched: true
+
+          - kind: anime
+            name: Shinigami Bocchan to Kuro Maid 2nd Season
+            chronology: 2nd Season
+            status:
+                watched: true
+
+          - kind: anime
+            name: Shinigami Bocchan to Kuro Maid 3rd Season
+            chronology: 3rd Season
+            status:
+                watched: true
+
+    - kind: anime
+      name: Tensei Kizoku, Kantei Skill de Nariagaru
+      status:
+          watched: true
+
+    - kind: anime
+      name: Jiisan Baasan Wakagaeru
+      status:
+          episode: 2
+          progress:
+              - on-hold
+              - plan-to-watch
+
+    - kind: anime
+      name: Wind Breaker
+      status:
+          watched: true
+
+    - kind: anime
+      name: Hananoi-kun to Koi no Yamai
+      status:
+          watched: true
+
+    - kind: anime
+      name: Maou no Ore ga Dorei Elf wo Yome ni Shitanda ga, Dou Medereba Ii?
+      status:
+          watched: true
+
+    - kind: anime
+      name: Majo to Yajuu
+      status:
+          watched: true
+
+    - kind: anime
+      name: Dosanko Gal wa Namara Menkoi
+      status:
+          watched: true
+
+    - kind: universe
+      name: Tsuki ga Michibiku Isekai Douchuu
+      children:
+          - kind: anime
+            name: Tsuki ga Michibiku Isekai Douchuu
+            chronology: 1st Season
+            status:
+                watched: true
+
+          - kind: anime
+            name: Tsuki ga Michibiku Isekai Douchuu 2nd Season
+            chronology: 2nd Season
+            status:
+                watched: true
+
+    - kind: anime
+      name: Oroka na Tenshi wa Akuma to Odoru
+      status:
+          watched: true
+
+    - kind: anime
+      name: Nozomanu Fushi no Boukensha
+      status:
+          watched: true
+
+    - kind: anime
+      name: Dungeon Meshi
+
+    - kind: anime
+      name: Ishura
+
+    - kind: anime
+      name: Kikansha no Mahou wa Tokubetsu desu
+      status:
+          watched: true
+
+    - kind: anime
+      name: Undead Unluck
+      status:
+          watched: true
+
+    - kind: universe
+      name: Kanojo mo Kanojo
+      children:
+          - kind: anime
+            name: Kanojo mo Kanojo
+            chronology: 1st Season
+            status:
+                watched: true
+
+          - kind: anime
+            name: Kanojo mo Kanojo Season 2
+            chronology: 2nd Season
+
+    - kind: anime
+      name: Hametsu no Oukoku
+      status:
+          watched: true
+
+    - kind: anime
+      name: Under Ninja
+      status:
+          episode: 1
+          progress:
+              - on-hold
+              - dropped
+
+    - kind: universe
+      name: Kage no Jitsuryokusha ni Naritakute!
+      children:
+          - kind: anime
+            name: Kage no Jitsuryokusha ni Naritakute!
+            chronology: 1st Season
+            status:
+                watched: true
+
+          - kind: anime
+            name: Kage no Jitsuryokusha ni Naritakute! 2nd Season
+            chronology: 2nd Season
+            status:
+                watched: true
+
+    - kind: anime
+      name: Konyaku Haki sareta Reijou wo Hirotta Ore ga, Ikenai Koto wo Oshiekomu
+      status:
+          watched: true
+
+    - kind: anime
+      name: Seiken Gakuin no Makentsukai
+
+    - kind: anime
+      name: "Shangri-La Frontier: Kusoge Hunter, Kamige ni Idoman to su"
+      status:
+          watched: true
+
+    - kind: anime
+      name: Boushoku no Berserk
+      status:
+          watched: true
+
+    - kind: anime
+      name: Helck
+      status:
+          watched: true
+
+    - kind: anime
+      name: "Synduality: Noir"
+
+    - kind: anime
+      name: "Zom 100: Zombie ni Naru made ni Shitai 100 no Koto"
+      status:
+          watched: true
+
+    - kind: anime
+      name: Liar Liar
+
+    - kind: anime
+      name: Temple
+
+    - kind: anime
+      name: Nanatsu no Maken ga Shihai suru
+      status:
+          watched: true
+
+    - kind: anime
+      name: LasTame
+
+    - kind: anime
+      name: Watashi no Shiawase na Kekkon
+      status:
+          watched: true
+
+    - kind: anime
+      name: Suki na Ko ga Megane wo Wasureta
+
+    - kind: anime
+      name: Yumemiru Danshi wa Genjitsushugisha
+      status:
+          watched: true
+
+    - kind: anime
+      name: Lv1 Maou to One Room Yuusha
+
+    - kind: anime
+      name: 5-toubun no Hanayome Movie
+
+    - kind: anime
+      name: Kimi wo Aishita Hitori no Boku e
+
+    - kind: anime
+      name: Boku ga Aishita Subete no Kimi e
+
+    - kind: anime
+      name: Dead Mount Death Play
+      status:
+          watched: true
+
+    - kind: anime
+      name: Otonari ni Ginga
+      status:
+          watched: true
+
+    - kind: anime
+      name: "Isekai One Turn Kill Neesan: Ane Douhan no Isekai Seikatsu Hajimemashita"
+
+    - kind: anime
+      name: Mashle
+      status:
+          watched: true
+
+    - kind: anime
+      name: Megami no Café Terrace
+
+    - kind: anime
+      name: Rokudou no Onna-tachi
+      status:
+          watched: true
+
+    - kind: anime
+      name: Kawaisugi Crisis
+
+    - kind: anime
+      name: Edomae Elf
+
+    - kind: anime
+      name: Yuusha ga Shinda!
+      status:
+          episode: 3
+          progress:
+              - on-hold
+              - dropped
+
+    - kind: anime
+      name: Kaminaki Sekai no Kamisama Katsudou
+      status:
+          watched: true
+
+    - kind: anime
+      name: Skip to Loafer
+      status:
+          watched: true
+
+    - kind: anime
+      name: Iseleve
+      status:
+          episode: 13
+          progress:
+              - on-hold
+              - plan-to-watch
+
+    - kind: anime
+      name: Jijou wo Shiranai Tenkousei ga Guigui Kuru.
+
+    - kind: anime
+      name: My Home Hero
+
+    - kind: anime
+      name: Yamada-kun to Lv999 no Koi wo Suru
+      status:
+          watched: true
+
+    - kind: anime
+      name: Boku no Kokoro no Yabai Yatsu
+      status:
+          episode: 12
+          progress:
+              - on-hold
+              - plan-to-watch
+
+    - kind: anime
+      name: Kubo-san wa Mob wo Yurusanai
+      status:
+          watched: true
+
+    - kind: anime
+      name: High Card
+      status:
+          episode: 24
+          progress:
+              - on-hold
+
+    - kind: universe
+      name: Vinland Saga
+      children:
+          - kind: anime
+            name: Vinland Saga
+            chronology: 1st Season
+            status:
+                watched: true
+
+          - kind: anime
+            name: Vinland Saga Season 2
+            chronology: 2nd Season
+            status:
+                episode: 3
+                progress:
+                    - on-hold
+
+    - kind: anime
+      name: Benriya Saitou-san, Isekai ni Iku
+
+    - kind: universe
+      name: Kyokou Suiri
+      children:
+          - kind: anime
+            name: Kyokou Suiri
+            chronology: 1st Season
+            status:
+                watched: true
+
+          - kind: anime
+            name: Kyokou Suiri Season 2
+            chronology: 2nd Season
+            status:
+                watched: true
+
+    - kind: anime
+      name: Kaiko sareta Ankoku Heishi (30-dai) no Slow na Second Life
+      status:
+          watched: true
+
+    - kind: anime
+      name:
+          Tsundere Akuyaku Reijou Liselotte to Jikkyou no Endou-kun to Kaisetsu no
+          Kobayashi-san
+
+    - kind: anime
+      name: Spy Kyoushitsu
+      status:
+          episode: 12
+          progress:
+              - on-hold
+              - plan-to-watch
+
+    - kind: anime
+      name: Koori Zokusei Danshi to Cool na Douryou Joshi
+      status:
+          watched: true
+
+    - kind: anime
+      name: Tensei Oujo to Tensai Reijou no Mahou Kakumei
+
+    - kind: anime
+      name: "Arknights: Reimei Zensou"
+
+    - kind: anime
+      name: Renai Flops
+      status:
+          watched: true
+
+    - kind: anime
+      name: Chainsaw Man
+      status:
+          watched: true
+
+    - kind: anime
+      name: Fuufu Ijou, Koibito Miman.
+      status:
+          watched: true
+
+    - kind: anime
+      name: Bocchi the Rock!
+
+    - kind: anime
+      name: Shinobi no Ittoki
+
+    - kind: anime
+      name:
+          Yuusha Party wo Tsuihou sareta Beast Tamer, Saikyoushu no Nekomimi Shoujo
+          to Deau
+
+    - kind: anime
+      name: Koukyuu no Karasu
+
+    - kind: anime
+      name: Akuyaku Reijou nanode Last Boss wo Kattemimashita
+      status:
+          watched: true
+
+    - kind: anime
+      name: "Cyberpunk: Edgerunners"
+      status:
+          watched: true
+
+    - kind: anime
+      name: Fuuto Tantei
+
+    - kind: anime
+      name: Isekai Yakkyoku
+
+    - kind: anime
+      name: Kuro no Shoukanshi
+      status:
+          watched: true
+
+    - kind: anime
+      name: Soredemo Ayumu wa Yosetekuru
+      status:
+          episode: 7
+          progress:
+              - on-hold
+
+    - kind: anime
+      name: Hoshi no Samidare
+
+    - kind: anime
+      name: Kumichou Musume to Sewagakari
+
+    - kind: anime
+      name: Mamahaha no Tsurego ga Motokano datta
+      status:
+          watched: true
+
+    - kind: anime
+      name: Isekai Meikyuu de Harem wo
+      status:
+          watched: true
+
+    - kind: anime
+      name:
+          "Tensei Kenja no Isekai Life: Dai-2 no Shokugyou wo Ete, Sekai Saikyou ni
+          Narimashita"
+      status:
+          watched: true
+
+    - kind: anime
+      name: "RWBY: Hyousetsu Teikoku"
+
+    - kind: anime
+      name: Engage Kiss
+      status:
+          watched: true
+
+    - kind: anime
+      name: Lycoris Recoil
+      status:
+          watched: true
+
+    - kind: universe
+      name: Kanojo, Okarishimasu
+      children:
+          - kind: anime
+            name: Kanojo, Okarishimasu
+            chronology: 1st Season
+            status:
+                watched: true
+
+          - kind: anime
+            name: Kanojo, Okarishimasu 2nd Season
+            chronology: 2nd Season
+
+    - kind: anime
+      name: Kakkou no Iinazuke
+
+    - kind: anime
+      name: Kawaii dake ja Nai Shikimori-san
+      status:
+          watched: true
+
+    - kind: universe
+      name: Spy x Family
+      children:
+          - kind: anime
+            name: Spy x Family
+            chronology: 1st Season
+            status:
+                watched: true
+
+          - kind: anime
+            name: Spy x Family Season 2
+            chronology: 2nd Season
+
+    - kind: anime
+      name: Koi wa Sekai Seifuku no Ato de
+      status:
+          watched: true
+
+    - kind: anime
+      name: Gaikotsu Kishi-sama, Tadaima Isekai e Odekakechuu
+      status:
+          watched: true
+
+    - kind: anime
+      name: Mahoutsukai Reimeiki
+      status:
+          episode: 1
+          progress:
+              - on-hold
+
+    - kind: anime
+      name: Heroine Tarumono! Kiraware Heroine to Naisho no Oshigoto
+      status:
+          watched: true
+
+    - kind: anime
+      name: Shijou Saikyou no Daimaou, Murabito A ni Tensei suru
+      status:
+          watched: true
+
+    - kind: anime
+      name: Otome Game Sekai wa Mob ni Kibishii Sekai desu
+
+    - kind: anime
+      name: Aharen-san wa Hakarenai
+      status:
+          watched: true
+
+    - kind: anime
+      name: Shokei Shoujo no Virgin Road
+      status:
+          watched: true
+
+    - kind: anime
+      name: Koroshi Ai
+      status:
+          watched: true
+
+    - kind: anime
+      name: Kenja no Deshi wo Nanoru Kenja
+
+    - kind: anime
+      name: Tensai Ouji no Akaji Kokka Saisei Jutsu
+      status:
+          watched: true
+
+    - kind: anime
+      name: Fantasy Bishoujo Juniku Ojisan to
+
+    - kind: anime
+      name: Baraou no Souretsu
+
+    - kind: anime
+      name: Shikkakumon no Saikyou Kenja
+
+    - kind: anime
+      name: Shuumatsu no Harem
+      status:
+          watched: true
+
+    - kind: anime
+      name: Dolls' Frontline
+
+    - kind: anime
+      name: Orient
+
+    - kind: anime
+      name: Ousama Ranking
+
+    - kind: anime
+      name: Senpai ga Uzai Kouhai no Hanashi
+      status:
+          watched: true
+
+    - kind: anime
+      name: Taishou Otome Otogibanashi
+      status:
+          watched: true
+
+    - kind: anime
+      name: Platinum End
+      status:
+          watched: true
+
+    - kind: anime
+      name: Sekai Saikou no Ansatsusha, Isekai Kizoku ni Tensei suru
+      status:
+          watched: true
+
+    - kind: anime
+      name: Takt Op. Destiny
+      status:
+          watched: true
+
+    - kind: anime
+      name: Tsuki to Laika to Nosferatu
+
+    - kind: anime
+      name: Ganbare Douki-chan
+
+    - kind: anime
+      name: Jahy-sama wa Kujikenai!
+
+    - kind: anime
+      name: Megami-ryou no Ryoubo-kun.
+      status:
+          watched: true
+
+    - kind: anime
+      name: Meikyuu Black Company
+      status:
+          watched: true
+
+    - kind: universe
+      name: 100-man no Inochi no Ue ni Ore wa Tatteiru
+      children:
+          - kind: anime
+            name: 100-man no Inochi no Ue ni Ore wa Tatteiru
+            chronology: 1st Season
+            status:
+                watched: true
+
+          - kind: anime
+            name: 100-man no Inochi no Ue ni Ore wa Tatteiru 2nd Season
+            chronology: 2nd Season
+            status:
+                watched: true
+
+    - kind: anime
+      name: Shiroi Suna no Aquatope
+
+    - kind: anime
+      name: Uramichi Oniisan
+      status:
+          watched: true
+
+    - kind: anime
+      name: Tantei wa Mou, Shindeiru.
+      status:
+          watched: true
+
+    - kind: anime
+      name: Mahouka Koukou no Yuutousei
+      status:
+          watched: true
+
+    - kind: anime
+      name: Bokutachi no Remake
+      status:
+          watched: true
+
+    - kind: anime
+      name: Genjitsu Shugi Yuusha no Oukoku Saikenki
+      status:
+          watched: true
+
+    - kind: anime
+      name: Re-Main
+
+    - kind: anime
+      name: Vanitas no Carte
+      status:
+          watched: true
+
+    - kind: anime
+      name: Peach Boy Riverside
+      status:
+          watched: true
+
+    - kind: anime
+      name: Scarlet Nexus
+      status:
+          watched: true
+
+    - kind: anime
+      name: Osananajimi ga Zettai ni Makenai Love Comedy
+      status:
+          watched: true
+
+    - kind: universe
+      name: Isekai Maou to Shoukan Shoujo no Dorei Majutsu Ω
+      children:
+          - kind: anime
+            name: Isekai Maou to Shoukan Shoujo no Dorei Majutsu Ω
+            chronology: 1st Season
+            status:
+                watched: true
+
+          - kind: anime
+            name: Isekai Maou to Shoukan Shoujo no Dorei Majutsu
+            chronology: 1st Season
+            status:
+                watched: true
+
+    - kind: anime
+      name: Gokushufudou
+      status:
+          episode: 5
+          progress:
+              - on-hold
+              - plan-to-watch
+
+    - kind: anime
+      name: Kyuukyoku Shinka shita Full Dive RPG ga Genjitsu yori mo Kusoge Dattara
+      status:
+          episode: 10
+          progress:
+              - dropped
+
+    - kind: anime
+      name: Seijo no Maryoku wa Bannou Desu
+
+    - kind: anime
+      name: "Tensura Nikki: Tensei shitara Slime Datta Ken"
+
+    - kind: anime
+      name: Hige wo Soru. Soshite Joshikousei wo Hirou
+      status:
+          watched: true
+
+    - kind: anime
+      name: Mars Red
+
+    - kind: anime
+      name: Sentouin, Hakenshimasu!
+      status:
+          watched: true
+
+    - kind: anime
+      name: "Vivy: Fluorite Eye's Song"
+
+    - kind: anime
+      name: Koi to Yobu ni wa Kimochi Warui
+      status:
+          watched: true
+
+    - kind: anime
+      name: Kaifuku Jutsushi no Yarinaoshi
+
+    - kind: anime
+      name: Kemono Jihen
+      status:
+          watched: true
+
+    - kind: anime
+      name: Kumo Desu ga, Nani ka?
+
+    - kind: anime
+      name: Ore dake Haireru Kakushi Dungeon
+      status:
+          watched: true
+
+    - kind: universe
+      name: Gotoubun no Hanayome
+      children:
+          - kind: anime
+            name: Gotoubun no Hanayome
+            chronology: 1st Season
+            status:
+                watched: true
+
+          - kind: anime
+            name: Gotoubun no Hanayome 2nd Season
+            chronology: 2nd Season
+            status:
+                watched: true
+
+    - kind: anime
+      name: "2.43: Seiin Koukou Danshi Volley-bu"
+
+    - kind: anime
+      name: Hortensia Saga (TV)
+      status:
+          watched: true
+
+    - kind: anime
+      name: Dogeza de Tanondemita
+
+    - kind: anime
+      name: Kamisama ni Natta Hi
+
+    - kind: anime
+      name: Adachi to Shimamura
+      status:
+          watched: true
+
+    - kind: anime
+      name: Akudama Drive
+
+    - kind: anime
+      name: Munou na Nana
+      status:
+          episode: 3
+          progress:
+              - dropped
+
+    - kind: anime
+      name: "King's Raid: Ishi wo Tsugumono-tachi"
+      status:
+          episode: 5
+          progress:
+              - on-hold
+
+    - kind: anime
+      name: Higurashi no Naku Koro ni (2020)
+
+    - kind: universe
+      name: Muhyo to Rouji no Mahouritsu Soudan Jimusho
+      children:
+          - kind: anime
+            name: Muhyo to Rouji no Mahouritsu Soudan Jimusho
+            chronology: 1st Season
+
+          - kind: anime
+            name: Muhyo to Rouji no Mahouritsu Soudan Jimusho 2nd Season
+            chronology: 2nd Season
+
+    - kind: anime
+      name: Dokyuu Hentai HxEros
+      status:
+          watched: true
+
+    - kind: anime
+      name: "Fugou Keiji: Balance:Unlimited"
+
+    - kind: anime
+      name: Gleipnir
+      status:
+          watched: true
+
+    - kind: anime
+      name: Otome Game no Hametsu Flag shika Nai Akuyaku Reijou ni Tensei
+          shiteshimatta...
+
+    - kind: anime
+      name: Arte
+
+    - kind: anime
+      name: Ishuzoku Reviewers
+
+    - kind: anime
+      name: Plunderer
+      status:
+          watched: true
+
+    - kind: anime
+      name: Darwin's Game
+
+    - kind: universe
+      name: Boku no Hero Academia
+      children:
+          - kind: anime
+            name: Boku no Hero Academia
+            chronology: 1st Season
+            status:
+                watched: true
+
+          - kind: anime
+            name: Boku no Hero Academia 2nd Season
+            chronology: 2nd Season
+            status:
+                watched: true
+
+          - kind: anime
+            name: Boku no Hero Academia 3rd Season
+            chronology: 3rd Season
+            status:
+                watched: true
+
+          - kind: anime
+            name: Boku no Hero Academia 4th Season
+            chronology: 4th Season
+            status:
+                watched: true
+
+    - kind: anime
+      name: Hoshiai no Sora
+
+    - kind: anime
+      name: No Guns Life
+
+    - kind: anime
+      name: Babylon
+
+    - kind: anime
+      name: Val x Love
+
+    - kind: universe
+      name: Kono Oto Tomare!
+      children:
+          - kind: anime
+            name: Kono Oto Tomare!
+            chronology: 1st Season
+            status:
+                watched: true
+
+          - kind: anime
+            name: Kono Oto Tomare! 2nd Season
+            chronology: 2nd Season
+            status:
+                watched: true
+
+    - kind: anime
+      name: Black Fox
+
+    - kind: anime
+      name: Choujin Koukousei-tachi wa Isekai demo Yoyuu de Ikinuku you desu!
+      status:
+          watched: true
+
+    - kind: anime
+      name: "Shinchou Yuusha: Kono Yuusha ga Ore Tueee Kuse ni Shinchou Sugiru"
+      status:
+          watched: true
+
+    - kind: universe
+      name: Radiant
+      children:
+          - kind: anime
+            name: Radiant
+            chronology: 1st Season
+
+          - kind: anime
+            name: Radiant 2nd Season
+            chronology: 2nd Season
+
+    - kind: anime
+      name: Tenki no Ko
+      status:
+          watched: true
+
+    - kind: anime
+      name:
+          Tsuujou Kougeki ga Zentai Kougeki de Ni-kai Kougeki no Okaasan wa Suki
+          Desu ka
+      status:
+          watched: true
+
+    - kind: anime
+      name: Given
+
+    - kind: anime
+      name: Kawaikereba Hentai demo Suki ni Natte Kuremasu ka?
+      status:
+          watched: true
+
+    - kind: anime
+      name: Araburu Kisetsu no Otome-domo yo.
+
+    - kind: anime
+      name: Dumbbell Nan Kilo Moteru?
+      status:
+          episode: 3
+          progress:
+              - on-hold
+              - plan-to-watch
+
+    - kind: anime
+      name: Sounan Desu ka?
+
+    - kind: anime
+      name: Kimi to, Nami ni Noretara
+      status:
+          watched: true
+
+    - kind: anime
+      name: Kenja no Mago
+      status:
+          watched: true
+
+    - kind: anime
+      name: Isekai Quartet
+      status:
+          episode: 1
+          progress:
+              - on-hold
+
+    - kind: anime
+      name: Nande Koko ni Sensei ga!?
+      status:
+          watched: true
+
+    - kind: anime
+      name: Shoumetsu Toshi
+
+    - kind: anime
+      name: Fairy Gone
+      status:
+          episode: 2
+          progress:
+              - on-hold
+
+    - kind: anime
+      name: Hitoribocchi no Marumaru Seikatsu
+
+    - kind: anime
+      name: Midara na Ao-chan wa Benkyou ga Dekinai
+      status:
+          watched: true
+
+    - kind: anime
+      name: Kono Yo no Hate de Koi wo Utau Shoujo YU-NO
+      status:
+          watched: true
+
+    - kind: anime
+      name: Manaria Friends
+      status:
+          watched: true
+
+    - kind: anime
+      name: Domestic na Kanojo
+      status:
+          watched: true
+
+    - kind: anime
+      name: Mahou Shoujo Tokushusen Asuka
+
+    - kind: universe
+      name: "3D Kanojo: Real Girl"
+      children:
+          - kind: anime
+            name: "3D Kanojo: Real Girl"
+            chronology: 1st Season
+            status:
+                watched: true
+
+          - kind: anime
+            name: "3D Kanojo: Real Girl 2nd Season"
+            chronology: 2nd Season
+            status:
+                watched: true
+
+    - kind: universe
+      name: Kakegurui
+      children:
+          - kind: anime
+            name: Kakegurui
+            chronology: 1st Season
+            status:
+                watched: true
+
+          - kind: anime
+            name: Kakegurui
+            chronology: 1st Season
+            status:
+                watched: true
+
+    - kind: anime
+      name: Watashi ni Tenshi ga Maiorita!
+
+    - kind: anime
+      name: Dororo
+      status:
+          watched: true
+
+    - kind: anime
+      name: Ore ga Suki nano wa Imouto dakedo Imouto ja Nai
+
+    - kind: anime
+      name: SSSS.Gridman
+      status:
+          watched: true
+
+    - kind: anime
+      name: Irozuku Sekai no Ashita kara
+      status:
+          watched: true
+
+    - kind: anime
+      name: Kishuku Gakkou no Juliet
+      status:
+          watched: true
+
+    - kind: anime
+      name: Yagate Kimi ni Naru
+
+    - kind: anime
+      name: Kimi no Suizou wo Tabetai
+      status:
+          watched: true
+
+    - kind: anime
+      name: Yuragi-sou no Yuuna-san
+
+    - kind: anime
+      name: "Tenrou: Sirius the Jaeger"
+
+    - kind: anime
+      name: Hyakuren no Haou to Seiyaku no Valkyria
+
+    - kind: anime
+      name: Satsuriku no Tenshi
+
+    - kind: anime
+      name: Wotaku ni Koi wa Muzukashii
+      status:
+          watched: true
+
+    - kind: anime
+      name: Devils Line
+      status:
+          watched: true
+
+    - kind: anime
+      name: Persona 5 the Animation
+
+    - kind: anime
+      name: Akkun to Kanojo
+      status:
+          watched: true
+
+    - kind: anime
+      name: Tada-kun wa Koi wo Shinai
+      status:
+          watched: true
+
+    - kind: anime
+      name: Saredo Tsumibito wa Ryuu to Odoru
+      status:
+          watched: true
+
+    - kind: anime
+      name: "ReLIFE: Kanketsu-hen"
+
+    - kind: anime
+      name: Darling in the FranXX
+      status:
+          watched: true
+
+    - kind: anime
+      name: Killing Bites
+
+    - kind: anime
+      name: Koi wa Ameagari no You ni
+      status:
+          watched: true
+
+    - kind: anime
+      name: Death March kara Hajimaru Isekai Kyousoukyoku
+      status:
+          episode: 9
+          progress:
+              - on-hold
+
+    - kind: anime
+      name: 25-sai no Jyoshikousei
+      status:
+          watched: true
+
+    - kind: anime
+      name: Ryuuou no Oshigoto!
+
+    - kind: anime
+      name: Citrus
+      status:
+          watched: true
+
+    - kind: anime
+      name: Grancrest Senki
+      status:
+          watched: true
+
+    - kind: anime
+      name: Itsudatte Bokura no Koi wa 10 cm Datta.
+
+    - kind: anime
+      name: Dies Irae
+
+    - kind: anime
+      name: Inuyashiki
+      status:
+          watched: true
+
+    - kind: anime
+      name: Boku no Kanojo ga Majimesugiru Sho-bitch na Ken
+      status:
+          watched: true
+
+    - kind: anime
+      name: Net-juu no Susume
+      status:
+          watched: true
+
+    - kind: anime
+      name: Animegataris
+
+    - kind: anime
+      name: Imouto sae Ireba Ii.
+      status:
+          episode: 1
+          progress:
+              - on-hold
+
+    - kind: anime
+      name: Blend S
+      status:
+          watched: true
+
+    - kind: anime
+      name: Houseki no Kuni (TV)
+      status:
+          episode: 1
+          progress:
+              - on-hold
+
+    - kind: anime
+      name: Just Because!
+      status:
+          watched: true
+
+    - kind: anime
+      name: Osake wa Fuufu ni Natte kara
+      status:
+          watched: true
+
+    - kind: anime
+      name: "UQ Holder!: Mahou Sensei Negima! 2"
+
+    - kind: anime
+      name: Gamers!
+
+    - kind: anime
+      name: Hajimete no Gal
+      status:
+          watched: true
+
+    - kind: anime
+      name: Ballroom e Youkoso
+
+    - kind: anime
+      name: Koi to Uso
+
+    - kind: anime
+      name: Tsurezure Children
+      status:
+          watched: true
+
+    - kind: anime
+      name: Isekai Shokudou
+
+    - kind: anime
+      name: Aho Girl
+      status:
+          watched: true
+
+    - kind: anime
+      name: Keppeki Danshi! Aoyama-kun
+
+    - kind: anime
+      name: Zero kara Hajimeru Mahou no Sho
+      status:
+          watched: true
+
+    - kind: anime
+      name: Eromanga-sensei
+
+    - kind: anime
+      name: Tsuki ga Kirei
+      status:
+          watched: true
+
+    - kind: anime
+      name: Renai Boukun
+      status:
+          watched: true
+
+    - kind: anime
+      name: Seikaisuru Kado
+
+    - kind: anime
+      name: Rokudenashi Majutsu Koushi to Akashic Records
+      status:
+          watched: true
+
+    - kind: anime
+      name: Kuzu no Honkai
+      status:
+          watched: true
+
+    - kind: anime
+      name: One Room
+
+    - kind: anime
+      name: "Chain Chronicle: Haecceitas no Hikari"
+      status:
+          watched: true
+
+    - kind: anime
+      name: Fuuka
+      status:
+          watched: true
+
+    - kind: anime
+      name: Youjo Senki
+
+    - kind: anime
+      name: Seiren
+      status:
+          watched: true
+
+    - kind: anime
+      name: Suki ni Naru Sono Shunkan wo
+
+    - kind: anime
+      name: Watashi ga Motete Dousunda
+      status:
+          watched: true
+
+    - kind: anime
+      name: Nanbaka
+      status:
+          episode: 4
+          progress:
+              - on-hold
+              - dropped
+
+    - kind: anime
+      name: "Touken Ranbu: Hanamaru"
+
+    - kind: anime
+      name: Koe no Katachi
+      status:
+          watched: true
+
+    - kind: anime
+      name: Kimi no Na wa
+
+    - kind: anime
+      name: Qualidea Code
+      status:
+          watched: true
+
+    - kind: anime
+      name: Handa-kun
+      status:
+          episode: 2
+          progress:
+              - on-hold
+
+    - kind: anime
+      name: Kono Bijutsubu ni wa Mondai ga Aru!
+      status:
+          watched: true
+
+    - kind: anime
+      name: Masou Gakuen HxH
+
+    - kind: anime
+      name: Servamp
+      status:
+          episode: 7
+          progress:
+              - on-hold
+              - dropped
+
+    - kind: anime
+      name: Amaama to Inazuma
+      status:
+          watched: true
+
+    - kind: anime
+      name: Orange
+      status:
+          watched: true
+
+    - kind: anime
+      name: Rewrite
+
+    - kind: anime
+      name: Fukigen na Mononokean
+
+    - kind: anime
+      name: "Zutto Mae kara Suki deshita.: Kokuhaku Jikkou Iinkai"
+
+    - kind: anime
+      name: Flying Witch
+
+    - kind: anime
+      name: Kiznaiver
+      status:
+          watched: true
+
+    - kind: anime
+      name: Sakamoto desu ga?
+      status:
+          watched: true
+
+    - kind: anime
+      name: Koutetsujou no Kabaneri
+      status:
+          watched: true
+
+    - kind: anime
+      name: Netoge no Yome wa Onnanoko ja Nai to Omotta?
+      status:
+          watched: true
+
+    - kind: anime
+      name: Sousei no Onmyouji
+      status:
+          watched: true
+
+    - kind: anime
+      name: "Seisen Cerberus: Ryuukoku no Fatalite"
+
+    - kind: anime
+      name: "Noblesse: Awakening"
+
+    - kind: anime
+      name: Saijaku Muhai no Bahamut
+      status:
+          watched: true
+
+    - kind: anime
+      name: Hai to Gensou no Grimgar
+
+    - kind: anime
+      name: Nijiiro Days
+      status:
+          watched: true
+
+    - kind: anime
+      name: Koukaku no Pandora
+
+    - kind: anime
+      name: Divine Gate
+
+    - kind: anime
+      name: Musaigen no Phantom World
+
+    - kind: anime
+      name: "Haruchika: Haruta to Chika wa Seishun Suru"
+
+    - kind: anime
+      name: Shoujo-tachi wa Kouya wo Mezasu
+
+    - kind: anime
+      name: "Noblesse: Pamyeol-ui Sijak"
+      status:
+          watched: true
+
+    - kind: anime
+      name: "Valkyrie Drive: Mermaid"
+
+    - kind: anime
+      name: Taimadou Gakuen 35 Shiken Shoutai
+
+    - kind: anime
+      name: Dance with Devils
+
+    - kind: anime
+      name: Gakusen Toshi Asterisk
+
+    - kind: anime
+      name: Rakudai Kishi no Cavalry
+      status:
+          watched: true
+
+    - kind: anime
+      name: Heavy Object
+
+    - kind: anime
+      name: Kuusen Madoushi Kouhosei no Kyoukan
+
+    - kind: anime
+      name: Himouto! Umaru-chan
+
+    - kind: anime
+      name: Bikini Warriors
+
+    - kind: anime
+      name: Jitsu wa Watashi wa
+      status:
+          watched: true
+
+    - kind: anime
+      name: Charlotte
+      status:
+          watched: true
+
+    - kind: anime
+      name: Rokka no Yuusha
+      status:
+          watched: true
+
+    - kind: anime
+      name: Shimoneta to Iu Gainen ga Sonzai Shinai Taikutsu na Sekai
+      status:
+          watched: true
+
+    - kind: anime
+      name: Okusama ga Seito Kaichou!
+
+    - kind: anime
+      name: Hibike! Euphonium
+
+    - kind: anime
+      name: Plastic Memories
+      status:
+          watched: true
+
+    - kind: anime
+      name: Kekkai Sensen
+
+    - kind: anime
+      name: Shokugeki no Souma
+
+    - kind: anime
+      name: Aki no Kanade
+
+    - kind: anime
+      name: Ansatsu Kyoushitsu (TV)
+
+    - kind: anime
+      name: Shinmai Maou no Testament
+      status:
+          watched: true
+
+    - kind: anime
+      name: Shigatsu wa Kimi no Uso
+      status:
+          watched: true
+
+    - kind: anime
+      name: Ore, Twintails ni Narimasu
+
+    - kind: anime
+      name: "Kiseijuu: Sei no Kakuritsu"
+      status:
+          watched: true
+
+    - kind: anime
+      name: Trinity Seven
+      status:
+          episode: 12
+          progress:
+              - on-hold
+              - dropped
+
+    - kind: anime
+      name: Inou-Battle wa Nichijou-kei no Naka de
+
+    - kind: universe
+      name: Shingeki no Bahamut
+      children:
+          - kind: anime
+            name: "Shingeki no Bahamut: Genesis"
+            status:
+                watched: true
+
+          - kind: anime
+            name: "Shingeki no Bahamut: Virgin Soul"
+            status:
+                progress:
+                    - plan-to-watch
+
+    - kind: anime
+      name: Ookami Shoujo to Kuro Ouji
+      status:
+          watched: true
+
+    - kind: anime
+      name: Grisaia no Kajitsu
+
+    - kind: anime
+      name: Madan no Ou to Vanadis
+      status:
+          watched: true
+
+    - kind: anime
+      name: Ao Haru Ride
+      status:
+          watched: true
+
+    - kind: anime
+      name: Akame ga Kill!
+      status:
+          watched: true
+
+    - kind: anime
+      name: Gekkan Shoujo Nozaki-kun
+      status:
+          watched: true
+
+    - kind: anime
+      name: Barakamon
+
+    - kind: anime
+      name: Black Bullet
+
+    - kind: anime
+      name: Isshuukan Friends.
+      status:
+          watched: true
+
+    - kind: anime
+      name: Captain Earth
+
+    - kind: anime
+      name: Akuma no Riddle
+
+    - kind: anime
+      name: Inari Konkon Koi Iroha
+
+    - kind: anime
+      name: Mahou Sensou
+
+    - kind: anime
+      name: Mikakunin de Shinkoukei
+      status:
+          watched: true
+
+    - kind: anime
+      name: Buddy Complex
+
+    - kind: anime
+      name: Witch Craft Works
+      status:
+          watched: true
+
+    - kind: anime
+      name: Saikin, Imouto no Yousu ga Chotto Okashiinda ga
+
+    - kind: anime
+      name: Tokyo Ravens
+
+    - kind: anime
+      name: "Magi: The Kingdom of Magic"
+
+    - kind: anime
+      name: Golden Time
+      status:
+          watched: true
+
+    - kind: anime
+      name: Strike the Blood
+
+    - kind: anime
+      name: Servant x Service
+      status:
+          watched: true
+
+    - kind: anime
+      name: Danganronpa The Animation
+
+    - kind: anime
+      name: Love Lab
+      status:
+          watched: true
+
+    - kind: anime
+      name: Free!
+
+    - kind: anime
+      name: Hentai Ouji to Warawanai Neko
+
+    - kind: anime
+      name: Valvrave the Liberator
+
+    - kind: anime
+      name: Devil Survivor 2 The Animation
+      status:
+          watched: true
+
+    - kind: anime
+      name: Tamako Market
+
+    - kind: anime
+      name: Ore no Kanojo to Osananajimi ga Shuraba Sugiru
+      status:
+          watched: true
+
+    - kind: anime
+      name: Maoyu Mao Yuusha
+      status:
+          watched: true
+
+    - kind: anime
+      name: Sakurasou no Pet na Kanojo
+      status:
+          watched: true
+
+    - kind: anime
+      name: Sukitte Iinayo
+      status:
+          watched: true
+
+    - kind: anime
+      name: Zetsuen no Tempest
+
+    - kind: anime
+      name: Btooom!
+      status:
+          watched: true
+
+    - kind: anime
+      name: Tonari no Kaibutsu-kun
+      status:
+          watched: true
+
+    - kind: anime
+      name: Hori-san to Miyamura-kun
+
+    - kind: anime
+      name: Dakara Boku wa, H ga Dekinai
+      status:
+          watched: true
+
+    - kind: anime
+      name: Koi to Senkyo to Chocolate
+      status:
+          watched: true
+
+    - kind: anime
+      name: Campione!
+
+    - kind: anime
+      name: Kingdom
+
+    - kind: anime
+      name: Hyouka
+      status:
+          watched: true
+
+    - kind: anime
+      name: Jormungand
+
+    - kind: anime
+      name: Tasogare Otome x Amnesia
+      status:
+          watched: true
+
+    - kind: anime
+      name: Nazo no Kanojo X
+      status:
+          watched: true
+
+    - kind: anime
+      name: Sankarea
+      status:
+          episode: 13
+          progress:
+              - on-hold
+
+    - kind: anime
+      name: Hiiro no Kakera
+
+    - kind: anime
+      name: Inu x Boku SS
+      status:
+          episode: 4
+          progress:
+              - on-hold
+
+    - kind: anime
+      name: Another
+
+    - kind: anime
+      name: High School DxD
+
+    - kind: anime
+      name: Boku wa Tomodachi ga Sukunai
+
+    - kind: anime
+      name: Maken-Ki!
+
+    - kind: anime
+      name: Chihayafuru
+
+    - kind: anime
+      name: Maji de Watashi ni Koi Shinasai!!
+
+    - kind: anime
+      name: Hotarubi no Mori e
+      status:
+          watched: true
+
+    - kind: anime
+      name: Blood-C
+
+    - kind: anime
+      name: Ao no Exorcist
+
+    - kind: anime
+      name: Deadman Wonderland
+
+    - kind: anime
+      name: Ano Hi Mita Hana no Namae o Boku-tachi wa Mada Shiranai
+
+    - kind: anime
+      name: Steins;Gate
+
+    - kind: anime
+      name: Gosick
+
+    - kind: anime
+      name: Yosuga no Sora
+
+    - kind: anime
+      name: Shinrei Tantei Yakumo
+      status:
+          watched: true
+
+    - kind: anime
+      name: Ore No Imouto Ga Konnani Kawaii Wake Ga Nai
+
+    - kind: anime
+      name: MM!
+
+    - kind: anime
+      name: Angel Beats
+      status:
+          watched: true
+
+    - kind: anime
+      name: Ladies vs Butlers!
+
+    - kind: anime
+      name: Kimi ni Todoke
+      status:
+          watched: true
+
+    - kind: anime
+      name: Sora no Otoshimono
+
+    - kind: anime
+      name: Cencoroll
+
+    - kind: anime
+      name: K-ON!
+
+    - kind: anime
+      name: Koukaku no Regios
+      status:
+          watched: true
+
+    - kind: anime
+      name: White Album
+
+    - kind: anime
+      name: Toaru Majutsu no Index
+      status:
+          episode: 9
+          progress:
+              - on-hold
+              - plan-to-watch
+
+    - kind: anime
+      name: Natsume Yuujin-Chou
+
+    - kind: anime
+      name: Itazura na Kiss
+      status:
+          watched: true
+
+    - kind: anime
+      name: To Love Ru
+
+    - kind: anime
+      name: Spice and Wolf
+
+    - kind: anime
+      name: Rosario + Vampire
+
+    - kind: anime
+      name: "Gyakkyou Burai Kaiji: Ultimate Survivor "
+
+    - kind: anime
+      name: Kaze no Stigma
+      status:
+          watched: true
+
+    - kind: anime
+      name: Lovely Complex
+      status:
+          episode: 4
+          progress:
+              - on-hold
+              - plan-to-watch
+
+    - kind: anime
+      name: Tengen Toppa Gurren Lagann
+
+    - kind: anime
+      name: Byousoku 5 Centimeter
+
+    - kind: anime
+      name: Nodame Cantabile
+
+    - kind: anime
+      name: Shijou Saikyou no Deshi Kenichi
+
+    - kind: anime
+      name: Bokura ga Ita
+
+    - kind: anime
+      name: Zero no Tsukaima
+
+    - kind: anime
+      name: Black Lagoon
+
+    - kind: anime
+      name: NANA
+
+    - kind: anime
+      name: Gintama
+
+    - kind: anime
+      name: Elfen Lied
+
+    - kind: anime
+      name: Kino no Tabi
+
+    - kind: anime
+      name: Grappler Baki
+
+    - kind: anime
+      name: Tomodachi no Imouto ga Ore ni dake Uzai
+
+    - kind: anime
+      name: Hikaru ga Shinda Natsu
+
+    - kind: anime
+      name: Mattaku Saikin no Tantei to Kitara
+
+    - kind: anime
+      name: Katainaka no Ossan, Kensei ni Naru
+
+    - kind: anime
+      name: Kijin Gentoushou
+
+    - kind: anime
+      name: Kanchigai no Atelier Meister
+
+    - kind: anime
+      name: Sakamoto Days
+
+    - kind: anime
+      name: NegaPosi Angler
+
+    - kind: anime
+      name: Koi wa Futago de Warikirenai
+
+    - kind: anime
+      name: 'Ore wa Subete wo "Parry" suru: Gyaku Kanchigai no Sekai Saikyou wa
+          Boukensha ni Naritai'
+
+    - kind: anime
+      name: The New Gate
+
+    - kind: anime
+      name: "Touken Ranbu Kai: Kyoden Moyuru Honnouji"
+
+    - kind: anime
+      name: Gekkan Mousou Kagaku
+
+    - kind: anime
+      name: Gekai Elise
+
+    - kind: anime
+      name: "Akuyaku Reijou Level 99: Watashi wa Ura-Boss desu ga Maou dewa Arimasen"
+
+    - kind: anime
+      name: Kekkon Yubiwa Monogatari
+
+    - kind: anime
+      name: Sasaki to Pii-chan
+
+    - kind: anime
+      name: Kusuriya no Hitorigoto
+
+    - kind: anime
+      name: Kimi no Koto ga Daidaidaidaidaisuki na 100-nin no Kanojo
+
+    - kind: anime
+      name: Yuzuki-san Chi no Yonkyoudai.
+
+    - kind: anime
+      name: Dekoboko Majo no Oyako Jijou
+
+    - kind: anime
+      name: Ojou to Banken-kun
+
+    - kind: anime
+      name: Eiyuu Kyoushitsu
+      status:
+          episode: 4
+          progress:
+              - on-hold
+              - dropped
+
+    - kind: anime
+      name: Dark Gathering
+
+    - kind: anime
+      name: "Seija Musou: Salaryman, Isekai de Ikinokoru Tame ni Ayumu Michi"
+
+    - kind: anime
+      name: "Rurouni Kenshin: Meiji Kenkaku Romantan (2023)"
+
+    - kind: anime
+      name: Uchi no Kaisha no Chiisai Senpai no Hanashi
+      status:
+          episode: 2
+          progress:
+              - on-hold
+              - plan-to-watch
+
+    - kind: anime
+      name: "Ryza no Atelier: Tokoyami no Joou to Himitsu no Kakurega"
+
+    - kind: anime
+      name: Ayaka
+
+    - kind: anime
+      name: "Genjitsu no Yohane: Sunshine in the Mirror"
+
+    - kind: anime
+      name: Niehime to Kemono no Ou
+
+    - kind: anime
+      name: Kanojo ga Koushaku-tei ni Itta Riyuu
+
+    - kind: anime
+      name: Isekai Shoukan wa Nidome desu
+
+    - kind: anime
+      name: Kono Subarashii Sekai ni Bakuen wo!
+
+    - kind: anime
+      name: Tengoku Daimakyou
+
+    - kind: anime
+      name: Ayakashi Triangle
+
+    - kind: anime
+      name:
+          "Eiyuuou, Bu wo Kiwameru Tame Tenseisu: Soshite, Sekai Saikyou no Minarai
+          Kishi"
+
+    - kind: anime
+      name: Isekai Nonbiri Nouka
+
+    - kind: anime
+      name: Hyouken no Majutsushi ga Sekai wo Suberu
+
+    - kind: anime
+      name: Inu ni Nattara Suki na Hito ni Hirowareta.
+
+    - kind: anime
+      name: Tokyo 24-ku
