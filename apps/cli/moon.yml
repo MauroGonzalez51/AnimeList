@@ -1,0 +1,27 @@
+project:
+    title: cli
+    description: command line interface to manage your list and launch studio
+
+layer: application
+
+language: rust
+
+toolchains:
+    default: cargo
+
+tasks:
+    cargo:
+        command: scripts/change-directory.sh
+        args:
+            - apps/cli
+            - cargo
+        options:
+            cache: false
+            runFromWorkspaceRoot: true
+
+    build:
+        extends: cargo
+        args:
+            - build
+        deps:
+            - studio:generate

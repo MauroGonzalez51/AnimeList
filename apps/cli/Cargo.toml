@@ -1,0 +1,21 @@
+[package]
+name = "cli"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+name = "animelist_cli"
+path = "src/lib.rs"
+
+[[bin]]
+name = "animelist"
+path = "src/main.rs"
+
+[dependencies]
+animelist-studio = { version = "0.1.0", path = "../studio/src-tauri", optional = true }
+anyhow = "1.0.105"
+clap = { version = "4.6.10", features = ["derive", "env"] }
+
+[features]
+default = ["studio"]
+studio = ["dep:animelist-studio", "animelist-studio/custom-protocol"]

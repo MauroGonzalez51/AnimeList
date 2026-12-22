@@ -5,6 +5,10 @@
             "name": "ROOT",
         },
         {
+            "path": "../apps/cli",
+            "name": "# Cli"
+        },
+        {
             "path": "../apps/studio",
             "name": "# Studio"
         },

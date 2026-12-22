@@ -15,7 +15,6 @@ workspace:
             - pnpm
             - lint
             - nuxt
-            - build
 
 tasks:
     pnpm:
@@ -49,3 +48,15 @@ tasks:
             - shadcn-vue
         options:
             cache: false
+
+    generate:
+        extends: pnpm
+        args:
+            - generate
+        inputs:
+            - "@group(nuxt_sources)"
+        outputs:
+            - .output
+        options:
+            cache: true
+            interactive: false
