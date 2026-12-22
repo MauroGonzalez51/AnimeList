@@ -2860,9 +2860,12 @@ entries:
             adaptedUntil:
                 kind: anime
                 chapter: 68
-                notes: Last episode does not cover the whole chapter
+                notes:
+                    Last episode does not cover the whole chapter, and theres a lot of
+                    missing characters/situations that were skipped
             status:
+                chapter: 135
                 progress:
-                    - plan-to-read
+                    - reading
       status:
           watched: true
