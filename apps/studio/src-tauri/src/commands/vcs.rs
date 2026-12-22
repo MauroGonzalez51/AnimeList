@@ -85,3 +85,12 @@ pub async fn vcs_commit_diff(
 ) -> Result<String, VcsError> {
     with_vcs(state, move |vcs| vcs.commit_diff(&hash, &path)).await
 }
+
+/// False when VCS is disabled or the store is not inside a repository.
+#[tauri::command]
+pub async fn vcs_available(state: State<'_, AppState>) -> Result<bool, VcsError> {
+    match with_vcs(state, |vcs| Ok(vcs.is_available())).await {
+        Err(VcsError::Disabled) => Ok(false),
+        other => other,
+    }
+}

@@ -17,9 +17,9 @@ export default function () {
     const config = useConfig();
     const manager = useStoreManager();
     const entryForm = useEntryForm();
+    const vcs = useVcsManager();
 
     const hasStore = () => Boolean(config.state.value?.store_path);
-    const vcsEnabled = () => Boolean(config.state.value?.vcs.enabled);
 
     const SIDEBAR_CONFIG: Components.Sidebar.Group[] = [
         {
@@ -45,7 +45,7 @@ export default function () {
                     actionKind: "navigation",
                     label: "layout.sidebar.vcs.label",
                     icon: LucideGitBranch,
-                    hidden: () => !vcsEnabled(),
+                    hidden: () => !vcs.available,
                     to: () => $localeRoute({ name: "vcs" }),
                 },
             ],

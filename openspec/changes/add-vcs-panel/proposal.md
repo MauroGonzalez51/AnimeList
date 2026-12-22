@@ -6,8 +6,8 @@
 
 ## What Changes
 
-- New sidebar entry opening a Source Control page, modeled on VS Code's: changes, diff, stage/unstage/discard, commit, push/pull, current branch, and commit history.
-- New `[vcs]` config section: `enabled` (default `false`) and `provider` (default `"git"`).
+- New sidebar entry, shown only when the store is inside a repository, opening a Source Control page, modeled on VS Code's: changes, diff, stage/unstage/discard, commit, push/pull, current branch, and commit history.
+- New `[vcs]` config section: `enabled` (default `true`) and `provider` (default `"git"`).
 - Backend talks to git through a provider port. The only provider, `git`, runs the system `git` binary, so auth is whatever the user already configured.
 - The repo is the one containing `store_path`.
 

@@ -7,15 +7,19 @@ Lets users version the AnimeList store from inside Studio, with a source control
 ## ADDED Requirements
 
 ### Requirement: Config gating
-The config SHALL support `vcs.enabled` (default `false`) and `vcs.provider` (default `"git"`). An existing config without a `[vcs]` section MUST still load. An unknown provider MUST fail config loading with an error naming the value.
+The config SHALL support `vcs.enabled` (default `true`) and `vcs.provider` (default `"git"`). An existing config without a `[vcs]` section MUST still load. An unknown provider MUST fail config loading with an error naming the value. The sidebar entry SHALL be shown only when `vcs.enabled` is `true` and `store_path` is inside a repository of the configured provider.
 
-#### Scenario: Disabled by default
-- **WHEN** the config has no `[vcs]` section
+#### Scenario: Enabled by default
+- **WHEN** the config has no `[vcs]` section and `store_path` is inside a git repository
+- **THEN** the sidebar shows a Source Control entry
+
+#### Scenario: Disabled
+- **WHEN** `vcs.enabled = false`
 - **THEN** the sidebar has no Source Control entry
 
-#### Scenario: Enabled
-- **WHEN** `vcs.enabled = true` and `vcs.provider = "git"`
-- **THEN** the sidebar shows a Source Control entry
+#### Scenario: Store outside a repository
+- **WHEN** `vcs.enabled = true` and `store_path` is not inside a repository, or git is missing
+- **THEN** the sidebar has no Source Control entry
 
 #### Scenario: Unknown provider
 - **WHEN** `vcs.provider = "svn"`

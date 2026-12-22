@@ -105,6 +105,8 @@ pub type VcsResult<T> = Result<T, VcsError>;
 
 /// Provider-agnostic version control port. Paths are relative to the repository root.
 pub trait VersionControl: Send + Sync {
+    /// True when the configured location is inside a repository this provider can operate on.
+    fn is_available(&self) -> bool;
     fn status(&self) -> VcsResult<Status>;
     fn diff(&self, path: &str, scope: DiffScope) -> VcsResult<String>;
     fn stage(&self, paths: &[String]) -> VcsResult<()>;
@@ -136,14 +138,14 @@ mod tests {
 
     #[test]
     fn disabled_config_yields_no_adapter() {
-        let config: Config = toml::from_str("").unwrap();
+        let config: Config = toml::from_str("[vcs]\nenabled = false").unwrap();
 
         assert!(build(&config).is_none());
     }
 
     #[test]
-    fn enabled_config_yields_adapter() {
-        let config: Config = toml::from_str("[vcs]\nenabled = true").unwrap();
+    fn default_config_yields_adapter() {
+        let config: Config = toml::from_str("").unwrap();
 
         assert!(build(&config).is_some());
     }

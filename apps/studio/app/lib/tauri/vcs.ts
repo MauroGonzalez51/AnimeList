@@ -60,6 +60,7 @@ export type VcsCommitValue = z.infer<typeof VcsCommit>;
 export type VcsErrorValue = z.infer<typeof VcsError>;
 
 export const vcsCommands = {
+    vcs_available: { result: z.boolean() },
     vcs_status: { result: VcsStatus },
     vcs_diff: {
         input: z.object({ path: z.string(), scope: VcsDiffScope }),

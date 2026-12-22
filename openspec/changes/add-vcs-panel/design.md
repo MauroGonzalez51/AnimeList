@@ -18,7 +18,7 @@ Backend: Tauri commands in `src-tauri/src/commands`, `Config` (TOML) in `config/
 - **Repo root** from `git rev-parse --show-toplevel` run in the `store_path` directory.
 - **Config:** `Config` gains `vcs: VcsConfig` with `#[serde(default)]`; `provider` is an enum `Provider { Git }`, so unknown values fail on deserialize. `AppState` builds the adapter once from config as `Option<Box<dyn VersionControl>>`; saving config rebuilds it.
 - **Async:** commands are `async` and run git via `tokio::task::spawn_blocking` (or Tauri's async runtime) so push/pull never block the UI thread.
-- **Frontend:** sidebar entry shown only when `vcs.enabled`; one page with Changes and History sections; state in a Pinia store like the existing ones.
+- **Frontend:** sidebar entry shown only when `vcs.enabled` and the adapter reports the store is inside a repository (`vcs_available`); one page with Changes and History sections; state in a Pinia store like the existing ones.
 
 ## Risks / Trade-offs
 

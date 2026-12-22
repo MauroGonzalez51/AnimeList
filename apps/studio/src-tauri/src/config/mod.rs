@@ -49,11 +49,20 @@ pub enum Provider {
     Git,
 }
 
-#[derive(Clone, Debug, Default, PartialEq, Eq, Serialize, Deserialize)]
+#[derive(Clone, Debug, PartialEq, Eq, Serialize, Deserialize)]
 #[serde(default)]
 pub struct VcsConfig {
     pub enabled: bool,
     pub provider: Provider,
+}
+
+impl Default for VcsConfig {
+    fn default() -> Self {
+        Self {
+            enabled: true,
+            provider: Provider::default(),
+        }
+    }
 }
 
 #[derive(Clone, Serialize, Deserialize, Getter, Setter)]
@@ -157,8 +166,15 @@ mod tests {
     fn config_without_vcs_section_loads_with_defaults() {
         let config: Config = toml::from_str("store_path = \"/tmp/AnimeList.yaml\"").unwrap();
 
-        assert!(!config.vcs.enabled);
+        assert!(config.vcs.enabled);
         assert_eq!(config.vcs.provider, Provider::Git);
+    }
+
+    #[test]
+    fn vcs_can_be_disabled() {
+        let config: Config = toml::from_str("[vcs]\nenabled = false").unwrap();
+
+        assert!(!config.vcs.enabled);
     }
 
     #[test]

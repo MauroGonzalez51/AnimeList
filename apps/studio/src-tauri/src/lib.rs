@@ -12,6 +12,7 @@ pub fn run() -> anyhow::Result<()> {
         .invoke_handler(tauri::generate_handler![
             commands::config::get_config,
             commands::config::save_config,
+            commands::vcs::vcs_available,
             commands::vcs::vcs_status,
             commands::vcs::vcs_diff,
             commands::vcs::vcs_stage,

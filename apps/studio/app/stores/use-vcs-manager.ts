@@ -60,6 +60,9 @@ export const useVcsManager = defineStore(NuxtKeys.Stores.VcsManager, () => {
         $i18n: { t },
     } = useNuxtApp();
 
+    const config = useConfig();
+
+    const available = ref(false);
     const status = shallowRef<VcsStatusValue | null>(null);
     const error = ref<VcsErrorValue | null>(null);
     const busy = ref(false);
@@ -76,9 +79,40 @@ export const useVcsManager = defineStore(NuxtKeys.Stores.VcsManager, () => {
     const commitFilePath = ref<string | null>(null);
     const commitDiff = ref("");
 
+    let availableToken = 0;
     let diffToken = 0;
     let historyToken = 0;
     let commitToken = 0;
+
+    async function checkAvailable() {
+        const token = ++availableToken;
+        if (!config.state.value?.vcs.enabled) {
+            available.value = false;
+            return;
+        }
+
+        try {
+            const next = await tauri.call("vcs_available");
+            if (token === availableToken) {
+                available.value = next;
+            }
+        } catch (failure: unknown) {
+            $logger.error(failure);
+            if (token === availableToken) {
+                available.value = false;
+            }
+        }
+    }
+
+    watch(
+        () => [
+            config.state.value?.store_path,
+            config.state.value?.vcs.enabled,
+            config.state.value?.vcs.provider,
+        ],
+        checkAvailable,
+        { immediate: true },
+    );
 
     function errorMessage(value: VcsErrorValue) {
         if (value.kind === "failed") {
@@ -335,6 +369,7 @@ export const useVcsManager = defineStore(NuxtKeys.Stores.VcsManager, () => {
     }
 
     return {
+        available,
         status,
         error,
         busy,

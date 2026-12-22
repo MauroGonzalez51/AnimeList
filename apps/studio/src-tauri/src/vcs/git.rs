@@ -119,6 +119,10 @@ impl GitCli {
 }
 
 impl VersionControl for GitCli {
+    fn is_available(&self) -> bool {
+        self.repo_root().is_ok()
+    }
+
     fn status(&self) -> VcsResult<Status> {
         let root = self.repo_root()?;
         let raw = self.run(
@@ -622,6 +626,20 @@ mod tests {
         assert_eq!(adapter.repo_root(), Err(VcsError::NotARepository));
         assert_eq!(missing.repo_root(), Err(VcsError::NotARepository));
         assert_eq!(unset.repo_root(), Err(VcsError::NotARepository));
+    }
+
+    #[test]
+    fn availability_follows_repository_presence() {
+        let (_repo, adapter) = init_repo();
+        let outside = TempDir::new();
+        let outside_adapter = GitCli::new(Some(outside.path().to_path_buf()));
+        let missing =
+            GitCli::new(Some(outside.path().to_path_buf())).with_program("git-does-not-exist-xyz");
+
+        assert!(adapter.is_available());
+        assert!(!outside_adapter.is_available());
+        assert!(!missing.is_available());
+        assert!(!GitCli::new(None).is_available());
     }
 
     #[test]
