@@ -3,6 +3,7 @@ import {
     LucideBug,
     LucideFlaskConical,
     LucideFolderOpen,
+    LucideGitBranch,
     LucidePlus,
     LucideRefreshCw,
     LucideUnplug,
@@ -18,6 +19,7 @@ export default function () {
     const entryForm = useEntryForm();
 
     const hasStore = () => Boolean(config.state.value?.store_path);
+    const vcsEnabled = () => Boolean(config.state.value?.vcs.enabled);
 
     const SIDEBAR_CONFIG: Components.Sidebar.Group[] = [
         {
@@ -37,6 +39,14 @@ export default function () {
                     icon: LucideArrowRightLeft,
                     hidden: () => !hasStore(),
                     to: () => $localeRoute({ name: "migrate" }),
+                },
+                {
+                    kind: "item",
+                    actionKind: "navigation",
+                    label: "layout.sidebar.vcs.label",
+                    icon: LucideGitBranch,
+                    hidden: () => !vcsEnabled(),
+                    to: () => $localeRoute({ name: "vcs" }),
                 },
             ],
         },

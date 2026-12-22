@@ -49,6 +49,7 @@ export const NuxtKeys = {
     Stores: {
         StoreManager: "stores:store-manager",
         MigratorManager: "stores:migrator-manager",
+        VcsManager: "stores:vcs-manager",
     },
     Sidebar: {
         OpenCollapsible: (group: Components.Sidebar.GroupCollapsibleKind) =>

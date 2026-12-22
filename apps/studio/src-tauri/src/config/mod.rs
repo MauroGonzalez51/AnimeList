@@ -42,10 +42,26 @@ fn contract_home(path: &Path) -> PathBuf {
     }
 }
 
+#[derive(Clone, Copy, Debug, Default, PartialEq, Eq, Serialize, Deserialize)]
+#[serde(rename_all = "lowercase")]
+pub enum Provider {
+    #[default]
+    Git,
+}
+
+#[derive(Clone, Debug, Default, PartialEq, Eq, Serialize, Deserialize)]
+#[serde(default)]
+pub struct VcsConfig {
+    pub enabled: bool,
+    pub provider: Provider,
+}
+
 #[derive(Clone, Serialize, Deserialize, Getter, Setter)]
 pub struct Config {
     store_path: Option<PathBuf>,
     store_schema_path: Option<PathBuf>,
+    #[serde(default)]
+    vcs: VcsConfig,
 }
 
 impl Config {
@@ -73,6 +89,7 @@ impl Config {
             .unwrap_or(Self {
                 store_path: None,
                 store_schema_path: None,
+                vcs: VcsConfig::default(),
             });
 
         config.store_path = config.store_path.as_deref().map(expand_home);
@@ -87,6 +104,20 @@ impl Config {
         }
 
         Ok(config)
+    }
+
+    pub fn vcs_settings(&self) -> &VcsConfig {
+        &self.vcs
+    }
+
+    /// Directory containing the store file, used to locate its repository.
+    pub fn store_directory(&self) -> Option<PathBuf> {
+        let parent = self.store_path.as_deref()?.parent()?;
+        if parent.as_os_str().is_empty() {
+            return Some(PathBuf::from("."));
+        }
+
+        Some(parent.to_path_buf())
     }
 
     pub fn allow_in_fs_scope<R: Runtime>(&self, app: &impl Manager<R>) -> anyhow::Result<()> {
@@ -110,9 +141,56 @@ impl Config {
         let stored = Self {
             store_path: self.store_path.as_deref().map(contract_home),
             store_schema_path: self.store_schema_path.as_deref().map(contract_home),
+            vcs: self.vcs.clone(),
         };
         let content = toml::to_string_pretty(&stored)?;
         std::fs::write(config_file, content)?;
         Ok(())
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn config_without_vcs_section_loads_with_defaults() {
+        let config: Config = toml::from_str("store_path = \"/tmp/AnimeList.yaml\"").unwrap();
+
+        assert!(!config.vcs.enabled);
+        assert_eq!(config.vcs.provider, Provider::Git);
+    }
+
+    #[test]
+    fn vcs_section_with_only_enabled_defaults_provider() {
+        let config: Config = toml::from_str("[vcs]\nenabled = true").unwrap();
+
+        assert!(config.vcs.enabled);
+        assert_eq!(config.vcs.provider, Provider::Git);
+    }
+
+    #[test]
+    fn unknown_provider_error_names_the_value() {
+        let error = toml::from_str::<Config>("[vcs]\nprovider = \"svn\"")
+            .err()
+            .expect("unknown provider must fail")
+            .to_string();
+
+        assert!(error.contains("svn"), "{error}");
+    }
+
+    #[test]
+    fn vcs_round_trips_through_toml_and_json() {
+        let config: Config = toml::from_str("[vcs]\nenabled = true\nprovider = \"git\"").unwrap();
+
+        let toml_back: Config = toml::from_str(&toml::to_string_pretty(&config).unwrap()).unwrap();
+        assert_eq!(toml_back.vcs, config.vcs);
+
+        let json = serde_json::to_value(&config).unwrap();
+        assert_eq!(json["vcs"]["enabled"], true);
+        assert_eq!(json["vcs"]["provider"], "git");
+
+        let json_back: Config = serde_json::from_value(json).unwrap();
+        assert_eq!(json_back.vcs, config.vcs);
     }
 }

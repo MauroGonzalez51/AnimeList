@@ -1,6 +1,7 @@
 mod commands;
 mod config;
 mod state;
+mod vcs;
 
 use state::AppState;
 use tauri::Manager;
@@ -11,6 +12,17 @@ pub fn run() -> anyhow::Result<()> {
         .invoke_handler(tauri::generate_handler![
             commands::config::get_config,
             commands::config::save_config,
+            commands::vcs::vcs_status,
+            commands::vcs::vcs_diff,
+            commands::vcs::vcs_stage,
+            commands::vcs::vcs_unstage,
+            commands::vcs::vcs_discard,
+            commands::vcs::vcs_commit,
+            commands::vcs::vcs_push,
+            commands::vcs::vcs_pull,
+            commands::vcs::vcs_log,
+            commands::vcs::vcs_commit_changes,
+            commands::vcs::vcs_commit_diff,
         ])
         .plugin(tauri_plugin_dialog::init())
         .plugin(tauri_plugin_fs::init())

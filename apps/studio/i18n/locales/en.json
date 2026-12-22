@@ -136,6 +136,83 @@
                     }
                 }
             }
+        },
+        "vcs": {
+            "tabs": {
+                "changes": "Changes",
+                "history": "History"
+            },
+            "branch": {
+                "detached": "Detached HEAD"
+            },
+            "toolbar": {
+                "refresh": "Refresh",
+                "push": "Push",
+                "pull": "Pull"
+            },
+            "changes": {
+                "staged": "Staged changes",
+                "unstaged": "Changes",
+                "empty": "No changes",
+                "stage": "Stage",
+                "unstage": "Unstage",
+                "stage_all": "Stage all",
+                "unstage_all": "Unstage all",
+                "discard": "Discard changes",
+                "select_file": "Select a file to see its diff",
+                "commit_placeholder": "Commit message",
+                "commit": "Commit"
+            },
+            "diff": {
+                "empty": "No textual diff"
+            },
+            "discard": {
+                "title": "Discard changes?",
+                "description": "Changes to {path} will be lost. This cannot be undone.",
+                "confirm": "Discard",
+                "cancel": "Cancel"
+            },
+            "history": {
+                "empty": "No commits yet",
+                "select_commit": "Select a commit to see its files"
+            },
+            "notices": {
+                "git_missing": {
+                    "title": "Git not found",
+                    "description": "Install git and make sure it is on your PATH."
+                },
+                "not_a_repository": {
+                    "title": "Not a repository",
+                    "description": "The store file is not inside a git repository."
+                },
+                "disabled": {
+                    "title": "Source control is disabled",
+                    "description": "Set vcs.enabled = true in the config file."
+                },
+                "failed": {
+                    "title": "Source control failed"
+                }
+            },
+            "success": {
+                "commit": "Commit created",
+                "push": "Pushed",
+                "pull": "Pulled"
+            },
+            "errors": {
+                "disabled": "Source control is disabled",
+                "git_missing": "git was not found on PATH",
+                "not_a_repository": "The store is not inside a repository",
+                "empty_message": "Commit message is empty",
+                "nothing_staged": "There are no staged changes",
+                "diff": "Could not load diff",
+                "stage": "Could not stage",
+                "unstage": "Could not unstage",
+                "discard": "Could not discard",
+                "history": "Could not load history",
+                "commit": "Could not commit",
+                "push": "Push failed",
+                "pull": "Pull failed"
+            }
         }
     },
     "domain": {
@@ -265,6 +342,9 @@
             },
             "migrate": {
                 "label": "Migrate Store"
+            },
+            "vcs": {
+                "label": "Source Control"
             }
         }
     },

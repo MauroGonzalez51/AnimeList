@@ -28,6 +28,8 @@ pub fn save_config(
         .save(app_directories())
         .map_err(|error| format!("could not save config: {error}"))?;
 
+    state.rebuild_vcs(&config)?;
+
     let mut current_config = state
         .get_config()
         .lock()
