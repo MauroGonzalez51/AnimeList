@@ -19,6 +19,6 @@ fn production_deps() -> Deps {
 
 fn dispatch(command: Commands, deps: &Deps) -> anyhow::Result<()> {
     match command {
-        Commands::Studio => commands::studio::handle(deps),
+        Commands::Studio { command } => commands::studio::handle(command, deps),
     }
 }
