@@ -10,7 +10,7 @@ The Rust backend mixes concerns. `Config` is both the domain model and the TOML 
 - Pure domain: `Config`, `VcsConfig`, `Provider`, VCS value types and `VcsError`. No `tauri`, `directories`, `toml` or process code.
 - New ports: `ConfigStore` (load/save), `FsAccess` (allow a path for the frontend), `VersionControl` (moved), `VcsFactory` (build a provider from config), `ConfigObserver` (react to saved config).
 - New application services: `ConfigService` (get, save with scope, persist and notify) and `VcsService` (holds the current provider, maps "disabled" to `VcsError::Disabled`, async offload).
-- Adapters: `TomlConfigStore` (path resolution, `~` expansion and contraction, schema directory creation), `TauriFsAccess`, `GitCli`, `GitFactory`.
+- Adapters: `TomlConfigStore` (path resolution, `~` expansion and contraction, schema directory creation), `TauriFsAccess`, `GitCli` and `ProviderFactory` grouped under `adapters/vcs/`.
 - `AppState` becomes the composition root: constructs adapters and services, nothing else.
 - Tests for services use in-memory fakes. A test fails the build if `domain` or `application` imports `tauri`, `directories`, `toml` or `std::process`.
 - No behavior change: same Tauri command names and payloads, same `config.toml` format and location, same errors.

@@ -1,45 +1,37 @@
 use crate::{
-    config::{Config, app_directories},
-    vcs::{self, VcsError, VersionControl},
+    adapters::{
+        tauri_fs_access::TauriFsAccess, toml_config_store::TomlConfigStore,
+        vcs::factory::ProviderFactory,
+    },
+    application::{config_service::ConfigService, vcs_service::VcsService},
+    ports::config::{ConfigObserver, ConfigStore},
 };
+use lombok_macros::Getter;
 use std::sync::Arc;
+use tauri::AppHandle;
 
-type SharedVcs = Option<Arc<dyn VersionControl>>;
-
-#[derive(lombok_macros::Getter)]
+/// Composition root: wires adapters into services.
+#[derive(Getter)]
 pub struct AppState {
-    config: std::sync::Mutex<Config>,
-    vcs: std::sync::Mutex<SharedVcs>,
+    config: Arc<ConfigService>,
+    vcs: Arc<VcsService>,
 }
 
 impl AppState {
-    pub fn new() -> anyhow::Result<Self> {
-        let config = Config::new(app_directories())?;
-        let vcs = vcs::build(&config);
+    pub fn new(app: AppHandle) -> anyhow::Result<Self> {
+        let store = Arc::new(TomlConfigStore::new());
+        let initial = store.load()?;
 
-        Ok(Self {
-            config: std::sync::Mutex::new(config),
-            vcs: std::sync::Mutex::new(vcs),
-        })
-    }
+        let vcs = Arc::new(VcsService::new(Arc::new(ProviderFactory), &initial));
+        let observers: Vec<Arc<dyn ConfigObserver>> = vec![vcs.clone()];
+        let config = Arc::new(ConfigService::new(
+            store,
+            Arc::new(TauriFsAccess::new(app)),
+            initial,
+            observers,
+        ));
+        config.grant_access()?;
 
-    /// Rebuilds the VCS adapter from `config`. Call after the config changes.
-    pub fn rebuild_vcs(&self, config: &Config) -> Result<(), String> {
-        let mut current = self
-            .vcs
-            .lock()
-            .map_err(|error| format!("could not lock vcs: {error}"))?;
-        *current = vcs::build(config);
-
-        Ok(())
-    }
-
-    pub fn current_vcs(&self) -> Result<Arc<dyn VersionControl>, VcsError> {
-        let current = self
-            .vcs
-            .lock()
-            .map_err(|error| VcsError::failed(format!("could not lock vcs: {error}")))?;
-
-        current.clone().ok_or(VcsError::Disabled)
+        Ok(Self { config, vcs })
     }
 }

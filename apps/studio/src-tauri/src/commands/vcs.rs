@@ -1,6 +1,8 @@
 use crate::{
+    application::vcs_service::VcsService,
+    domain::vcs::{Change, Commit, DiffScope, Status, VcsError},
+    ports::vcs::VersionControl,
     state::AppState,
-    vcs::{Change, Commit, DiffScope, Status, VcsError, VersionControl},
 };
 use tauri::State;
 
@@ -9,9 +11,17 @@ where
     T: Send + 'static,
     F: FnOnce(&dyn VersionControl) -> Result<T, VcsError> + Send + 'static,
 {
-    let vcs = state.current_vcs()?;
+    let service = state.get_vcs().clone();
 
-    tauri::async_runtime::spawn_blocking(move || operation(vcs.as_ref()))
+    run_blocking(move || operation(service.provider()?.as_ref())).await
+}
+
+async fn run_blocking<T, F>(operation: F) -> Result<T, VcsError>
+where
+    T: Send + 'static,
+    F: FnOnce() -> Result<T, VcsError> + Send + 'static,
+{
+    tauri::async_runtime::spawn_blocking(operation)
         .await
         .map_err(|error| VcsError::failed(format!("vcs task failed: {error}")))?
 }
@@ -89,8 +99,7 @@ pub async fn vcs_commit_diff(
 /// False when VCS is disabled or the store is not inside a repository.
 #[tauri::command]
 pub async fn vcs_available(state: State<'_, AppState>) -> Result<bool, VcsError> {
-    match with_vcs(state, |vcs| Ok(vcs.is_available())).await {
-        Err(VcsError::Disabled) => Ok(false),
-        other => other,
-    }
+    let service: std::sync::Arc<VcsService> = state.get_vcs().clone();
+
+    run_blocking(move || Ok(service.is_available())).await
 }

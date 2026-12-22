@@ -1,7 +1,9 @@
+mod adapters;
+mod application;
 mod commands;
-mod config;
+mod domain;
+mod ports;
 mod state;
-mod vcs;
 
 use state::AppState;
 use tauri::Manager;
@@ -37,12 +39,7 @@ pub fn run() -> anyhow::Result<()> {
                 )?;
             }
 
-            let state = AppState::new()?;
-            state
-                .get_config()
-                .lock()
-                .map_err(|error| anyhow::anyhow!("could not lock config: {error}"))?
-                .allow_in_fs_scope(app)?;
+            let state = AppState::new(app.handle().clone())?;
 
             app.manage(state);
 
