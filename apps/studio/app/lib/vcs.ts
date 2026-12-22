@@ -21,3 +21,39 @@ export const KIND_COLOR: Record<VcsChangeValue["kind"], string> = {
     untracked: "text-teal-600 dark:text-teal-400",
     conflicted: "text-red-600 dark:text-red-400",
 };
+
+export interface DiffLine {
+    variant: "default" | "added" | "removed" | "highlighted";
+    text: string;
+}
+
+/**
+ * Turns unified diff output into display lines. Drops the file header and
+ * the first hunk header, turns later hunk headers into a `⋯` separator, and
+ * strips the `+`/`-`/space prefix that `CodeBlockLine` renders as a marker.
+ */
+export function parseDiff(text: string): DiffLine[] {
+    const lines = text.replace(/\n$/, "").split("\n");
+    const start = lines.findIndex((line) => line.startsWith("@@"));
+    if (start === -1) {
+        return [];
+    }
+
+    return lines.slice(start + 1).map(toDiffLine);
+}
+
+function toDiffLine(line: string): DiffLine {
+    if (line.startsWith("@@")) {
+        return { variant: "highlighted", text: "⋯" };
+    }
+
+    if (line.startsWith("+")) {
+        return { variant: "added", text: line.slice(1) };
+    }
+
+    if (line.startsWith("-")) {
+        return { variant: "removed", text: line.slice(1) };
+    }
+
+    return { variant: "default", text: line.slice(1) };
+}
