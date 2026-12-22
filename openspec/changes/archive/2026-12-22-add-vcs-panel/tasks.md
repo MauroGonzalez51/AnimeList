@@ -22,8 +22,8 @@
 ## 4. Frontend
 
 - [x] 4.1 Add VCS store/composable wrapping the commands; verify typecheck passes
-- [ ] 4.2 Add sidebar entry gated by `vcs.enabled` and `vcs_available`; verify it is shown for a store inside a repo and hidden when disabled or outside a repo
-- [ ] 4.3 Build Changes UI: staged/unstaged groups, branch, diff view, stage/unstage/discard with confirmation, commit box; verify manually against a scratch repo
-- [ ] 4.4 Build History UI: paged commit list with ref badges, commit detail with files and diffs; verify manually, including load-more
-- [ ] 4.5 Add notices for missing git and store outside a repo, plus i18n strings; verify both states manually
-- [ ] 4.6 Add push/pull buttons with error display; verify against a local remote
+- [x] 4.2 Add sidebar entry gated by `vcs.enabled` and `vcs_available`; verify it is shown for a store inside a repo and hidden when disabled or outside a repo
+- [x] 4.3 Build Changes UI: staged/unstaged groups, branch, diff view, stage/unstage/discard with confirmation, commit box; verify manually against a scratch repo
+- [x] 4.4 Build History UI: paged commit list with ref badges, commit detail with files and diffs; verify manually, including load-more
+- [x] 4.5 Add notices for missing git and store outside a repo, plus i18n strings; verify both states manually
+- [x] 4.6 Add push/pull buttons with error display; verify against a local remote
