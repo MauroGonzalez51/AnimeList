@@ -1,13 +1,15 @@
 use std::fs;
-use std::path::{Path, PathBuf};
+use std::path::Path;
 
 use anyhow::Context;
 use directories::BaseDirs;
 
 use crate::cli::deps::Deps;
+use crate::cli::paths::resolve;
 use crate::cli::parser::{SetupArgs, StudioCommands};
 
 const ICON_NAME: &str = "animelist";
+const DESKTOP_TEMPLATE: &str = include_str!("../../../assets/animelist.desktop.tmpl");
 const ICON_PNG: &[u8] = include_bytes!("../../../../studio/src-tauri/icons/icon.png");
 
 pub fn handle(command: Option<StudioCommands>, deps: &Deps) -> anyhow::Result<()> {
@@ -25,26 +27,30 @@ pub fn handle(command: Option<StudioCommands>, deps: &Deps) -> anyhow::Result<()
 }
 
 fn setup(args: &SetupArgs, data_dir: &Path, exe: &Path) -> anyhow::Result<()> {
-    let both = !args.desktop && !args.icon;
-    let mut files: Vec<(PathBuf, Vec<u8>)> = Vec::new();
-
-    if both || args.desktop {
-        files.push((
-            data_dir
-                .join("applications")
-                .join(format!("{ICON_NAME}.desktop")),
-            desktop_entry(exe)?.into_bytes(),
-        ));
-    }
-
-    if both || args.icon {
-        files.push((
+    let (icon_path, icon_ref) = match &args.icon {
+        Some(custom) => {
+            let path = resolve(custom)?;
+            let reference = path.to_str().context("icon path is not valid UTF-8")?.to_owned();
+            (path, reference)
+        }
+        None => (
             data_dir
                 .join("icons/hicolor/512x512/apps")
                 .join(format!("{ICON_NAME}.png")),
-            ICON_PNG.to_vec(),
-        ));
-    }
+            ICON_NAME.to_owned(),
+        ),
+    };
+    let desktop_path = match &args.desktop {
+        Some(custom) => resolve(custom)?,
+        None => data_dir
+            .join("applications")
+            .join(format!("{ICON_NAME}.desktop")),
+    };
+
+    let files = [
+        (desktop_path, desktop_entry(exe, &icon_ref)?.into_bytes()),
+        (icon_path, ICON_PNG.to_vec()),
+    ];
 
     for (path, content) in &files {
         if !args.force && fs::read(path).is_ok_and(|existing| existing != *content) {
@@ -80,7 +86,7 @@ fn install(path: &Path, content: &[u8], dry_run: bool) -> anyhow::Result<()> {
     Ok(())
 }
 
-fn desktop_entry(exe: &Path) -> anyhow::Result<String> {
+fn desktop_entry(exe: &Path, icon: &str) -> anyhow::Result<String> {
     let exe = exe.to_str().context("executable path is not valid UTF-8")?;
 
     anyhow::ensure!(
@@ -94,22 +100,18 @@ fn desktop_entry(exe: &Path) -> anyhow::Result<String> {
         .replace('$', "\\\\$")
         .replace('`', "\\\\`");
 
-    Ok(format!(
-        "[Desktop Entry]\nType=Application\nName=AnimeList Studio\nComment=Manage your anime list\nExec=\"{escaped}\" studio\nIcon={ICON_NAME}\nTerminal=false\nCategories=AudioVideo;Video;\n"
-    ))
+    Ok(DESKTOP_TEMPLATE
+        .replace("{{icon}}", icon)
+        .replace("{{exec}}", &escaped))
 }
 
 #[cfg(test)]
 mod tests {
     use super::*;
+    use std::path::PathBuf;
 
-    fn args(desktop: bool, icon: bool, force: bool, dry_run: bool) -> SetupArgs {
-        SetupArgs {
-            desktop,
-            icon,
-            force,
-            dry_run,
-        }
+    fn args(desktop: Option<PathBuf>, icon: Option<PathBuf>, force: bool, dry_run: bool) -> SetupArgs {
+        SetupArgs { desktop, icon, force, dry_run }
     }
 
     fn tmp(name: &str) -> PathBuf {
@@ -119,62 +121,58 @@ mod tests {
     }
 
     #[test]
-    fn desktop_entry_uses_absolute_exec_and_icon_name() {
-        let out = desktop_entry(Path::new("/home/u/.cargo/bin/animelist")).unwrap();
+    fn desktop_entry_uses_absolute_exec_and_icon() {
+        let out = desktop_entry(Path::new("/home/u/.cargo/bin/animelist"), "animelist").unwrap();
         assert!(out.contains("Exec=\"/home/u/.cargo/bin/animelist\" studio\n"));
         assert!(out.contains("Icon=animelist\n"));
     }
 
     #[test]
     fn desktop_entry_escapes_quotes() {
-        let out = desktop_entry(Path::new("/a\"b/animelist")).unwrap();
+        let out = desktop_entry(Path::new("/a\"b/animelist"), "animelist").unwrap();
         assert!(out.contains("Exec=\"/a\\\"b/animelist\" studio"));
     }
 
     #[test]
-    fn setup_installs_both_by_default() {
+    fn setup_writes_both_at_default_paths() {
         let dir = tmp("both");
-        setup(
-            &args(false, false, false, false),
-            &dir,
-            Path::new("/bin/animelist"),
-        )
-        .unwrap();
+        setup(&args(None, None, false, false), &dir, Path::new("/bin/animelist")).unwrap();
         assert!(dir.join("applications/animelist.desktop").is_file());
-        assert!(
-            dir.join("icons/hicolor/512x512/apps/animelist.png")
-                .is_file()
-        );
+        assert!(dir.join("icons/hicolor/512x512/apps/animelist.png").is_file());
     }
 
     #[test]
-    fn setup_flag_limits_to_one_file() {
-        let dir = tmp("one");
-        setup(
-            &args(false, true, false, false),
-            &dir,
-            Path::new("/bin/animelist"),
-        )
-        .unwrap();
+    fn setup_custom_desktop_path_still_writes_icon_default() {
+        let dir = tmp("custom-desktop");
+        let desktop = dir.join("out/my.desktop");
+        setup(&args(Some(desktop.clone()), None, false, false), &dir, Path::new("/bin/a")).unwrap();
+        assert!(desktop.is_file());
         assert!(!dir.join("applications/animelist.desktop").exists());
-        assert!(
-            dir.join("icons/hicolor/512x512/apps/animelist.png")
-                .is_file()
-        );
+        assert!(dir.join("icons/hicolor/512x512/apps/animelist.png").is_file());
+    }
+
+    #[test]
+    fn setup_custom_icon_path_is_referenced_in_desktop() {
+        let dir = tmp("custom-icon");
+        let icon = dir.join("out/i.png");
+        setup(&args(None, Some(icon.clone()), false, false), &dir, Path::new("/bin/a")).unwrap();
+        assert!(icon.is_file());
+        let desktop = fs::read_to_string(dir.join("applications/animelist.desktop")).unwrap();
+        assert!(desktop.contains(&format!("Icon={}\n", icon.display())));
     }
 
     #[test]
     fn setup_refuses_overwrite_without_force() {
         let dir = tmp("force");
-        setup(&args(true, false, false, false), &dir, Path::new("/bin/a")).unwrap();
-        assert!(setup(&args(true, false, false, false), &dir, Path::new("/bin/b")).is_err());
-        setup(&args(true, false, true, false), &dir, Path::new("/bin/b")).unwrap();
+        setup(&args(None, None, false, false), &dir, Path::new("/bin/a")).unwrap();
+        assert!(setup(&args(None, None, false, false), &dir, Path::new("/bin/b")).is_err());
+        setup(&args(None, None, true, false), &dir, Path::new("/bin/b")).unwrap();
     }
 
     #[test]
     fn setup_dry_run_writes_nothing() {
         let dir = tmp("dry");
-        setup(&args(false, false, false, true), &dir, Path::new("/bin/a")).unwrap();
+        setup(&args(None, None, false, true), &dir, Path::new("/bin/a")).unwrap();
         assert!(!dir.exists());
     }
 }

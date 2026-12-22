@@ -1,3 +1,5 @@
+use std::path::PathBuf;
+
 use clap::{Args, Parser, Subcommand};
 
 #[derive(Debug, Parser)]
@@ -24,12 +26,12 @@ pub enum StudioCommands {
 
 #[derive(Debug, Args)]
 pub struct SetupArgs {
-    /// Install only the .desktop entry
-    #[arg(long)]
-    pub desktop: bool,
-    /// Install only the icon
-    #[arg(long)]
-    pub icon: bool,
+    /// Path of the .desktop file (default: <data dir>/applications/animelist.desktop)
+    #[arg(long, value_name = "PATH")]
+    pub desktop: Option<PathBuf>,
+    /// Path of the icon file (default: <data dir>/icons/hicolor/512x512/apps/animelist.png)
+    #[arg(long, value_name = "PATH")]
+    pub icon: Option<PathBuf>,
     /// Overwrite files whose content differs
     #[arg(long)]
     pub force: bool,
