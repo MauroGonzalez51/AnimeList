@@ -26,15 +26,15 @@
         "prepare": "pnpm build"
     },
     "dependencies": {
-        "yargs": "^18.2.0",
+        "yargs": "^18.2.1",
         "zod": "^4.6.7"
     },
     "devDependencies": {
         "@animelist/tools-eslint": "workspace:*",
         "@animelist/tools-tsconfig": "workspace:*",
-        "@types/node": "^25.9.9",
+        "@types/node": "^25.9.13",
         "@types/yargs": "^17.0.35",
-        "eslint": "^10.13.0",
+        "eslint": "^10.17.0",
         "tsdown": "0.22.14",
         "typescript": "npm:@typescript/typescript6@^6.0.2"
     }
