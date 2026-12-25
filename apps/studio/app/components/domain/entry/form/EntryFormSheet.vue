@@ -107,6 +107,8 @@
                     />
                 </EntryFormGroup>
 
+                <EntryFormAliases />
+
                 <EntryFormStatus
                     v-if="!isUniverseKind(values.kind)"
                     :kind="values.kind"

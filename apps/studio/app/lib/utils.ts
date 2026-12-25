@@ -51,7 +51,8 @@ export function prune<T>(value: T): T {
         .filter(
             ([, item]) =>
                 item !== undefined &&
-                !(isPlainObject(item) && Object.keys(item).length === 0),
+                !(isPlainObject(item) && Object.keys(item).length === 0) &&
+                !(Array.isArray(item) && item.length === 0),
         );
 
     return Object.fromEntries(entries) as T;

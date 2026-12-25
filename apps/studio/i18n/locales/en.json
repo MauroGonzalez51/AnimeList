@@ -111,12 +111,16 @@
                     "create_submit": "Create",
                     "sections": {
                         "general": "General",
+                        "aliases": "Aliases",
                         "progress": "Progress",
                         "impressions": "Impressions",
                         "adapted_until": "Adapted until"
                     },
                     "fields": {
                         "name": "Name",
+                        "alias": "Alias",
+                        "alias_lang": "Lang",
+                        "add_alias": "Add alias",
                         "kind": "Kind",
                         "chronology": "Chronology",
                         "notes": "Notes",

@@ -48,6 +48,7 @@ const KEY_ORDER: KeysOfUnion<
     "id",
     "kind",
     "name",
+    "aliases",
     "related",
     "references",
     "chronology",
