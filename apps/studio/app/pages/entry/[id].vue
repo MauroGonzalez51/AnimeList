@@ -253,7 +253,7 @@
                 <EntryDiscriminator :entry="entry">
                     <template #readable="{ readable: { status } }">
                         <ReuseStatus
-                            :done="status?.completed || status?.watched"
+                            :done="status?.completed"
                             :rating="status?.rating"
                             :review="status?.review"
                         />

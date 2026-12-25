@@ -1,24 +1,24 @@
 import type {
     AdaptedUntil,
-    BaseStatus,
-    ReadableStatus,
-    WatchableStatus,
+    ReadStatus,
+    StatusBase,
+    WatchStatus,
 } from "@animelist/packages-schema";
 import type { ConditionalKeys } from "type-fest";
 import type { ZodType } from "zod";
 import type { FlatEntry } from "@/lib/schema/types";
 import {
-    BaseStatusSchema,
-    ReadableEntryExtrasSchema,
-    ReadableStatusSchema,
-    WatchableStatusSchema,
+    AdaptedUntilSchema,
+    ReadStatusSchema,
+    StatusBaseSchema,
+    WatchStatusSchema,
 } from "@animelist/packages-schema";
 import { snakeCase } from "es-toolkit";
 import { z } from "zod";
 
-type StatusShape = BaseStatus &
-    WatchableStatus &
-    ReadableStatus & { adaptedUntil?: AdaptedUntil };
+type StatusShape = StatusBase &
+    WatchStatus &
+    ReadStatus & { adaptedUntil?: AdaptedUntil };
 type StatusKey = keyof StatusShape;
 
 export type RangeKey = ConditionalKeys<
@@ -84,25 +84,25 @@ function fieldsOf(shape: Record<string, ZodType>, skip: string[] = []) {
         .map((key) => toField(key as StatusKey, shape[key]!));
 }
 
-const BASE_KEYS = Object.keys(BaseStatusSchema.shape);
+const BASE_KEYS = Object.keys(StatusBaseSchema.shape);
 
 export const STATUS_GROUPS: StatusGroup[] = [
     {
         key: "base",
         label: "domain.entry.filter.status.groups.base",
-        fields: fieldsOf(BaseStatusSchema.shape),
+        fields: fieldsOf(StatusBaseSchema.shape),
     },
     {
         key: "watchable",
         label: "domain.entry.filter.status.groups.watchable",
-        fields: fieldsOf(WatchableStatusSchema.shape, BASE_KEYS),
+        fields: fieldsOf(WatchStatusSchema.shape, BASE_KEYS),
     },
     {
         key: "readable",
         label: "domain.entry.filter.status.groups.readable",
         fields: [
-            ...fieldsOf(ReadableStatusSchema.shape, BASE_KEYS),
-            ...fieldsOf(ReadableEntryExtrasSchema.shape),
+            ...fieldsOf(ReadStatusSchema.shape, BASE_KEYS),
+            ...fieldsOf({ adaptedUntil: AdaptedUntilSchema }),
         ],
     },
 ];

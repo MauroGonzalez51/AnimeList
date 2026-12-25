@@ -161,7 +161,7 @@
                 <EntryDiscriminator :entry="entry">
                     <template #readable="{ readable: { status } }">
                         <LucideCheck
-                            v-if="status?.completed || status?.watched"
+                            v-if="status?.completed"
                             class="size-3.5"
                         />
                         <LucidePlay v-else class="size-3.5" />

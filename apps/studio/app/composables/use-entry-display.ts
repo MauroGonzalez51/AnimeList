@@ -14,7 +14,7 @@ export default function (entry: MaybeRefOrGetter<FlatEntry | undefined>) {
             return undefined;
         }
 
-        if ((_isReadable(e) || _isWatchable(e)) && e.status?.watched) {
+        if (_isWatchable(e) && e.status?.watched) {
             return t("domain.entry.status.watched");
         }
 

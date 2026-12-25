@@ -1,30 +1,30 @@
 import type {
     Entry,
-    ReadableKind,
+    ReadKind,
     UniverseKind,
-    WatchableKind,
+    WatchKind,
 } from "@animelist/packages-schema";
 import type { FlatEntry } from "@/lib/schema";
 import {
-    ReadableProgressSchema,
-    ReadableTypeSchema,
+    ReadKindSchema,
+    ReadProgressSchema,
     UniverseKindSchema,
-    WatchableProgressSchema,
-    WatchableTypeSchema,
+    WatchKindSchema,
+    WatchProgressSchema,
 } from "@animelist/packages-schema";
 import { z } from "zod";
 
-export const READABLE_KINDS = ReadableTypeSchema.options.map(
+export const READABLE_KINDS = ReadKindSchema.options.map(
     (option) => option.value,
 );
 
-export const WATCHABLE_KINDS = WatchableTypeSchema.options.map(
+export const WATCHABLE_KINDS = WatchKindSchema.options.map(
     (option) => option.value,
 );
 
 export type EntryProgress =
-    | z.infer<typeof ReadableProgressSchema>
-    | z.infer<typeof WatchableProgressSchema>;
+    | z.infer<typeof ReadProgressSchema>
+    | z.infer<typeof WatchProgressSchema>;
 
 export const PROGRESS_LABELS: Record<EntryProgress, string> = {
     watching: "domain.entry.progress.watching",
@@ -43,11 +43,11 @@ export const PROGRESS_LABELS: Record<EntryProgress, string> = {
     finished: "domain.entry.progress.finished",
 };
 
-export const READABLE_PROGRESS = ReadableProgressSchema.options.map(
+export const READABLE_PROGRESS = ReadProgressSchema.options.map(
     (option) => option.value,
 );
 
-export const WATCHABLE_PROGRESS = WatchableProgressSchema.options.map(
+export const WATCHABLE_PROGRESS = WatchProgressSchema.options.map(
     (option) => option.value,
 );
 
@@ -58,11 +58,11 @@ export function isUniverseKind(kind: string): kind is UniverseKind {
     return kind === "universe";
 }
 
-export function isReadableKind(kind: string): kind is ReadableKind {
+export function isReadableKind(kind: string): kind is ReadKind {
     return READABLE_KIND_SET.has(kind);
 }
 
-export function isWatchableKind(kind: string): kind is WatchableKind {
+export function isWatchableKind(kind: string): kind is WatchKind {
     return WATCHABLE_KIND_SET.has(kind);
 }
 
@@ -74,18 +74,18 @@ export function _isUniverse<T extends Entry | FlatEntry>(
 
 export function _isReadable<T extends Entry | FlatEntry>(
     entry: T,
-): entry is Extract<T, { kind: ReadableKind }> {
+): entry is Extract<T, { kind: ReadKind }> {
     return isReadableKind(entry.kind);
 }
 
 export function _isWatchable<T extends Entry | FlatEntry>(
     entry: T,
-): entry is Extract<T, { kind: WatchableKind }> {
+): entry is Extract<T, { kind: WatchKind }> {
     return isWatchableKind(entry.kind);
 }
 
 export const KIND_LABELS: Record<
-    UniverseKind | ReadableKind | WatchableKind,
+    UniverseKind | ReadKind | WatchKind,
     string
 > = {
     universe: "domain.entry.kind.universe",
@@ -111,8 +111,8 @@ export const KINDS = Object.keys(KIND_LABELS) as EntryKind[];
 
 export const KINDS_SCHEMA = z.union([
     UniverseKindSchema,
-    ...ReadableTypeSchema.options,
-    ...WatchableTypeSchema.options,
+    ...ReadKindSchema.options,
+    ...WatchKindSchema.options,
 ]);
 
 // kinds an existing entry can switch to without losing its family-specific fields

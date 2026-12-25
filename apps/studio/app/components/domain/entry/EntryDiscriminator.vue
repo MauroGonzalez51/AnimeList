@@ -1,8 +1,8 @@
 <script setup lang="ts" generic="T extends Entry | FlatEntry">
     import type {
         Entry,
-        ReadableKind,
-        WatchableKind,
+        ReadKind,
+        WatchKind,
     } from "@animelist/packages-schema";
     import type { FlatEntry } from "@/lib/schema";
     import { _isReadable, _isUniverse, _isWatchable } from "@/lib/store";
@@ -16,10 +16,10 @@
             universe: Extract<T, { kind: "universe" }>;
         }) => VNode[];
         readable?: (props: {
-            readable: Extract<T, { kind: ReadableKind }>;
+            readable: Extract<T, { kind: ReadKind }>;
         }) => VNode[];
         watchable?: (props: {
-            watchable: Extract<T, { kind: WatchableKind }>;
+            watchable: Extract<T, { kind: WatchKind }>;
         }) => VNode[];
     }
 

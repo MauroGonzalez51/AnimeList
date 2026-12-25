@@ -1,5 +1,5 @@
 import type { ConsolaInstance } from "consola";
-import { JSONSchema } from "@animelist/packages-schema";
+import { StoreSchema } from "@animelist/packages-schema";
 import { exists, readTextFile } from "@tauri-apps/plugin-fs";
 import { err, ok } from "neverthrow";
 import { parse } from "yaml";
@@ -34,7 +34,7 @@ export async function readStoreContent(
         const contents = await readTextFile(resolvedPath, {
             encoding: "utf-8",
         });
-        const parsed = JSONSchema.safeParse(parse(contents));
+        const parsed = StoreSchema.safeParse(parse(contents));
 
         if (!parsed.success) {
             logger?.error(parsed.error.issues);

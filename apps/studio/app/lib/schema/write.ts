@@ -1,18 +1,18 @@
 import type {
-    BaseStatus,
     Entry,
     Meta,
-    ReadableEntry,
-    ReadableStatus,
+    ReadEntry,
+    ReadStatus,
+    StatusBase,
     Store,
     UniverseEntry,
-    WatchableEntry,
-    WatchableStatus,
+    WatchEntry,
+    WatchStatus,
 } from "@animelist/packages-schema";
 import type { KeysOfUnion } from "type-fest";
 import type { Pair } from "yaml";
 import type { FlatEntry } from "@/lib/schema/types";
-import { JSONSchema } from "@animelist/packages-schema";
+import { generateSchema } from "@animelist/packages-schema";
 import { writeTextFile } from "@tauri-apps/plugin-fs";
 import { dirname, relative } from "pathe";
 import * as yamlPlugin from "prettier/plugins/yaml";
@@ -34,11 +34,11 @@ interface Args {
 const KEY_ORDER: KeysOfUnion<
     | Store
     | UniverseEntry
-    | ReadableEntry
-    | WatchableEntry
-    | BaseStatus
-    | ReadableStatus
-    | WatchableStatus
+    | ReadEntry
+    | WatchEntry
+    | StatusBase
+    | ReadStatus
+    | WatchStatus
 >[] = [
     /////////////////////////
     "meta",
@@ -104,7 +104,7 @@ async function schemaHeader(storePath: string, schemaPath?: string | null) {
 }
 
 async function writeSchemaFile(schemaPath: string) {
-    const schema = JSONSchema.toJSONSchema({ reused: "ref" });
+    const schema = generateSchema();
     await writeTextFile(schemaPath, await formatJson(JSON.stringify(schema)));
 }
 
