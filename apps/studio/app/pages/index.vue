@@ -1,6 +1,7 @@
 <script setup lang="ts">
     import type { Layout } from "@/components/domain/entry/layout";
     import { z } from "zod";
+    import { matchesName } from "@/components/domain/entry/filter/name";
     import { matchesProgress } from "@/components/domain/entry/filter/progress";
     import {
         getStatusChips,
@@ -19,6 +20,10 @@
     const manager = useStoreManager();
     const { entries } = storeToRefs(manager);
 
+    const byId = computed(
+        () => new Map((entries.value ?? []).map((entry) => [entry.id, entry])),
+    );
+
     const config = useConfig();
 </script>
 
@@ -30,11 +35,7 @@
             name: {
                 schema: z.string().optional(),
                 sync: true,
-                predicate: ({ item, value }) => {
-                    if (value) {
-                        return item.name.toLowerCase().includes(value);
-                    }
-                },
+                predicate: ({ item, value }) => matchesName(item, value, byId),
             },
             kind: {
                 schema: flatToArray(z.array(KINDS_SCHEMA).optional()),
