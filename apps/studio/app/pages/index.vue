@@ -1,4 +1,5 @@
 <script setup lang="ts">
+    import type { StatusFilter } from "@/components/domain/entry/filter/status";
     import type { Layout } from "@/components/domain/entry/layout";
     import { z } from "zod";
     import { matchesName } from "@/components/domain/entry/filter/name";
@@ -24,12 +25,19 @@
         () => new Map((entries.value ?? []).map((entry) => [entry.id, entry])),
     );
 
+    function advancedCount(model: { progress?: unknown[]; status?: StatusFilter }) {
+        return (
+            (model.progress?.length ?? 0) +
+            getStatusChips(model.status ?? {}).length
+        );
+    }
+
     const config = useConfig();
 </script>
 
 <template>
     <FiltersController
-        v-slot="{ keys, model, dispatch, debounced, filtered, loading }"
+        v-slot="{ model, dispatch, debounced, filtered, loading }"
         class="flex flex-col gap-4"
         :fields="{
             name: {
@@ -89,98 +97,72 @@
                     </p>
                 </div>
                 <DebugBlock :content="{ model, debounced }" />
-                <FiltersGroup
-                    class="items-end md:grid md:grid-cols-[minmax(0,1fr)_16rem_16rem_auto_auto_auto]"
-                    :keys="keys"
+                <Collapsible
+                    v-slot="{ open }"
+                    :default-open="advancedCount(model) > 0"
+                    class="space-y-2"
                 >
-                    <template #name>
-                        <Field class="w-full min-w-0">
-                            <FieldLabel>
-                                {{ $t("domain.entry.label.name") }}
-                            </FieldLabel>
-                            <InputGroup>
-                                <InputGroupInput
-                                    :default-value="model.name"
-                                    @update:model-value="
-                                        (value: unknown) => {
-                                            if (!value) {
-                                                dispatch.reset('name');
-                                                return;
-                                            }
+                    <div class="flex flex-wrap items-end gap-2">
+                        <FiltersGroup
+                            class="min-w-0 flex-1 items-end md:grid md:grid-cols-[minmax(0,1fr)_16rem_auto]"
+                            :keys="['name', 'kind', 'allEntries']"
+                        >
+                            <template #name>
+                                <Field class="w-full min-w-0">
+                                    <FieldLabel>
+                                        {{ $t("domain.entry.label.name") }}
+                                    </FieldLabel>
+                                    <InputGroup>
+                                        <InputGroupInput
+                                            :default-value="model.name"
+                                            @update:model-value="
+                                                (value: unknown) => {
+                                                    if (!value) {
+                                                        dispatch.reset('name');
+                                                        return;
+                                                    }
 
-                                            dispatch.set('name', String(value));
-                                        }
-                                    "
-                                />
+                                                    dispatch.set('name', String(value));
+                                                }
+                                            "
+                                        />
 
-                                <InputGroupAddon align="inline-start">
-                                    <LucideBook />
-                                </InputGroupAddon>
-                            </InputGroup>
-                        </Field>
-                    </template>
-                    <template #kind>
-                        <Popover>
-                            <PopoverTrigger as-child>
-                                <EntryFilterKindTrigger :kind="model.kind" />
-                            </PopoverTrigger>
-                            <PopoverContent align="start" class="w-auto p-3">
-                                <EntryFilterKindCheckboxGrid
-                                    :model-value="model.kind"
+                                        <InputGroupAddon align="inline-start">
+                                            <LucideBook />
+                                        </InputGroupAddon>
+                                    </InputGroup>
+                                </Field>
+                            </template>
+                            <template #kind>
+                                <Popover>
+                                    <PopoverTrigger as-child>
+                                        <EntryFilterKindTrigger :kind="model.kind" />
+                                    </PopoverTrigger>
+                                    <PopoverContent align="start" class="w-auto p-3">
+                                        <EntryFilterKindCheckboxGrid
+                                            :model-value="model.kind"
+                                            @update:model-value="
+                                                (value) => dispatch.set('kind', value)
+                                            "
+                                        />
+                                    </PopoverContent>
+                                </Popover>
+                            </template>
+                            <template #allEntries>
+                                <EntryFilterShowAll
+                                    :model-value="model.allEntries"
                                     @update:model-value="
-                                        (value) => dispatch.set('kind', value)
+                                        (value) => dispatch.set('allEntries', value)
                                     "
                                 />
-                            </PopoverContent>
-                        </Popover>
-                    </template>
-                    <template #progress>
-                        <Popover>
-                            <PopoverTrigger as-child>
-                                <EntryFilterProgressTrigger
-                                    :progress="model.progress"
-                                />
-                            </PopoverTrigger>
-                            <PopoverContent align="start" class="w-auto p-3">
-                                <EntryFilterProgressCheckboxGrid
-                                    :model-value="model.progress"
-                                    @update:model-value="
-                                        (value) =>
-                                            dispatch.set('progress', value)
-                                    "
-                                />
-                            </PopoverContent>
-                        </Popover>
-                    </template>
-                    <template #status>
-                        <Popover>
-                            <PopoverTrigger as-child>
-                                <EntryFilterStatusTrigger
-                                    :count="
-                                        getStatusChips(model.status ?? {})
-                                            .length
-                                    "
-                                />
-                            </PopoverTrigger>
-                            <PopoverContent align="start" class="w-80 p-3">
-                                <EntryFilterStatusContent
-                                    :model-value="model.status ?? {}"
-                                    @update:model-value="
-                                        (value) => dispatch.set('status', value)
-                                    "
-                                />
-                            </PopoverContent>
-                        </Popover>
-                    </template>
-                    <template #allEntries>
-                        <EntryFilterShowAll
-                            :model-value="model.allEntries"
-                            @update:model-value="
-                                (value) => dispatch.set('allEntries', value)
-                            "
-                        />
-                    </template>
-                    <template #layout>
+                            </template>
+                        </FiltersGroup>
+                        <CollapsibleTrigger as-child>
+                            <EntryFilterAdvancedTrigger
+                                :count="advancedCount(model)"
+                                :open="open"
+                            />
+                        </CollapsibleTrigger>
                         <EntryLayoutToggle
                             :default-value="model.layout"
                             @update:model-value="
@@ -190,8 +172,53 @@
                                 }
                             "
                         />
-                    </template>
-                </FiltersGroup>
+                    </div>
+                    <CollapsibleContent>
+                        <FiltersGroup
+                            class="items-end pt-2"
+                            :keys="['progress', 'status']"
+                        >
+                            <template #progress>
+                                <Popover>
+                                    <PopoverTrigger as-child>
+                                        <EntryFilterProgressTrigger
+                                            :progress="model.progress"
+                                        />
+                                    </PopoverTrigger>
+                                    <PopoverContent align="start" class="w-auto p-3">
+                                        <EntryFilterProgressCheckboxGrid
+                                            :model-value="model.progress"
+                                            @update:model-value="
+                                                (value) =>
+                                                    dispatch.set('progress', value)
+                                            "
+                                        />
+                                    </PopoverContent>
+                                </Popover>
+                            </template>
+                            <template #status>
+                                <Popover>
+                                    <PopoverTrigger as-child>
+                                        <EntryFilterStatusTrigger
+                                            :count="
+                                                getStatusChips(model.status ?? {})
+                                                    .length
+                                            "
+                                        />
+                                    </PopoverTrigger>
+                                    <PopoverContent align="start" class="w-80 p-3">
+                                        <EntryFilterStatusContent
+                                            :model-value="model.status ?? {}"
+                                            @update:model-value="
+                                                (value) => dispatch.set('status', value)
+                                            "
+                                        />
+                                    </PopoverContent>
+                                </Popover>
+                            </template>
+                        </FiltersGroup>
+                    </CollapsibleContent>
+                </Collapsible>
 
                 <EntryFilterStatusChips
                     :model-value="model.status ?? {}"

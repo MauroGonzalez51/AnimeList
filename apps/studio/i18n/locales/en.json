@@ -282,6 +282,7 @@
                 "all_entries": "Show all entries"
             },
             "filter": {
+                "advanced": "Advanced",
                 "status": {
                     "trigger": "Status",
                     "reset": "Reset",
