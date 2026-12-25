@@ -4,6 +4,7 @@ import {
     LucideFlaskConical,
     LucideFolderOpen,
     LucideGitBranch,
+    LucideHouse,
     LucidePlus,
     LucideRefreshCw,
     LucideUnplug,
@@ -24,6 +25,13 @@ export default function () {
     const SIDEBAR_CONFIG: Components.Sidebar.Group[] = [
         {
             items: [
+                {
+                    kind: "item",
+                    actionKind: "navigation",
+                    label: "layout.sidebar.home.label",
+                    icon: LucideHouse,
+                    to: () => $localeRoute({ name: "index" }),
+                },
                 {
                     kind: "item",
                     actionKind: "function",
