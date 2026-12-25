@@ -1,5 +1,7 @@
 <script setup lang="ts">
-    import { KIND_LABELS, WATCHABLE_KINDS } from "~/lib/store";
+    import { KIND_LABELS, READABLE_KINDS, WATCHABLE_KINDS } from "~/lib/store";
+
+    const ADAPTED_KINDS = [...WATCHABLE_KINDS, ...READABLE_KINDS];
 
     const NO_ADAPTATION = "none";
 
@@ -39,7 +41,7 @@
                                 {{ $t("views.entry.id.form.fields.none") }}
                             </SelectItem>
                             <SelectItem
-                                v-for="kind in WATCHABLE_KINDS"
+                                v-for="kind in ADAPTED_KINDS"
                                 :key="kind"
                                 :value="kind"
                             >

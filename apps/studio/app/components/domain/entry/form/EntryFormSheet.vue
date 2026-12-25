@@ -3,7 +3,6 @@
     import { EntrySchema } from "@animelist/packages-schema";
     import { cloneDeep, isEqual, omit } from "es-toolkit";
     import {
-        isReadableKind,
         isUniverseKind,
         KINDS,
         kindsInFamily,
@@ -114,7 +113,7 @@
                     :kind="values.kind"
                 />
 
-                <EntryFormAdaptedUntil v-if="isReadableKind(values.kind)" />
+                <EntryFormAdaptedUntil v-if="!isUniverseKind(values.kind)" />
             </div>
 
             <SheetFooter class="grid grid-cols-2 gap-2 border-t p-4">
