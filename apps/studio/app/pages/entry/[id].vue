@@ -1,7 +1,13 @@
 <script setup lang="ts">
     import { isEqual } from "es-toolkit";
     import { z } from "zod";
-    import { buildEntryTree, entryText } from "~/lib/schema";
+    import {
+        aliasKey,
+        aliasName,
+        buildEntryTree,
+        effectiveAliases,
+        entryText,
+    } from "~/lib/schema";
     import { KIND_LABELS } from "~/lib/store";
 
     definePageMeta({
@@ -32,6 +38,14 @@
     const { cloned: localEntry, sync } = useCloned(entry, {
         deep: true,
         manual: true,
+    });
+
+    const aliases = computed(() => {
+        if (!entry.value) {
+            return [];
+        }
+
+        return effectiveAliases(entry.value, entriesMap.value);
     });
 
     const { navigate } = useCallbackUrl();
@@ -329,6 +343,29 @@
                         </Card>
                     </template>
                 </EntryDiscriminator>
+
+                <Card v-if="aliases.length">
+                    <CardHeader>
+                        <CardTitle class="text-sm">
+                            {{ $t("views.entry.id.sections.aliases") }}
+                        </CardTitle>
+                    </CardHeader>
+                    <CardContent class="flex flex-wrap gap-2">
+                        <Badge
+                            v-for="alias in aliases"
+                            :key="aliasKey(alias)"
+                            variant="secondary"
+                        >
+                            {{ aliasName(alias) }}
+                            <span
+                                v-if="typeof alias !== 'string'"
+                                class="text-muted-foreground"
+                            >
+                                {{ alias.lang }}
+                            </span>
+                        </Badge>
+                    </CardContent>
+                </Card>
 
                 <Card v-if="entry.notes">
                     <CardHeader>

@@ -9,7 +9,7 @@ export function aliasName(alias: Alias) {
     return alias.name;
 }
 
-function aliasKey(alias: Alias) {
+export function aliasKey(alias: Alias) {
     if (typeof alias === "string") {
         return alias.toLowerCase();
     }
