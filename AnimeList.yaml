@@ -2854,6 +2854,8 @@ entries:
 
     - kind: anime
       name: "Tempal: Item no Chikara"
+      aliases:
+          - Overgeared
       related:
           - kind: manhwa
             name: "Tempal: Item no Chikara"
