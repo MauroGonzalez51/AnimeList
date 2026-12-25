@@ -8,7 +8,7 @@
         effectiveAliases,
         entryText,
     } from "~/lib/schema";
-    import { KIND_LABELS } from "~/lib/store";
+    import { _isUniverse, KIND_LABELS } from "~/lib/store";
 
     definePageMeta({
         layout: "sidebar",
@@ -38,6 +38,14 @@
     const { cloned: localEntry, sync } = useCloned(entry, {
         deep: true,
         manual: true,
+    });
+
+    const adaptedUntil = computed(() => {
+        if (!entry.value || _isUniverse(entry.value)) {
+            return undefined;
+        }
+
+        return entry.value.adaptedUntil;
     });
 
     const aliases = computed(() => {
@@ -282,67 +290,63 @@
                     </template>
                 </EntryDiscriminator>
 
-                <EntryDiscriminator :entry="entry">
-                    <template #readable="{ readable: { adaptedUntil } }">
-                        <Card v-if="adaptedUntil">
-                            <CardHeader>
-                                <CardTitle class="text-sm">
-                                    {{
-                                        $t(
-                                            "views.entry.id.sections.adapted_until",
-                                        )
-                                    }}
-                                </CardTitle>
-                            </CardHeader>
-                            <CardContent
-                                class="flex flex-col gap-1 text-sm font-medium"
-                            >
-                                <span v-if="adaptedUntil.kind">
-                                    <TranslatedMessage
-                                        :keypath="
-                                            KIND_LABELS[adaptedUntil.kind]
-                                        "
-                                    />
-                                </span>
-                                <span v-if="adaptedUntil.volume">
-                                    {{
-                                        $t(
-                                            "domain.entry.adapted_until.volume",
-                                            { volume: adaptedUntil.volume },
-                                        )
-                                    }}
-                                </span>
-                                <span v-if="adaptedUntil.arc">
-                                    {{
-                                        $t("domain.entry.adapted_until.arc", {
-                                            arc: adaptedUntil.arc,
-                                        })
-                                    }}
-                                </span>
-                                <span v-if="adaptedUntil.chapter">
-                                    {{
-                                        $t("domain.entry.status.chapter", {
-                                            chapter: adaptedUntil.chapter,
-                                        })
-                                    }}
-                                </span>
-                                <span v-if="adaptedUntil.episode">
-                                    {{
-                                        $t("domain.entry.status.episode", {
-                                            episode: adaptedUntil.episode,
-                                        })
-                                    }}
-                                </span>
-                                <p
-                                    v-if="adaptedUntil.notes"
-                                    class="font-normal text-muted-foreground"
-                                >
-                                    {{ entryText(adaptedUntil.notes) }}
-                                </p>
-                            </CardContent>
-                        </Card>
-                    </template>
-                </EntryDiscriminator>
+                <Card v-if="adaptedUntil">
+                    <CardHeader>
+                        <CardTitle class="text-sm">
+                            {{
+                                $t(
+                                    "views.entry.id.sections.adapted_until",
+                                )
+                            }}
+                        </CardTitle>
+                    </CardHeader>
+                    <CardContent
+                        class="flex flex-col gap-1 text-sm font-medium"
+                    >
+                        <span v-if="adaptedUntil.kind">
+                            <TranslatedMessage
+                                :keypath="
+                                    KIND_LABELS[adaptedUntil.kind]
+                                "
+                            />
+                        </span>
+                        <span v-if="adaptedUntil.volume">
+                            {{
+                                $t(
+                                    "domain.entry.adapted_until.volume",
+                                    { volume: adaptedUntil.volume },
+                                )
+                            }}
+                        </span>
+                        <span v-if="adaptedUntil.arc">
+                            {{
+                                $t("domain.entry.adapted_until.arc", {
+                                    arc: adaptedUntil.arc,
+                                })
+                            }}
+                        </span>
+                        <span v-if="adaptedUntil.chapter">
+                            {{
+                                $t("domain.entry.status.chapter", {
+                                    chapter: adaptedUntil.chapter,
+                                })
+                            }}
+                        </span>
+                        <span v-if="adaptedUntil.episode">
+                            {{
+                                $t("domain.entry.status.episode", {
+                                    episode: adaptedUntil.episode,
+                                })
+                            }}
+                        </span>
+                        <p
+                            v-if="adaptedUntil.notes"
+                            class="font-normal text-muted-foreground"
+                        >
+                            {{ entryText(adaptedUntil.notes) }}
+                        </p>
+                    </CardContent>
+                </Card>
 
                 <Card v-if="aliases.length">
                     <CardHeader>
