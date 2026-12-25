@@ -4,7 +4,7 @@
     const vcs = useVcsManager();
 
     const pendingDiscard = ref<VcsChangeValue | null>(null);
-    const dialogOpen = computed(() => pendingDiscard.value !== null);
+    const dialogOpen = ref(false);
 
     const canCommit = computed(
         () =>
@@ -16,15 +16,13 @@
         () => !vcs.status?.staged.length && !vcs.status?.unstaged.length,
     );
 
-    function onDialogChange(open: boolean) {
-        if (!open) {
-            pendingDiscard.value = null;
-        }
+    function askDiscard(change: VcsChangeValue) {
+        pendingDiscard.value = change;
+        dialogOpen.value = true;
     }
 
     function confirmDiscard() {
         const change = pendingDiscard.value;
-        pendingDiscard.value = null;
         if (change) {
             vcs.dispatch.discard(change);
         }
@@ -53,13 +51,13 @@
                     :title="$t('views.vcs.changes.staged')"
                     :changes="vcs.status?.staged ?? []"
                     :staged="true"
-                    @discard="pendingDiscard = $event"
+                    @discard="askDiscard"
                 />
                 <VcsChangeGroup
                     :title="$t('views.vcs.changes.unstaged')"
                     :changes="vcs.status?.unstaged ?? []"
                     :staged="false"
-                    @discard="pendingDiscard = $event"
+                    @discard="askDiscard"
                 />
             </ScrollArea>
         </div>
@@ -72,7 +70,7 @@
         </div>
     </div>
 
-    <AlertDialog :open="dialogOpen" @update:open="onDialogChange">
+    <AlertDialog v-model:open="dialogOpen">
         <AlertDialogContent>
             <AlertDialogHeader>
                 <AlertDialogTitle>
