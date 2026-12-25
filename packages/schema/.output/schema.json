@@ -3,213 +3,194 @@
     "type": "object",
     "properties": {
         "meta": {
-            "type": "object",
-            "properties": {
-                "name": { "$ref": "#/$defs/__schema0" },
-                "github": { "$ref": "#/$defs/__schema1" }
-            },
-            "required": ["name", "github"],
-            "additionalProperties": false,
-            "description": "Metadata about this file, such as its name and repository source"
+            "description": "Metadata about this file, such as its name and repository source",
+            "$ref": "#/$defs/Meta"
         },
         "entries": {
             "description": "A node representing a media entry within the universe tree. It can be a root node, a series, a movie, or any related media.",
-            "$ref": "#/$defs/__schema2"
+            "type": "array",
+            "items": {
+                "$ref": "#/$defs/Entry"
+            }
         }
     },
     "required": ["meta"],
     "additionalProperties": false,
     "$defs": {
-        "__schema0": { "type": "string" },
-        "__schema1": { "type": "string", "format": "uri" },
-        "__schema2": {
-            "type": "array",
-            "items": { "$ref": "#/$defs/__schema3" }
+        "Meta": {
+            "type": "object",
+            "properties": {
+                "name": {
+                    "type": "string"
+                },
+                "github": {
+                    "type": "string",
+                    "format": "uri"
+                }
+            },
+            "required": ["name", "github"],
+            "additionalProperties": false
         },
-        "__schema3": {
+        "Entry": {
             "oneOf": [
                 {
-                    "type": "object",
-                    "properties": {
-                        "id": { "$ref": "#/$defs/__schema4" },
-                        "references": { "$ref": "#/$defs/__schema6" },
-                        "name": { "$ref": "#/$defs/__schema9" },
-                        "chronology": { "$ref": "#/$defs/__schema10" },
-                        "notes": { "$ref": "#/$defs/__schema11" },
-                        "kind": { "type": "string", "const": "universe" },
-                        "children": {
-                            "type": "array",
-                            "items": { "$ref": "#/$defs/__schema3" }
-                        },
-                        "related": {
-                            "type": "array",
-                            "items": { "$ref": "#/$defs/__schema3" }
-                        }
-                    },
-                    "required": ["name", "kind"],
-                    "additionalProperties": false
+                    "$ref": "#/$defs/UniverseEntry"
+                },
+                {
+                    "$ref": "#/$defs/WatchEntry"
+                },
+                {
+                    "$ref": "#/$defs/ReadEntry"
+                }
+            ]
+        },
+        "UniverseEntry": {
+            "type": "object",
+            "properties": {
+                "id": {
+                    "description": "Stable identifier used for referencing this entry across the dataset",
+                    "type": "string"
+                },
+                "references": {
+                    "description": "References to other entries by id. Use this field when only a link is needed instead of embedding the full object",
+                    "type": "array",
+                    "items": {
+                        "$ref": "#/$defs/EntryReference"
+                    }
+                },
+                "name": {
+                    "type": "string",
+                    "minLength": 1
+                },
+                "aliases": {
+                    "description": "Alternative names for this entry, such as translations or abbreviations",
+                    "type": "array",
+                    "items": {
+                        "$ref": "#/$defs/Alias"
+                    }
+                },
+                "chronology": {
+                    "type": "string"
+                },
+                "notes": {
+                    "description": "Optional contextual notes, metadata, or external details about the entry",
+                    "$ref": "#/$defs/FlexibleValue"
+                },
+                "kind": {
+                    "$ref": "#/$defs/UniverseKind"
+                },
+                "children": {
+                    "type": "array",
+                    "items": {
+                        "$ref": "#/$defs/Entry"
+                    }
+                },
+                "related": {
+                    "type": "array",
+                    "items": {
+                        "$ref": "#/$defs/Entry"
+                    }
+                }
+            },
+            "required": ["name", "kind"],
+            "additionalProperties": false
+        },
+        "EntryReference": {
+            "type": "object",
+            "properties": {
+                "id": {
+                    "type": "string",
+                    "description": "Stable identifier used for referencing this entry across the dataset"
+                },
+                "relation": {
+                    "description": "Describe the relation between entries",
+                    "type": "array",
+                    "items": {
+                        "$ref": "#/$defs/Relation"
+                    }
+                }
+            },
+            "required": ["id"],
+            "additionalProperties": false
+        },
+        "Relation": {
+            "anyOf": [
+                {
+                    "type": "string",
+                    "const": "prequel",
+                    "description": "The referenced entry is a prequel to the current entry"
+                },
+                {
+                    "type": "string",
+                    "const": "sequel",
+                    "description": "The referenced entry is a sequel to the current entry"
+                },
+                {
+                    "type": "string",
+                    "const": "universe",
+                    "description": "The current entry shares the same fictional universe as the referenced entry"
+                },
+                {
+                    "type": "string",
+                    "const": "author",
+                    "description": "The current entry shares the same author as the referenced entry"
+                },
+                {
+                    "type": "string",
+                    "const": "unknown",
+                    "description": "The relationship is known to exist but has not been classified"
+                }
+            ]
+        },
+        "Alias": {
+            "anyOf": [
+                {
+                    "type": "string",
+                    "minLength": 1
                 },
                 {
                     "type": "object",
                     "properties": {
-                        "id": { "$ref": "#/$defs/__schema4" },
-                        "references": { "$ref": "#/$defs/__schema6" },
-                        "name": { "$ref": "#/$defs/__schema9" },
-                        "chronology": { "$ref": "#/$defs/__schema10" },
-                        "notes": { "$ref": "#/$defs/__schema11" },
-                        "kind": {
-                            "default": "anime",
-                            "$ref": "#/$defs/__schema13"
+                        "name": {
+                            "type": "string",
+                            "minLength": 1,
+                            "description": "Alternative name of the entry"
                         },
-                        "status": {
-                            "description": "Tracking information such as watch progress, reading progress, and personal notes",
-                            "$ref": "#/$defs/__schema14"
-                        },
-                        "children": {
-                            "type": "array",
-                            "items": { "$ref": "#/$defs/__schema3" }
-                        },
-                        "related": {
-                            "type": "array",
-                            "items": { "$ref": "#/$defs/__schema3" }
+                        "lang": {
+                            "type": "string",
+                            "minLength": 1,
+                            "description": "Language of the alternative name"
                         }
                     },
-                    "required": ["name", "kind"],
-                    "additionalProperties": false
-                },
-                {
-                    "type": "object",
-                    "properties": {
-                        "id": { "$ref": "#/$defs/__schema4" },
-                        "references": { "$ref": "#/$defs/__schema6" },
-                        "name": { "$ref": "#/$defs/__schema9" },
-                        "chronology": { "$ref": "#/$defs/__schema10" },
-                        "notes": { "$ref": "#/$defs/__schema11" },
-                        "kind": {
-                            "anyOf": [
-                                {
-                                    "type": "string",
-                                    "const": "manga",
-                                    "description": "Japanese"
-                                },
-                                {
-                                    "type": "string",
-                                    "const": "manhua",
-                                    "description": "Chinese"
-                                },
-                                {
-                                    "type": "string",
-                                    "const": "manhwa",
-                                    "description": "Korean"
-                                },
-                                { "type": "string", "const": "light-novel" },
-                                { "type": "string", "const": "web-novel" },
-                                { "type": "string", "const": "other" }
-                            ]
-                        },
-                        "status": {
-                            "description": "Tracking information such as watch progress, reading progress, and personal notes",
-                            "$ref": "#/$defs/__schema29"
-                        },
-                        "adaptedUntil": {
-                            "description": "Shows how far this entry has been adapted into another medium",
-                            "$ref": "#/$defs/__schema33"
-                        },
-                        "children": {
-                            "type": "array",
-                            "items": { "$ref": "#/$defs/__schema3" }
-                        },
-                        "related": {
-                            "type": "array",
-                            "items": { "$ref": "#/$defs/__schema3" }
-                        }
-                    },
-                    "required": ["name", "kind"],
+                    "required": ["name", "lang"],
                     "additionalProperties": false
                 }
             ]
         },
-        "__schema4": {
-            "description": "Stable identifier used for referencing this entry across the dataset",
-            "$ref": "#/$defs/__schema5"
-        },
-        "__schema5": { "type": "string" },
-        "__schema6": {
-            "description": "References to other entries by id. Use this field when only a link is needed instead of embedding the full object",
-            "$ref": "#/$defs/__schema7"
-        },
-        "__schema7": {
-            "type": "array",
-            "items": {
-                "type": "object",
-                "properties": {
-                    "id": {
-                        "type": "string",
-                        "description": "Stable identifier used for referencing this entry across the dataset"
-                    },
-                    "relation": {
-                        "description": "Describe the relation between entries",
-                        "$ref": "#/$defs/__schema8"
-                    }
-                },
-                "required": ["id"],
-                "additionalProperties": false
-            }
-        },
-        "__schema8": {
-            "type": "array",
-            "items": {
-                "anyOf": [
-                    {
-                        "type": "string",
-                        "const": "prequel",
-                        "description": "The referenced entry is a prequel to the current entry"
-                    },
-                    {
-                        "type": "string",
-                        "const": "sequel",
-                        "description": "The referenced entry is a sequel to the current entry"
-                    },
-                    {
-                        "type": "string",
-                        "const": "universe",
-                        "description": "The current entry shares the same fictional universe as the referenced entry"
-                    },
-                    {
-                        "type": "string",
-                        "const": "author",
-                        "description": "The current entry shares the same author as the referenced entry"
-                    },
-                    {
-                        "type": "string",
-                        "const": "unknown",
-                        "description": "The relationship is known to exist but has not been classified"
-                    }
-                ]
-            }
-        },
-        "__schema9": { "type": "string", "minLength": 1 },
-        "__schema10": { "type": "string" },
-        "__schema11": {
-            "description": "Optional contextual notes, metadata, or external details about the entry",
-            "$ref": "#/$defs/__schema12"
-        },
-        "__schema12": {
+        "FlexibleValue": {
             "anyOf": [
-                { "type": "string" },
+                {
+                    "type": "string"
+                },
                 {
                     "type": "object",
-                    "propertyNames": { "type": "string" },
+                    "propertyNames": {
+                        "type": "string"
+                    },
                     "additionalProperties": {}
                 },
                 {
                     "type": "array",
                     "items": {
                         "anyOf": [
-                            { "type": "string" },
+                            {
+                                "type": "string"
+                            },
                             {
                                 "type": "object",
-                                "propertyNames": { "type": "string" },
+                                "propertyNames": {
+                                    "type": "string"
+                                },
                                 "additionalProperties": {}
                             }
                         ]
@@ -217,7 +198,71 @@
                 }
             ]
         },
-        "__schema13": {
+        "UniverseKind": {
+            "type": "string",
+            "const": "universe"
+        },
+        "WatchEntry": {
+            "type": "object",
+            "properties": {
+                "id": {
+                    "description": "Stable identifier used for referencing this entry across the dataset",
+                    "type": "string"
+                },
+                "references": {
+                    "description": "References to other entries by id. Use this field when only a link is needed instead of embedding the full object",
+                    "type": "array",
+                    "items": {
+                        "$ref": "#/$defs/EntryReference"
+                    }
+                },
+                "name": {
+                    "type": "string",
+                    "minLength": 1
+                },
+                "aliases": {
+                    "description": "Alternative names for this entry, such as translations or abbreviations",
+                    "type": "array",
+                    "items": {
+                        "$ref": "#/$defs/Alias"
+                    }
+                },
+                "chronology": {
+                    "type": "string"
+                },
+                "notes": {
+                    "description": "Optional contextual notes, metadata, or external details about the entry",
+                    "$ref": "#/$defs/FlexibleValue"
+                },
+                "kind": {
+                    "default": "anime",
+                    "$ref": "#/$defs/WatchKind"
+                },
+                "status": {
+                    "description": "Tracking information such as watch progress, reading progress, and personal notes",
+                    "$ref": "#/$defs/WatchStatus"
+                },
+                "adaptedUntil": {
+                    "description": "Shows how far this entry has been adapted into another medium",
+                    "$ref": "#/$defs/AdaptedUntil"
+                },
+                "children": {
+                    "type": "array",
+                    "items": {
+                        "$ref": "#/$defs/Entry"
+                    }
+                },
+                "related": {
+                    "type": "array",
+                    "items": {
+                        "$ref": "#/$defs/Entry"
+                    }
+                }
+            },
+            "required": ["name", "kind"],
+            "additionalProperties": false
+        },
+        "WatchKind": {
             "anyOf": [
                 {
                     "type": "string",
@@ -229,9 +274,19 @@
                     "const": "donghua",
                     "description": "Chinese"
                 },
-                { "type": "string", "const": "aeni", "description": "Korean" },
-                { "type": "string", "const": "ova" },
-                { "type": "string", "const": "movie" },
+                {
+                    "type": "string",
+                    "const": "aeni",
+                    "description": "Korean"
+                },
+                {
+                    "type": "string",
+                    "const": "ova"
+                },
+                {
+                    "type": "string",
+                    "const": "movie"
+                },
                 {
                     "type": "string",
                     "const": "jdrama",
@@ -242,53 +297,55 @@
                     "const": "cdrama",
                     "description": "Chinese"
                 },
-                { "type": "string", "const": "kdrama", "description": "Korean" }
+                {
+                    "type": "string",
+                    "const": "kdrama",
+                    "description": "Korean"
+                }
             ]
         },
-        "__schema14": {
+        "WatchStatus": {
             "type": "object",
             "properties": {
-                "watched": { "$ref": "#/$defs/__schema15" },
-                "favorite": { "$ref": "#/$defs/__schema17" },
-                "rating": { "$ref": "#/$defs/__schema19" },
-                "review": { "$ref": "#/$defs/__schema21" },
+                "favorite": {
+                    "description": "Marks this entry as a personal favorite",
+                    "type": "boolean"
+                },
+                "rating": {
+                    "description": "Personal rating for the current entry",
+                    "type": "number",
+                    "exclusiveMinimum": 0
+                },
+                "review": {
+                    "description": "Personal review, feedback, or impressions about consuming this entry",
+                    "$ref": "#/$defs/FlexibleValue"
+                },
+                "watched": {
+                    "description": "Indicates whether this entry has been watched",
+                    "type": "boolean"
+                },
                 "progress": {
                     "description": "Current watch status and progress of the entry",
-                    "$ref": "#/$defs/__schema22"
+                    "anyOf": [
+                        {
+                            "$ref": "#/$defs/WatchProgress"
+                        },
+                        {
+                            "type": "array",
+                            "items": {
+                                "$ref": "#/$defs/WatchProgress"
+                            }
+                        }
+                    ]
                 },
                 "episode": {
                     "description": "Last watched episode of the current entry",
-                    "$ref": "#/$defs/__schema28"
+                    "$ref": "#/$defs/FlexibleNumber"
                 }
             },
             "additionalProperties": false
         },
-        "__schema15": {
-            "description": "Indicates whether this entry has been watched",
-            "$ref": "#/$defs/__schema16"
-        },
-        "__schema16": { "type": "boolean" },
-        "__schema17": {
-            "description": "Marks this entry as a personal favorite",
-            "$ref": "#/$defs/__schema18"
-        },
-        "__schema18": { "type": "boolean" },
-        "__schema19": {
-            "description": "Personal rating for the current entry",
-            "$ref": "#/$defs/__schema20"
-        },
-        "__schema20": { "type": "number", "exclusiveMinimum": 0 },
-        "__schema21": {
-            "description": "Personal review, feedback, or impressions about consuming this entry",
-            "$ref": "#/$defs/__schema12"
-        },
-        "__schema22": {
-            "anyOf": [
-                { "$ref": "#/$defs/__schema23" },
-                { "type": "array", "items": { "$ref": "#/$defs/__schema23" } }
-            ]
-        },
-        "__schema23": {
+        "WatchProgress": {
             "anyOf": [
                 {
                     "type": "string",
@@ -300,9 +357,21 @@
                     "const": "plan-to-watch",
                     "description": "Entry is planned to be watched"
                 },
-                { "$ref": "#/$defs/__schema24" },
-                { "$ref": "#/$defs/__schema25" },
-                { "$ref": "#/$defs/__schema26" },
+                {
+                    "type": "string",
+                    "const": "completed",
+                    "description": "Entry has been fully completed"
+                },
+                {
+                    "type": "string",
+                    "const": "on-hold",
+                    "description": "Entry is temporarily paused"
+                },
+                {
+                    "type": "string",
+                    "const": "dropped",
+                    "description": "Entry was abandoned before completion"
+                },
                 {
                     "type": "string",
                     "const": "airing",
@@ -318,64 +387,192 @@
                     "const": "cancelled",
                     "description": "Entry will not continue airing"
                 },
-                { "$ref": "#/$defs/__schema27" }
+                {
+                    "type": "string",
+                    "const": "finished",
+                    "description": "The media has finished its original publication or broadcast"
+                }
             ]
         },
-        "__schema24": {
-            "type": "string",
-            "const": "completed",
-            "description": "Entry has been fully completed"
-        },
-        "__schema25": {
-            "type": "string",
-            "const": "on-hold",
-            "description": "Entry is temporarily paused"
-        },
-        "__schema26": {
-            "type": "string",
-            "const": "dropped",
-            "description": "Entry was abandoned before completion"
-        },
-        "__schema27": {
-            "type": "string",
-            "const": "finished",
-            "description": "The media has finished its original publication or broadcast"
-        },
-        "__schema28": {
+        "FlexibleNumber": {
             "anyOf": [
-                { "type": "string" },
-                { "type": "number", "exclusiveMinimum": 0 }
+                {
+                    "type": "string"
+                },
+                {
+                    "type": "number",
+                    "exclusiveMinimum": 0
+                }
             ]
         },
-        "__schema29": {
+        "AdaptedUntil": {
             "type": "object",
             "properties": {
-                "watched": { "$ref": "#/$defs/__schema15" },
-                "favorite": { "$ref": "#/$defs/__schema17" },
-                "rating": { "$ref": "#/$defs/__schema19" },
-                "review": { "$ref": "#/$defs/__schema21" },
-                "progress": {
-                    "description": "Current reading status and progress of the entry",
-                    "$ref": "#/$defs/__schema30"
-                },
-                "completed": {
-                    "description": "Wether the current entry has been fully completed or not",
-                    "$ref": "#/$defs/__schema32"
+                "kind": {
+                    "anyOf": [
+                        {
+                            "$ref": "#/$defs/WatchKind"
+                        },
+                        {
+                            "$ref": "#/$defs/ReadKind"
+                        }
+                    ]
                 },
                 "chapter": {
-                    "description": "Last readed chapter of the current entry",
-                    "$ref": "#/$defs/__schema28"
+                    "description": "The last source chapter covered by the adaptation",
+                    "$ref": "#/$defs/FlexibleNumber"
+                },
+                "volume": {
+                    "description": "The last source volume covered by the adaptation",
+                    "$ref": "#/$defs/FlexibleNumber"
+                },
+                "episode": {
+                    "description": "The corresponding episode where the adaptation currently ends",
+                    "$ref": "#/$defs/FlexibleNumber"
+                },
+                "arc": {
+                    "description": "The last story arc covered by the adaptation",
+                    "type": "string"
+                },
+                "notes": {
+                    "description": "Optional notes about the current status of the adaptation",
+                    "$ref": "#/$defs/FlexibleValue"
                 }
             },
             "additionalProperties": false
         },
-        "__schema30": {
+        "ReadKind": {
             "anyOf": [
-                { "$ref": "#/$defs/__schema31" },
-                { "type": "array", "items": { "$ref": "#/$defs/__schema31" } }
+                {
+                    "type": "string",
+                    "const": "manga",
+                    "description": "Japanese"
+                },
+                {
+                    "type": "string",
+                    "const": "manhua",
+                    "description": "Chinese"
+                },
+                {
+                    "type": "string",
+                    "const": "manhwa",
+                    "description": "Korean"
+                },
+                {
+                    "type": "string",
+                    "const": "light-novel"
+                },
+                {
+                    "type": "string",
+                    "const": "web-novel"
+                },
+                {
+                    "type": "string",
+                    "const": "other"
+                }
             ]
         },
-        "__schema31": {
+        "ReadEntry": {
+            "type": "object",
+            "properties": {
+                "id": {
+                    "description": "Stable identifier used for referencing this entry across the dataset",
+                    "type": "string"
+                },
+                "references": {
+                    "description": "References to other entries by id. Use this field when only a link is needed instead of embedding the full object",
+                    "type": "array",
+                    "items": {
+                        "$ref": "#/$defs/EntryReference"
+                    }
+                },
+                "name": {
+                    "type": "string",
+                    "minLength": 1
+                },
+                "aliases": {
+                    "description": "Alternative names for this entry, such as translations or abbreviations",
+                    "type": "array",
+                    "items": {
+                        "$ref": "#/$defs/Alias"
+                    }
+                },
+                "chronology": {
+                    "type": "string"
+                },
+                "notes": {
+                    "description": "Optional contextual notes, metadata, or external details about the entry",
+                    "$ref": "#/$defs/FlexibleValue"
+                },
+                "kind": {
+                    "$ref": "#/$defs/ReadKind"
+                },
+                "status": {
+                    "description": "Tracking information such as watch progress, reading progress, and personal notes",
+                    "$ref": "#/$defs/ReadStatus"
+                },
+                "adaptedUntil": {
+                    "description": "Shows how far this entry has been adapted into another medium",
+                    "$ref": "#/$defs/AdaptedUntil"
+                },
+                "children": {
+                    "type": "array",
+                    "items": {
+                        "$ref": "#/$defs/Entry"
+                    }
+                },
+                "related": {
+                    "type": "array",
+                    "items": {
+                        "$ref": "#/$defs/Entry"
+                    }
+                }
+            },
+            "required": ["name", "kind"],
+            "additionalProperties": false
+        },
+        "ReadStatus": {
+            "type": "object",
+            "properties": {
+                "favorite": {
+                    "description": "Marks this entry as a personal favorite",
+                    "type": "boolean"
+                },
+                "rating": {
+                    "description": "Personal rating for the current entry",
+                    "type": "number",
+                    "exclusiveMinimum": 0
+                },
+                "review": {
+                    "description": "Personal review, feedback, or impressions about consuming this entry",
+                    "$ref": "#/$defs/FlexibleValue"
+                },
+                "progress": {
+                    "description": "Current reading status and progress of the entry",
+                    "anyOf": [
+                        {
+                            "$ref": "#/$defs/ReadProgress"
+                        },
+                        {
+                            "type": "array",
+                            "items": {
+                                "$ref": "#/$defs/ReadProgress"
+                            }
+                        }
+                    ]
+                },
+                "completed": {
+                    "description": "Whether the current entry has been fully completed or not",
+                    "type": "boolean"
+                },
+                "chapter": {
+                    "description": "Last read chapter of the current entry",
+                    "$ref": "#/$defs/FlexibleNumber"
+                }
+            },
+            "additionalProperties": false
+        },
+        "ReadProgress": {
             "anyOf": [
                 {
                     "type": "string",
@@ -387,9 +584,21 @@
                     "const": "plan-to-read",
                     "description": "Entry is planned to be read"
                 },
-                { "$ref": "#/$defs/__schema24" },
-                { "$ref": "#/$defs/__schema25" },
-                { "$ref": "#/$defs/__schema26" },
+                {
+                    "type": "string",
+                    "const": "completed",
+                    "description": "Entry has been fully completed"
+                },
+                {
+                    "type": "string",
+                    "const": "on-hold",
+                    "description": "Entry is temporarily paused"
+                },
+                {
+                    "type": "string",
+                    "const": "dropped",
+                    "description": "Entry was abandoned before completion"
+                },
                 {
                     "type": "string",
                     "const": "publishing",
@@ -405,37 +614,12 @@
                     "const": "on-hiatus",
                     "description": "Entry publication is temporarily paused"
                 },
-                { "$ref": "#/$defs/__schema27" }
-            ]
-        },
-        "__schema32": { "type": "boolean" },
-        "__schema33": {
-            "type": "object",
-            "properties": {
-                "kind": { "$ref": "#/$defs/__schema13" },
-                "chapter": {
-                    "description": "The last source chapter covered by the adaptation",
-                    "$ref": "#/$defs/__schema28"
-                },
-                "volume": {
-                    "description": "The last source volume covered by the adaptation",
-                    "$ref": "#/$defs/__schema28"
-                },
-                "episode": {
-                    "description": "The corresponding episode where the adaptation currently ends",
-                    "$ref": "#/$defs/__schema28"
-                },
-                "arc": {
-                    "description": "The last story arc covered by the adaptation",
-                    "$ref": "#/$defs/__schema34"
-                },
-                "notes": {
-                    "description": "Optional notes about the current status of the adaptation",
-                    "$ref": "#/$defs/__schema12"
+                {
+                    "type": "string",
+                    "const": "finished",
+                    "description": "The media has finished its original publication or broadcast"
                 }
-            },
-            "additionalProperties": false
-        },
-        "__schema34": { "type": "string" }
+            ]
+        }
     }
 }

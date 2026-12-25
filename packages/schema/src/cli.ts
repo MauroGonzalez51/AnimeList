@@ -5,12 +5,12 @@ import { dirname } from "node:path";
 import process from "node:process";
 import yargs from "yargs";
 import { hideBin } from "yargs/helpers";
-import { JSONSchema } from "@/schema";
+import { StoreSchema } from "@/schema/store";
 
 async function saveSchema(path: string): Promise<void> {
     await mkdir(dirname(path), { recursive: true });
 
-    const schema = JSONSchema.toJSONSchema({ reused: "ref" });
+    const schema = StoreSchema.toJSONSchema();
 
     await writeFile(path, JSON.stringify(schema, null, 4), "utf-8");
 }

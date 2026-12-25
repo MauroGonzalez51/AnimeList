@@ -1,18 +1,18 @@
 export const MESSAGES = {
-    BASE_ENTRY_STATUS: {
-        WATCHED: "Indicates whether this entry has been watched",
+    STATUS_BASE: {
         FAVORITE: "Marks this entry as a personal favorite",
         RATING: "Personal rating for the current entry",
         REVIEW: "Personal review, feedback, or impressions about consuming this entry",
     },
-    WATCHABLE_ENTRY: {
+    WATCH_ENTRY: {
+        WATCHED: "Indicates whether this entry has been watched",
         PROGRESS: "Current watch status and progress of the entry",
         EPISODE: "Last watched episode of the current entry",
     },
-    READABLE_ENTRY: {
+    READ_ENTRY: {
         PROGRESS: "Current reading status and progress of the entry",
-        COMPLETED: "Wether the current entry has been fully completed or not",
-        CHAPTER: "Last readed chapter of the current entry",
+        COMPLETED: "Whether the current entry has been fully completed or not",
+        CHAPTER: "Last read chapter of the current entry",
     },
     USER_PROGRESS: {
         COMPLETED: "Entry has been fully completed",
@@ -20,16 +20,17 @@ export const MESSAGES = {
         DROPPED: "Entry was abandoned before completion",
     },
     MEDIA_PROGRESS: {
-        FINISHED: "The media has finished its original publication or broadcast",
+        FINISHED:
+            "The media has finished its original publication or broadcast",
     },
-    WATCHABLE_PROGRESS: {
+    WATCH_PROGRESS: {
         WATCHING: "Entry is currently being watched",
         PLAN_TO_WATCH: "Entry is planned to be watched",
         AIRING: "Entry is currently airing",
         UPCOMING: "Entry has not started airing yet",
         CANCELLED: "Entry will not continue airing",
     },
-    READABLE_PROGRESS: {
+    READ_PROGRESS: {
         READING: "Entry is currently being read",
         PLAN_TO_READ: "Entry is planned to be read",
         PUBLISHING: "Entry is currently being published",
@@ -57,7 +58,13 @@ export const MESSAGES = {
         NOTES: "Optional notes about the current status of the adaptation",
         ARC: "The last story arc covered by the adaptation",
     },
+    ALIAS: {
+        NAME: "Alternative name of the entry",
+        LANG: "Language of the alternative name",
+    },
     ENTRY: {
+        ALIASES:
+            "Alternative names for this entry, such as translations or abbreviations",
         ID: "Stable identifier used for referencing this entry across the dataset",
         REFERENCE:
             "References to other entries by id. Use this field when only a link is needed instead of embedding the full object",
@@ -67,12 +74,12 @@ export const MESSAGES = {
         STATUS: "Tracking information such as watch progress, reading progress, and personal notes",
         ADAPTED_UNTIL:
             "Shows how far this entry has been adapted into another medium",
-        KIND: {
-            JP: "Japanese",
-            CH: "Chinese",
-            KR: "Korean",
-        },
         NOTES: "Optional contextual notes, metadata, or external details about the entry",
+    },
+    KIND: {
+        JP: "Japanese",
+        CH: "Chinese",
+        KR: "Korean",
     },
     SCHEMA: {
         META: "Metadata about this file, such as its name and repository source",
