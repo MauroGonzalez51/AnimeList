@@ -9,9 +9,7 @@
         "entries": {
             "description": "A node representing a media entry within the universe tree. It can be a root node, a series, a movie, or any related media.",
             "type": "array",
-            "items": {
-                "$ref": "#/$defs/Entry"
-            }
+            "items": { "$ref": "#/$defs/Entry" }
         }
     },
     "required": ["meta"],
@@ -20,28 +18,17 @@
         "Meta": {
             "type": "object",
             "properties": {
-                "name": {
-                    "type": "string"
-                },
-                "github": {
-                    "type": "string",
-                    "format": "uri"
-                }
+                "name": { "type": "string" },
+                "github": { "type": "string", "format": "uri" }
             },
             "required": ["name", "github"],
             "additionalProperties": false
         },
         "Entry": {
             "oneOf": [
-                {
-                    "$ref": "#/$defs/UniverseEntry"
-                },
-                {
-                    "$ref": "#/$defs/WatchEntry"
-                },
-                {
-                    "$ref": "#/$defs/ReadEntry"
-                }
+                { "$ref": "#/$defs/UniverseEntry" },
+                { "$ref": "#/$defs/WatchEntry" },
+                { "$ref": "#/$defs/ReadEntry" }
             ]
         },
         "UniverseEntry": {
@@ -54,42 +41,27 @@
                 "references": {
                     "description": "References to other entries by id. Use this field when only a link is needed instead of embedding the full object",
                     "type": "array",
-                    "items": {
-                        "$ref": "#/$defs/EntryReference"
-                    }
+                    "items": { "$ref": "#/$defs/EntryReference" }
                 },
-                "name": {
-                    "type": "string",
-                    "minLength": 1
-                },
+                "name": { "type": "string", "minLength": 1 },
                 "aliases": {
                     "description": "Alternative names for this entry, such as translations or abbreviations",
                     "type": "array",
-                    "items": {
-                        "$ref": "#/$defs/Alias"
-                    }
+                    "items": { "$ref": "#/$defs/Alias" }
                 },
-                "chronology": {
-                    "type": "string"
-                },
+                "chronology": { "type": "string" },
                 "notes": {
                     "description": "Optional contextual notes, metadata, or external details about the entry",
                     "$ref": "#/$defs/FlexibleValue"
                 },
-                "kind": {
-                    "$ref": "#/$defs/UniverseKind"
-                },
+                "kind": { "$ref": "#/$defs/UniverseKind" },
                 "children": {
                     "type": "array",
-                    "items": {
-                        "$ref": "#/$defs/Entry"
-                    }
+                    "items": { "$ref": "#/$defs/Entry" }
                 },
                 "related": {
                     "type": "array",
-                    "items": {
-                        "$ref": "#/$defs/Entry"
-                    }
+                    "items": { "$ref": "#/$defs/Entry" }
                 }
             },
             "required": ["name", "kind"],
@@ -105,9 +77,7 @@
                 "relation": {
                     "description": "Describe the relation between entries",
                     "type": "array",
-                    "items": {
-                        "$ref": "#/$defs/Relation"
-                    }
+                    "items": { "$ref": "#/$defs/Relation" }
                 }
             },
             "required": ["id"],
@@ -144,10 +114,7 @@
         },
         "Alias": {
             "anyOf": [
-                {
-                    "type": "string",
-                    "minLength": 1
-                },
+                { "type": "string", "minLength": 1 },
                 {
                     "type": "object",
                     "properties": {
@@ -169,28 +136,20 @@
         },
         "FlexibleValue": {
             "anyOf": [
-                {
-                    "type": "string"
-                },
+                { "type": "string" },
                 {
                     "type": "object",
-                    "propertyNames": {
-                        "type": "string"
-                    },
+                    "propertyNames": { "type": "string" },
                     "additionalProperties": {}
                 },
                 {
                     "type": "array",
                     "items": {
                         "anyOf": [
-                            {
-                                "type": "string"
-                            },
+                            { "type": "string" },
                             {
                                 "type": "object",
-                                "propertyNames": {
-                                    "type": "string"
-                                },
+                                "propertyNames": { "type": "string" },
                                 "additionalProperties": {}
                             }
                         ]
@@ -198,10 +157,7 @@
                 }
             ]
         },
-        "UniverseKind": {
-            "type": "string",
-            "const": "universe"
-        },
+        "UniverseKind": { "type": "string", "const": "universe" },
         "WatchEntry": {
             "type": "object",
             "properties": {
@@ -212,32 +168,20 @@
                 "references": {
                     "description": "References to other entries by id. Use this field when only a link is needed instead of embedding the full object",
                     "type": "array",
-                    "items": {
-                        "$ref": "#/$defs/EntryReference"
-                    }
+                    "items": { "$ref": "#/$defs/EntryReference" }
                 },
-                "name": {
-                    "type": "string",
-                    "minLength": 1
-                },
+                "name": { "type": "string", "minLength": 1 },
                 "aliases": {
                     "description": "Alternative names for this entry, such as translations or abbreviations",
                     "type": "array",
-                    "items": {
-                        "$ref": "#/$defs/Alias"
-                    }
+                    "items": { "$ref": "#/$defs/Alias" }
                 },
-                "chronology": {
-                    "type": "string"
-                },
+                "chronology": { "type": "string" },
                 "notes": {
                     "description": "Optional contextual notes, metadata, or external details about the entry",
                     "$ref": "#/$defs/FlexibleValue"
                 },
-                "kind": {
-                    "default": "anime",
-                    "$ref": "#/$defs/WatchKind"
-                },
+                "kind": { "default": "anime", "$ref": "#/$defs/WatchKind" },
                 "status": {
                     "description": "Tracking information such as watch progress, reading progress, and personal notes",
                     "$ref": "#/$defs/WatchStatus"
@@ -248,15 +192,11 @@
                 },
                 "children": {
                     "type": "array",
-                    "items": {
-                        "$ref": "#/$defs/Entry"
-                    }
+                    "items": { "$ref": "#/$defs/Entry" }
                 },
                 "related": {
                     "type": "array",
-                    "items": {
-                        "$ref": "#/$defs/Entry"
-                    }
+                    "items": { "$ref": "#/$defs/Entry" }
                 }
             },
             "required": ["name", "kind"],
@@ -274,19 +214,9 @@
                     "const": "donghua",
                     "description": "Chinese"
                 },
-                {
-                    "type": "string",
-                    "const": "aeni",
-                    "description": "Korean"
-                },
-                {
-                    "type": "string",
-                    "const": "ova"
-                },
-                {
-                    "type": "string",
-                    "const": "movie"
-                },
+                { "type": "string", "const": "aeni", "description": "Korean" },
+                { "type": "string", "const": "ova" },
+                { "type": "string", "const": "movie" },
                 {
                     "type": "string",
                     "const": "jdrama",
@@ -297,11 +227,7 @@
                     "const": "cdrama",
                     "description": "Chinese"
                 },
-                {
-                    "type": "string",
-                    "const": "kdrama",
-                    "description": "Korean"
-                }
+                { "type": "string", "const": "kdrama", "description": "Korean" }
             ]
         },
         "WatchStatus": {
@@ -327,14 +253,10 @@
                 "progress": {
                     "description": "Current watch status and progress of the entry",
                     "anyOf": [
-                        {
-                            "$ref": "#/$defs/WatchProgress"
-                        },
+                        { "$ref": "#/$defs/WatchProgress" },
                         {
                             "type": "array",
-                            "items": {
-                                "$ref": "#/$defs/WatchProgress"
-                            }
+                            "items": { "$ref": "#/$defs/WatchProgress" }
                         }
                     ]
                 },
@@ -396,13 +318,8 @@
         },
         "FlexibleNumber": {
             "anyOf": [
-                {
-                    "type": "string"
-                },
-                {
-                    "type": "number",
-                    "exclusiveMinimum": 0
-                }
+                { "type": "string" },
+                { "type": "number", "exclusiveMinimum": 0 }
             ]
         },
         "AdaptedUntil": {
@@ -410,12 +327,8 @@
             "properties": {
                 "kind": {
                     "anyOf": [
-                        {
-                            "$ref": "#/$defs/WatchKind"
-                        },
-                        {
-                            "$ref": "#/$defs/ReadKind"
-                        }
+                        { "$ref": "#/$defs/WatchKind" },
+                        { "$ref": "#/$defs/ReadKind" }
                     ]
                 },
                 "chapter": {
@@ -458,18 +371,9 @@
                     "const": "manhwa",
                     "description": "Korean"
                 },
-                {
-                    "type": "string",
-                    "const": "light-novel"
-                },
-                {
-                    "type": "string",
-                    "const": "web-novel"
-                },
-                {
-                    "type": "string",
-                    "const": "other"
-                }
+                { "type": "string", "const": "light-novel" },
+                { "type": "string", "const": "web-novel" },
+                { "type": "string", "const": "other" }
             ]
         },
         "ReadEntry": {
@@ -482,31 +386,20 @@
                 "references": {
                     "description": "References to other entries by id. Use this field when only a link is needed instead of embedding the full object",
                     "type": "array",
-                    "items": {
-                        "$ref": "#/$defs/EntryReference"
-                    }
+                    "items": { "$ref": "#/$defs/EntryReference" }
                 },
-                "name": {
-                    "type": "string",
-                    "minLength": 1
-                },
+                "name": { "type": "string", "minLength": 1 },
                 "aliases": {
                     "description": "Alternative names for this entry, such as translations or abbreviations",
                     "type": "array",
-                    "items": {
-                        "$ref": "#/$defs/Alias"
-                    }
+                    "items": { "$ref": "#/$defs/Alias" }
                 },
-                "chronology": {
-                    "type": "string"
-                },
+                "chronology": { "type": "string" },
                 "notes": {
                     "description": "Optional contextual notes, metadata, or external details about the entry",
                     "$ref": "#/$defs/FlexibleValue"
                 },
-                "kind": {
-                    "$ref": "#/$defs/ReadKind"
-                },
+                "kind": { "$ref": "#/$defs/ReadKind" },
                 "status": {
                     "description": "Tracking information such as watch progress, reading progress, and personal notes",
                     "$ref": "#/$defs/ReadStatus"
@@ -517,15 +410,11 @@
                 },
                 "children": {
                     "type": "array",
-                    "items": {
-                        "$ref": "#/$defs/Entry"
-                    }
+                    "items": { "$ref": "#/$defs/Entry" }
                 },
                 "related": {
                     "type": "array",
-                    "items": {
-                        "$ref": "#/$defs/Entry"
-                    }
+                    "items": { "$ref": "#/$defs/Entry" }
                 }
             },
             "required": ["name", "kind"],
@@ -550,14 +439,10 @@
                 "progress": {
                     "description": "Current reading status and progress of the entry",
                     "anyOf": [
-                        {
-                            "$ref": "#/$defs/ReadProgress"
-                        },
+                        { "$ref": "#/$defs/ReadProgress" },
                         {
                             "type": "array",
-                            "items": {
-                                "$ref": "#/$defs/ReadProgress"
-                            }
+                            "items": { "$ref": "#/$defs/ReadProgress" }
                         }
                     ]
                 },

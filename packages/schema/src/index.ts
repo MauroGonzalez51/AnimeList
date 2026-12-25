@@ -1,3 +1,4 @@
+export * from "@/generate";
 export * from "@/schema/adaptation";
 export * from "@/schema/alias";
 export * from "@/schema/entry";
