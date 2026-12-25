@@ -242,6 +242,7 @@
                 "episode": "Episode {episode}"
             },
             "progress": {
+                "placeholder": "Any progress | {progress} | {progress} [{count}]",
                 "watching": "Watching",
                 "plan-to-watch": "Plan to watch",
                 "airing": "Airing",

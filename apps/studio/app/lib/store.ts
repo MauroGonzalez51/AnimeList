@@ -43,6 +43,13 @@ export const PROGRESS_LABELS: Record<EntryProgress, string> = {
     finished: "domain.entry.progress.finished",
 };
 
+export const PROGRESSES = Object.keys(PROGRESS_LABELS) as [
+    EntryProgress,
+    ...EntryProgress[],
+];
+
+export const PROGRESS_SCHEMA = z.enum(PROGRESSES);
+
 export const READABLE_PROGRESS = ReadProgressSchema.options.map(
     (option) => option.value,
 );

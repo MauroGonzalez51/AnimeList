@@ -1,13 +1,14 @@
 <script setup lang="ts">
     import type { Layout } from "@/components/domain/entry/layout";
     import { z } from "zod";
+    import { matchesProgress } from "@/components/domain/entry/filter/progress";
     import {
         getStatusChips,
         matchesStatus,
         StatusFilterSchema,
     } from "@/components/domain/entry/filter/status";
     import { LayoutSchema } from "@/components/domain/entry/layout";
-    import { KINDS_SCHEMA } from "@/lib/store";
+    import { KINDS_SCHEMA, PROGRESS_SCHEMA } from "@/lib/store";
     import { flatToArray } from "~/lib/schema";
 
     definePageMeta({
@@ -39,6 +40,11 @@
                 schema: flatToArray(z.array(KINDS_SCHEMA).optional()),
                 sync: true,
                 predicate: ({ item, value }) => value?.includes(item.kind),
+            },
+            progress: {
+                schema: flatToArray(z.array(PROGRESS_SCHEMA).optional()),
+                sync: true,
+                predicate: ({ item, value }) => matchesProgress(item, value),
             },
             status: {
                 schema: StatusFilterSchema,
@@ -83,7 +89,7 @@
                 </div>
                 <DebugBlock :content="{ model, debounced }" />
                 <FiltersGroup
-                    class="items-end md:grid md:grid-cols-[minmax(0,1fr)_16rem_auto_auto_auto]"
+                    class="items-end md:grid md:grid-cols-[minmax(0,1fr)_16rem_16rem_auto_auto_auto]"
                     :keys="keys"
                 >
                     <template #name>
@@ -122,6 +128,24 @@
                                     :model-value="model.kind"
                                     @update:model-value="
                                         (value) => dispatch.set('kind', value)
+                                    "
+                                />
+                            </PopoverContent>
+                        </Popover>
+                    </template>
+                    <template #progress>
+                        <Popover>
+                            <PopoverTrigger as-child>
+                                <EntryFilterProgressTrigger
+                                    :progress="model.progress"
+                                />
+                            </PopoverTrigger>
+                            <PopoverContent align="start" class="w-auto p-3">
+                                <EntryFilterProgressCheckboxGrid
+                                    :model-value="model.progress"
+                                    @update:model-value="
+                                        (value) =>
+                                            dispatch.set('progress', value)
                                     "
                                 />
                             </PopoverContent>
