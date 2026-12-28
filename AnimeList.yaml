@@ -541,7 +541,7 @@ entries:
             name: Black Clover
             chronology: 2nd Season
             status:
-                episode: 3
+                watched: true
 
     - kind: anime
       name: Otaku ni Yasashii Gal wa Inai!?
